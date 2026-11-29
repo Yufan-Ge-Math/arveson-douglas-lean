@@ -1,0 +1,4 @@
+'ADMath.SectionLift.extract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SectionLift.lift_of_analytic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SectionLift.polynomial_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SectionLift.paper_of_analyticLift' depends on axioms: [propext, Classical.choice, Quot.sound]

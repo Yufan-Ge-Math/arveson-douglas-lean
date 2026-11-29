@@ -1,0 +1,2 @@
+'ADMath.RayResolution.Model.value_localize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayResolution.Model.framed_delta' depends on axioms: [propext, Classical.choice, Quot.sound]

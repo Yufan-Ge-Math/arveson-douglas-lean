@@ -1,0 +1,3 @@
+'ADMath.RayPrecorrection.uniform_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayPrecorrection.actual_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayPrecorrection.chart_data' depends on axioms: [propext, Classical.choice, Quot.sound]

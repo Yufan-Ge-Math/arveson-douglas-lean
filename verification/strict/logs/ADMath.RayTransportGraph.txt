@@ -1,0 +1,3 @@
+'ADMath.RayTransportGraph.global_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayTransportGraph.affine_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayTransportGraph.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]

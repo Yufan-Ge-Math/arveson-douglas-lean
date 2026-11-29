@@ -1,0 +1,5 @@
+ADMath\ResolutionScaling.lean:141:2: warning: 'change (_ ∧ _) ↔ (e.symm p ∈ I ∧ _)' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+'ADMath.ResolutionScaling.transverseChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionScaling.image_hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionScaling.compact_scaled_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,158 @@
+{
+  "main_build_record_sha256": "622f88f20074ee5bd5bb8c0be4b8d527563d999f2e2dec86a006d4899d4529f9",
+  "checks": {
+    "SingularValues": {
+      "file": "checks/SingularValues.lean",
+      "source_sha256": "777fd33fc81ab02b16a46dbaeeceb6160a249cc2d1d29a63f07c54ec57c3b5dc",
+      "log_sha256": "afd84ddab003781e2a6243f6ddb2efb11866130be6a3bd2ea048d3ffa9286d12",
+      "exit_code": 0,
+      "printed_axioms": {
+        "ADMath.SingularValues.finite_minmax": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SingularValues.ordered_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SingularValues.summable_family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SingularValues.commutator_ordered": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SingularExpansion": {
+      "file": "checks/SingularExpansion.lean",
+      "source_sha256": "bf0af648d9e0dc1e56cc048e10284985c9498d7477522fbaa243118344f96055",
+      "log_sha256": "b95dcacd88b987229e5563017cd57cf202625729c22650549b5d4e47a724154d",
+      "exit_code": 0,
+      "printed_axioms": {
+        "ADMath.SingularExpansion.energy_of_expansion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SingularExpansion.approx_eq_of_expansion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SingularExpansion.approx_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SpectralEndpoint": {
+      "file": "checks/SpectralEndpoint.lean",
+      "source_sha256": "76fa8e3e9e0cfad71f41e93b8ff1396f7aef44998f93d9a711f0f660a52a5085",
+      "log_sha256": "905d3df62266d66fce56d8b7d54aa10813798693d5ca962f2f8118d7fcd22021",
+      "exit_code": 0,
+      "printed_axioms": {
+        "ADMath.SpectralEndpoint.threshold_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SpectralEndpoint.spectral_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SpectralEndpoint.homogeneous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SpectralMultiplicity": {
+      "file": "checks/SpectralMultiplicity.lean",
+      "source_sha256": "b32b8bdccab644ebea7ca731da6da15781f384035f25255af8f0da0a639d8541",
+      "log_sha256": "d987ae6ba7e3c72983ec9b8cbbbae8a113f2b7033a292e4adbd78ed48c7787f9",
+      "exit_code": 0,
+      "printed_axioms": {
+        "ADMath.SpectralMultiplicity.finite_above": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SpectralMultiplicity.approx_eq_of_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SpectralMultiplicity.approx_eq_of_dense": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "GradedSingularFamily": {
+      "file": "checks/GradedSingularFamily.lean",
+      "source_sha256": "2b97e99974a62adffdc04c62c2ba9598b3dcdfb1ad2f5e7fdb037204341a049e",
+      "log_sha256": "6b4174e3f6973d7edf2324c24f2d7d2d84950185423c113ecc6e1a7de6040578",
+      "exit_code": 0,
+      "printed_axioms": {
+        "ADMath.GradedSingularFamily.commutator_complete_family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "CompletedSpectralTheorem": {
+      "file": "checks/CompletedSpectralTheorem.lean",
+      "source_sha256": "405dab49519dcd967ad64b665d690524400ff6506efe3cd388288a6e3fa74a83",
+      "log_sha256": "4aacba5f77c4b03aed7fa149dd4277fe7d4747ceaba6bfce46861650f6c73ea7",
+      "exit_code": 0,
+      "printed_axioms": {
+        "ADMath.CompletedSpectralTheorem.affine_cone": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedSpectralTheorem.homogeneous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "SpectralAxioms": {
+      "file": "checks/SpectralAxioms.lean",
+      "source_sha256": "d97ad04fe69d544645605c366a0a2289c006eae728a565f5c9223f47d47f328a",
+      "log_sha256": "674853e32ef988927413611a8a9c229dfb43013ae26af8605dd34c47f17ee877",
+      "exit_code": 0,
+      "printed_axioms": {
+        "ADMath.CompletedSpectralTheorem.homogeneous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedSpectralTheorem.affine_cone": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "KernelReplay": {
+      "file": "checks/KernelReplay.lean",
+      "source_sha256": "4bb4a0696c9a16a0577d1752d446fb6891863ac6398b73f23c947c96ade69df2",
+      "log_sha256": "7b1be41b6c0379d241110ebfd6d2a1f203c877ae25248dcf193f945128afaf75",
+      "exit_code": 0,
+      "printed_axioms": {}
+    }
+  }
+}

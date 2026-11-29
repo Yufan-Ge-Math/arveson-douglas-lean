@@ -1,0 +1,1 @@
+'ADMath.RayLocalFrames.hol_fromScaled' depends on axioms: [propext, Classical.choice, Quot.sound]

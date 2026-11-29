@@ -1,0 +1,4 @@
+'ADMath.SingularValues.finite_minmax' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SingularValues.ordered_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SingularValues.summable_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SingularValues.commutator_ordered' depends on axioms: [propext, Classical.choice, Quot.sound]

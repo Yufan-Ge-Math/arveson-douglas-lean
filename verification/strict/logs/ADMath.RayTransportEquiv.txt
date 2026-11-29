@@ -1,0 +1,2 @@
+'ADMath.RayTransportEquiv.equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayTransportEquiv.transport_comp' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ADMath.WienerHolomorphic.interior_derivative_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerHolomorphic.evaluate_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerHolomorphic.eval_component_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerHolomorphic.evaluate_as_power_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerHolomorphic.evaluate_polynomialMap' depends on axioms: [propext, Classical.choice, Quot.sound]

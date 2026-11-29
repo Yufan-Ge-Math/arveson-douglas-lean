@@ -1,0 +1,2 @@
+'ADMath.RayHilbertTransport.transport_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayHilbertTransport.hilbert_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

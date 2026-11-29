@@ -1,0 +1,35 @@
+ADMath.GradientEstimate {d : ℕ} (I : Ideal (ADMath.Poly d)) : Prop
+ADMath.UniversalEndpoint : Prop
+ADMath.HomogeneousArvesonDouglas : Prop
+ADMath.PaperTheorem : Prop
+'ADMath.paper_of_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.paper_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PrincipalIdeal.paper_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeightedDivision.paper_of_weightedDivision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.UnitaryResolution.all_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IntrinsicResolution.tensor_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FixedResolutionLift.uniform_fixed_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveSubmean.chart_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveLineTransition.metric_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialSubmean.submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveChartVolume.normalized_fubiniStudy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveChartTransport.l2Chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveProbabilityGreen.projective_probability_green' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ADMath.ProjectiveNeighborhoodVolume.volume_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveFormGreen.projective_form_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SectionLift.polynomial_of_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.conjecture_of_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArvesonDouglas.Perturbation.split_complex_lifting_of_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.BlockEstimate.compression_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.BlockEstimate.quotient_commutator_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.BlockEstimate.block_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Hodge.rightInverse_of_adjoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Hodge.cycle_right_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Hodge.lift_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.weakEndpoint_of_gradedCutoffs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Hardy.commutator_is_negative_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Hardy.rank_one_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Hardy.weak_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Hardy.strong_schatten' depends on axioms: [propext, Classical.choice, Quot.sound]

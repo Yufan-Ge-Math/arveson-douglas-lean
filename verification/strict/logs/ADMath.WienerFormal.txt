@@ -1,0 +1,5 @@
+'ADMath.WienerFormal.disjoint_offCones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerFormal.polynomialMap_formal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerFormal.simultaneous_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerFormal.complemented_kernel_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerFormal.split_exact_complex' depends on axioms: [propext, Classical.choice, Quot.sound]

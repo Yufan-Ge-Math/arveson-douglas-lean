@@ -1,0 +1,3 @@
+'ADMath.SpectralEndpoint.threshold_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SpectralEndpoint.spectral_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SpectralEndpoint.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]

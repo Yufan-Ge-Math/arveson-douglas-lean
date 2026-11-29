@@ -1,0 +1,6 @@
+'ArvesonDouglas.Counting.cumulativeRank' depends on axioms: [propext]
+'ArvesonDouglas.Counting.prefix_stabilizes' depends on axioms: [propext]
+'ArvesonDouglas.Counting.zero_after_cutoff' depends on axioms: [propext, Quot.sound]
+'ArvesonDouglas.Counting.weakCount' depends on axioms: [propext, Quot.sound]
+'ArvesonDouglas.Counting.cutoff_of_block_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArvesonDouglas.Counting.weakCount_of_block_values' depends on axioms: [propext, Classical.choice, Quot.sound]

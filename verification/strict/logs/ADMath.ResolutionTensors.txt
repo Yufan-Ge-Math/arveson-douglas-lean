@@ -1,0 +1,3 @@
+'ADMath.ResolutionTensors.tensor_substitute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionTensors.affine_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionTensors.chart_matrices' depends on axioms: [propext, Classical.choice, Quot.sound]

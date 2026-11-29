@@ -1,0 +1,3 @@
+'ArvesonDouglas.Division.fixedPoint_near' depends on axioms: [propext, Quot.sound]
+'ArvesonDouglas.Division.formal_iff_range' depends on axioms: [propext, Quot.sound]
+'ArvesonDouglas.Division.bounded_lifting' depends on axioms: [propext, Quot.sound]

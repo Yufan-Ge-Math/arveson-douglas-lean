@@ -1,0 +1,3 @@
+'ArvesonDouglas.Monomial.energy_le_generator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArvesonDouglas.Monomial.energy_eq_degree_of_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ArvesonDouglas.Monomial.polynomial_gradient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

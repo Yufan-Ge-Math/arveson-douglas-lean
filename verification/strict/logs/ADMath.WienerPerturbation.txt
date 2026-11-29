@@ -1,0 +1,3 @@
+'ADMath.WienerPerturbation.local_pair_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerPerturbation.continuous_matrixMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerPerturbation.family_wiener_lifts' depends on axioms: [propext, Classical.choice, Quot.sound]

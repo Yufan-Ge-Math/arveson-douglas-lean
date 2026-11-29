@@ -1,0 +1,3 @@
+'ADMath.SpectralMultiplicity.finite_above' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SpectralMultiplicity.approx_eq_of_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SpectralMultiplicity.approx_eq_of_dense' depends on axioms: [propext, Classical.choice, Quot.sound]

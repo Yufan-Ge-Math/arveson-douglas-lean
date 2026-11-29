@@ -1,0 +1,16 @@
+Source: 250 local modules (248 with declarations), 4335 external dependency modules
+Collected: 7208 local declarations, 4004 safe theorems, 1799 unsafe or partial declarations
+Destination checked: zero local modules and zero local declarations
+Replayed 20/248 declaration-bearing project modules
+Replayed 40/248 declaration-bearing project modules
+Replayed 60/248 declaration-bearing project modules
+Replayed 80/248 declaration-bearing project modules
+Replayed 100/248 declaration-bearing project modules
+Replayed 120/248 declaration-bearing project modules
+Replayed 140/248 declaration-bearing project modules
+Replayed 160/248 declaration-bearing project modules
+Replayed 180/248 declaration-bearing project modules
+Replayed 200/248 declaration-bearing project modules
+Replayed 220/248 declaration-bearing project modules
+Replayed 240/248 declaration-bearing project modules
+KernelReplay VERIFIED: 5409 safe declarations including 4004 theorems

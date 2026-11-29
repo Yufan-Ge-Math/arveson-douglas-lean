@@ -1,0 +1,2 @@
+'ADMath.WeakPolynomial.boundedDegree_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeakPolynomial.represents' depends on axioms: [propext, Classical.choice, Quot.sound]

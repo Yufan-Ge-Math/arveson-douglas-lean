@@ -1,0 +1,3 @@
+'ADMath.ResolutionCompact.continuous_data_coeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionCompact.compact_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionCompact.parameter_resolves' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ADMath.TerminalClosure.exists_regular_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TerminalClosure.dense_open_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TerminalClosure.continuous_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TerminalClosure.resolution_terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TerminalClosure.terminal_closed_on_charts' depends on axioms: [propext, Classical.choice, Quot.sound]

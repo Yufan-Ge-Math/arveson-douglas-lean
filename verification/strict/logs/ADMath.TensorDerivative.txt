@@ -1,0 +1,4 @@
+'ADMath.TensorDerivative.tensor_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TensorDerivative.evaluate_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TensorDerivative.eval_generatorDerivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TensorDerivative.tensor_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

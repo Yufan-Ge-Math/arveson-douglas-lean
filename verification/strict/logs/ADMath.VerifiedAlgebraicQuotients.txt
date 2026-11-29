@@ -1,0 +1,3 @@
+'ADMath.VerifiedAlgebraicQuotients.dimension_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.VerifiedAlgebraicQuotients.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.VerifiedAlgebraicQuotients.compact' depends on axioms: [propext, Classical.choice, Quot.sound]

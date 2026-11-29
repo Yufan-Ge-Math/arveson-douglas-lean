@@ -1,0 +1,4 @@
+'ADMath.ResolutionStages.basis_presents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionStages.kernel_base_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionStages.Stage.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionStages.Stage.zero_space' depends on axioms: [propext, Classical.choice, Quot.sound]

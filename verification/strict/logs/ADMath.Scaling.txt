@@ -1,0 +1,2 @@
+'ADMath.Scaling.scale_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.Scaling.nearby_center' depends on axioms: [propext, Classical.choice, Quot.sound]

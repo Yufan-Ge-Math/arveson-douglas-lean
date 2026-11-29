@@ -1,0 +1,2 @@
+'ADMath.SmoothTestAudit.smooth_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SmoothTestAudit.analytic_compact_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

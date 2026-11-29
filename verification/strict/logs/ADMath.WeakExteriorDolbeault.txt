@@ -1,0 +1,6 @@
+'ADMath.WeakExteriorDolbeault.congr_ae' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeakExteriorDolbeault.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeakExteriorDolbeault.matrix_holomorphic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeakExteriorDolbeault.scalar_component' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeakExteriorDolbeault.of_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeakExteriorDolbeault.unique' depends on axioms: [propext, Classical.choice, Quot.sound]

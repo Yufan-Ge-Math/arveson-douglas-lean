@@ -1,0 +1,4 @@
+ADMath\SinglePatchParametrix.lean:41:56: warning: unused variable `hn`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ADMath.SinglePatchParametrix.patch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SinglePatchParametrix.common' depends on axioms: [propext, Classical.choice, Quot.sound]

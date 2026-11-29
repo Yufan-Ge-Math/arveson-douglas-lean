@@ -1,0 +1,4 @@
+'ADMath.RayMaximalGraph.polynomial_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayMaximalGraph.overlap_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayMaximalGraph.d_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayMaximalGraph.read_ext' depends on axioms: [propext, Classical.choice, Quot.sound]

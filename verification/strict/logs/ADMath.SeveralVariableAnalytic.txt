@@ -1,0 +1,2 @@
+'ADMath.SeveralVariableAnalytic.scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SeveralVariableAnalytic.vector' depends on axioms: [propext, Classical.choice, Quot.sound]

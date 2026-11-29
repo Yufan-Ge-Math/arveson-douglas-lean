@@ -1,0 +1,6 @@
+'ADMath.WienerBallDivision.uniform_from_wiener' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerBallDivision.compact_family_division_of_restriction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ADMath.WienerBallDivision.action_eq_eval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerBallDivision.compact_family_division' depends on axioms: [propext, Classical.choice, Quot.sound]

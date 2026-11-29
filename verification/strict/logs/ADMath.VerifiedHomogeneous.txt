@@ -1,0 +1,4 @@
+'ADMath.VerifiedHomogeneous.projective_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.VerifiedHomogeneous.weighted_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.VerifiedHomogeneous.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.VerifiedHomogeneous.paper' depends on axioms: [propext, Classical.choice, Quot.sound]

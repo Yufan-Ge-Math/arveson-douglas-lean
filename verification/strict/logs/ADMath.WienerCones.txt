@@ -1,0 +1,11 @@
+Try this: ring_nf
+'ADMath.WienerCones.norm_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.piece_norm_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.errorOperator_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.errorOperator_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.exists_small_polyradius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.eventually_small_polyradius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.split_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.bounded_generator_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.generatorMap_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WienerCones.polynomialMap_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]

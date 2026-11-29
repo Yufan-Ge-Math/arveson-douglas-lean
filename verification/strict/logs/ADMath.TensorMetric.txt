@@ -1,0 +1,4 @@
+'ADMath.TensorMetric.power_intertwines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TensorMetric.unit_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TensorMetric.transverse_hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.TensorMetric.contraction_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

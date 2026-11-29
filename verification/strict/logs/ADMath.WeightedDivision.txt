@@ -1,0 +1,5 @@
+ADMath\WeightedDivision.lean:122:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ADMath.WeightedDivision.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeightedDivision.gradient_of_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.WeightedDivision.paper_of_weightedDivision' depends on axioms: [propext, Classical.choice, Quot.sound]

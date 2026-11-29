@@ -1,0 +1,5124 @@
+{
+  "lean": "Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "modules": [
+    {
+      "module": "ADMath.HilbertGauge",
+      "file": "mathlib/ADMath/HilbertGauge.lean",
+      "sha256": "ee6bb22ba222bf3976f3f7bb4b6f4a80cb4eafc2c04ff46ad292c32ddec238a2",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.HilbertGauge.closed_sections": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.HilbertGauge.continuous_pairing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveCurvature",
+      "file": "mathlib/ADMath/ProjectiveCurvature.lean",
+      "sha256": "0b0f31711e6cea2edec9f0363e1e050005c709e3072de832696f87451e09fc90",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveCurvature.physicalGram_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.physical_curvature_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.physical_curvature_uniform": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.physicalGram_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.nakano_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.projector_idempotent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.lineMetric_mixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.curvature_twist": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.twisted_nakano_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCurvature.critical_scale_nakano": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.KahlerChern",
+      "file": "mathlib/ADMath/KahlerChern.lean",
+      "sha256": "21c8336521c9b35231615ad39f37300a074f3f70c93830ade2af9a1539be0ed2",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.KahlerChern.inverse_first": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerChern.christoffel_curvature": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerChern.wirtinger_commute": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerChern.chern_commutator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerChern.twisted_commutator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerChern.commutatorForm_twisted": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerChern.critical_commutatorForm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChartGreen",
+      "file": "mathlib/ADMath/ChartGreen.lean",
+      "sha256": "ba91eb076d02e2263f29b3e22ce107e56bb7ab0cbc5f6a4e6d0b5b2cbd300a08",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChartGreen.adjoint_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartGreen.integral_wirtinger": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartGreen.scalar_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SmoothTestAudit",
+      "file": "mathlib/ADMath/SmoothTestAudit.lean",
+      "sha256": "4009700ce418945790cda43ff183063bce33f55c0ae6a3c263bbb9ceacc45710",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SmoothTestAudit.smooth_test": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SmoothTestAudit.analytic_compact_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GaugeDensity",
+      "file": "mathlib/ADMath/GaugeDensity.lean",
+      "sha256": "15ccfd0e7bfc5616ac49ef9b86a58a00a2844233fffd2b42b39c925c6009aa28",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GaugeDensity.dense_of_scalar_tests": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Statement",
+      "file": "mathlib/ADMath/Statement.lean",
+      "sha256": "0396d3170ce890cde5c3871fec77e5691d299a92309fc0a4f72248f4677fc612",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.Differentiation",
+      "file": "mathlib/ADMath/Differentiation.lean",
+      "sha256": "587db7ab477e3b5b346838fb54689eccbcb12236724f54944339ee931638647f",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.differentiate_presentation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.gradient_of_differentiatedDivision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.IntegratedLift",
+      "file": "mathlib/ADMath/IntegratedLift.lean",
+      "sha256": "78c7075de3cb9b542fce09e2a511a9596b47db09a7196a63a0e70301d726b734",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.IntegratedLift.sphereFactor_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IntegratedLift.integrated_generator_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SphereMoments",
+      "file": "mathlib/ADMath/SphereMoments.lean",
+      "sha256": "6a548fb652efce3561c61f1bfcebfb9dff11036a3bc544e781972e89d62161ec",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SphereMoments.gaussian_sphere": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SphereMoments.eval_scale": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SphereMoments.polynomial_gaussian_sphere": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GaussianFischer",
+      "file": "mathlib/ADMath/GaussianFischer.lean",
+      "sha256": "d5779c3072392ef20bf0fbbbd889e7c0714e0c73d3c39a3c8a4acc9b302d8c38",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GaussianFischer.scalar_mixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GaussianFischer.mixed_integrable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GaussianFischer.product_mixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FischerIdentity",
+      "file": "mathlib/ADMath/FischerIdentity.lean",
+      "sha256": "03895273ee611fc167386b47ce61a00a631a100d45c4fc17374035eec539db15",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FischerIdentity.gaussian_fischer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FischerIdentity.homogeneous_sphere_average": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SphereLift",
+      "file": "mathlib/ADMath/SphereLift.lean",
+      "sha256": "8a5031fa246643b55ffbd331e1f69ad250632d568452246454abe74091603926",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SphereLift.integrated_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveMeasure",
+      "file": "mathlib/ADMath/ProjectiveMeasure.lean",
+      "sha256": "e95332d5b0cb743090cdfc1d4cfe0512cb9ff81255bb040b4c773e30d1c05b3b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveMeasure.hopf_eq_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveMeasure.projective_fischer_moment": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveInvariance",
+      "file": "mathlib/ADMath/ProjectiveInvariance.lean",
+      "sha256": "582215e145bc111b969df7bcb623b7f92f07083a1f6ed190e1c480fa232eae9d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveInvariance.rotate_preserves_surface": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveInvariance.rotate_preserves_projectiveVolume": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Perturbation",
+      "file": "mathlib/ADMath/Perturbation.lean",
+      "sha256": "527ccdcb57b3b6f54a55a42221f4755334c775478bedebb98afa64864809da54",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.Remainder",
+      "file": "mathlib/ADMath/Remainder.lean",
+      "sha256": "2e2aec8ef1d2a7adbd8d08e958a6970744276e63cc50d34933c3f7d299d88ef6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.split_remainder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WienerCones",
+      "file": "mathlib/ADMath/WienerCones.lean",
+      "sha256": "c89eb11cc2f6163a37d2037ffd22b20766a20e771a4dc5e55af314ce7889527e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WienerCones.norm_weighted": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.piece_norm_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.errorOperator_norm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.errorOperator_monomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.exists_small_polyradius": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.eventually_small_polyradius": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.split_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.bounded_generator_division": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.generatorMap_monomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerCones.polynomialMap_monomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WienerHolomorphic",
+      "file": "mathlib/ADMath/WienerHolomorphic.lean",
+      "sha256": "e3f4337d555557749fae8477ab942b5866fd637cea9264e0244878cee0673be4",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WienerHolomorphic.interior_derivative_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerHolomorphic.evaluate_holomorphic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerHolomorphic.eval_component_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerHolomorphic.evaluate_as_power_series": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerHolomorphic.evaluate_polynomialMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CauchyRestriction",
+      "file": "mathlib/ADMath/CauchyRestriction.lean",
+      "sha256": "162744565bb52b0c72bf58af1f25cd087ac48d367f9fc98b802e6ec31b7b262d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CauchyRestriction.coefficient_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CauchyRestriction.geometric_mass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CauchyRestriction.exists_wiener_coefficients": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CauchyReconstruction",
+      "file": "mathlib/ADMath/CauchyReconstruction.lean",
+      "sha256": "700857f439e9d067507bb15c6826d4f44f767e052ead5a111e62e5bbef9a6436",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CauchyReconstruction.coefficient\u2081_hasSum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CauchyReconstruction.coefficient_param_cont": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CauchyReconstruction.reconstruct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CauchyReconstruction.exists_restriction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WienerUniqueness",
+      "file": "mathlib/ADMath/WienerUniqueness.lean",
+      "sha256": "24e7d7a5f9cdd6f1b27a821e442829732d44bebca6ad5466ffa162ee1a077357",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WienerUniqueness.evaluate_injective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerUniqueness.scalar_unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerUniqueness.coefficients_unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.IdealLimits",
+      "file": "mathlib/ADMath/IdealLimits.lean",
+      "sha256": "424bab758116fb6f5b2e10610cf87fe8978385af15800a376825b746507f5ca4",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.IdealLimits.eventually_contains_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IdealLimits.eventually_equal_of_fixed_counts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IdealLimits.exists_stabilizing_subsequence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IdealLimits.finite_monomial_ideals_of_fixed_counts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IdealLimits.hilbertValue_eq_standard_count": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IdealLimits.finite_monomial_ideals_of_hilbert_function": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.KoszulStrands",
+      "file": "mathlib/ADMath/KoszulStrands.lean",
+      "sha256": "6b9bb4370c3202350cd59dffe30717e9ad9fa58b9691952677c83bf5a8510d49",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.KoszulStrands.differential_twist": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ADMath.KoszulStrands.monomial_strand_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KoszulStrands.differential_sq": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ADMath.KoszulStrands.contraction_identity": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FormalInitial",
+      "file": "mathlib/ADMath/FormalInitial.lean",
+      "sha256": "ac624dd20f2171a24e604dd9ae743250506f9f9ed6e928cbbef59927fc8dfc6a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FormalInitial.finite_window": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FormalInitial.polynomial_witness": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FormalInitial.remainder_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FormalInitial.finite_weight_sublevel": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FormalInitial.finite_initial_cones": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FormalInitial.polynomial_standard_basis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FormalInitial.admissible_weights": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.InitialIdeals",
+      "file": "mathlib/ADMath/InitialIdeals.lean",
+      "sha256": "8bc737a4fc6c8292ffdf01175d86a2dff0388810b01ed59e1535a9202258d6bf",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.InitialIdeals.uniform_head_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.InitialIdeals.finite_heads": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.InitialIdeals.hilbertValue_initial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FilteredKoszul",
+      "file": "mathlib/ADMath/FilteredKoszul.lean",
+      "sha256": "461c5bdada7bb3acd7392127bf32133b8d6ece289e3ea3ced0fc139bc2af0fc0",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FilteredKoszul.filtered_koszul_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FilteredKoszul.uniform_koszul_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FilteredKoszul.lift_slice": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FilteredKoszul.twist_differential": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.LinearGeneration",
+      "file": "mathlib/ADMath/LinearGeneration.lean",
+      "sha256": "d831654dee95c1956c8276502fa4345aaabe4f032128ef2835e587d5ceabfdc6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.LinearGeneration.uniform_generation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionStep",
+      "file": "mathlib/ADMath/ResolutionStep.lean",
+      "sha256": "94a094dc09444d8eb1549772ff96a5359934b4f1f613ce892c0070c951daf618",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionStep.free_regular": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionStep.regular_kernel": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionStages",
+      "file": "mathlib/ADMath/ResolutionStages.lean",
+      "sha256": "98b74e539009ec3befba5182835f9eca226427c4cef08eaf862ed47985359ee1",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionStages.basis_presents": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionStages.kernel_base_vanishes": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionStages.Stage.next": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionStages.Stage.zero_space": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionTower",
+      "file": "mathlib/ADMath/ResolutionTower.lean",
+      "sha256": "6fe5bdabf321d4e4cc7d2ab8432556ee86db350b80d248899fca3ab5ec4d6a35",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionTower.exact_at": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionTower.injective_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionTower.consecutive": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionFamily",
+      "file": "mathlib/ADMath/ResolutionFamily.lean",
+      "sha256": "24dbcca6860502282a1c27f9a22581d1ea85e5316116fc5b19fa0a0d86b93a8e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionFamily.kernel_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionFamily.bottom_image": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionFamily.uniform_linear_resolution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Orthogonality",
+      "file": "mathlib/ADMath/Orthogonality.lean",
+      "sha256": "db3696118194c1b27c211fd54f1b8d6963583f57938e42c7550eb4d0eff263f5",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.daPair_self_eq_zero_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.compression_unique_on_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.quotientCore_degree_decomposition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.homogeneous_core_representative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.polynomial_core_representative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.exists_compression": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Adjoints",
+      "file": "mathlib/ADMath/Adjoints.lean",
+      "sha256": "1b5aaeabe3822b6865522facef7e2db7fa53b5e12b7308aeab847d7ec97dc5cf",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.daPair_coordinate_backward": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.backward_mem_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.compressed_coordinate_adjoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.commutatorForm_is_commutator": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Examples",
+      "file": "mathlib/ADMath/Examples.lean",
+      "sha256": "3131b99579a08aaf89566fa974d20cabc11ca4ebec09c5187c4238873a045c8a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.gradientEstimate_bot": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.gradientEstimate_coordinate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CoordinatePowers",
+      "file": "mathlib/ADMath/CoordinatePowers.lean",
+      "sha256": "d7946a438e8619c4a7d8bd9cb5467c818b28e77867d606b000cfcbdeb401068c",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.fischerSq_coordinate_gain": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.gradientEstimate_coordinate_power": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.MonomialIdeals",
+      "file": "mathlib/ADMath/MonomialIdeals.lean",
+      "sha256": "f2389c190ac3df360e7dbab98ee74fb00bfb3cf6f0cc78927423a1b1a5605443",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MonomialIdeals.graded": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MonomialIdeals.represents_compression": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MonomialIdeals.projected_gradient_sq_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MonomialIdeals.gradientEstimate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PolynomialBlocks",
+      "file": "mathlib/ADMath/PolynomialBlocks.lean",
+      "sha256": "cef508f6bca9041a96064c29684cd17515b9d7998f9bf9008dc725d07c38cb12",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PolynomialBlocks.coordinate_contract": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialBlocks.derivative_eq_scaled_backward": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialBlocks.free_recurrence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialBlocks.defect_bound_of_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialBlocks.homogeneous_commutator_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ZeroDimension",
+      "file": "mathlib/ADMath/ZeroDimension.lean",
+      "sha256": "26e6d59e29b3cb3708b283aec9be4d0aac4b106efdc9b344c93b7d4f8d27ebba",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.zero_dimension_quotient_finite": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.coreToAlgebraicQuotient_injective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.coreToAlgebraicQuotient_surjective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.zero_dimension_core_finite": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CompletedQuotient",
+      "file": "mathlib/ADMath/CompletedQuotient.lean",
+      "sha256": "6afbbeff724fe700c46ed038a7db137cc5070ba5d43f2806820c3681c88e4a18",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CompletedQuotient.core_dense": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedQuotient.finite_quotient_of_dim_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedQuotient.compressed_embed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedQuotient.adjoint_embed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedQuotient.commutator_pair_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedQuotient.completed_approximation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedQuotient.weak_completed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompletedQuotient.strong_completed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GradedPieces",
+      "file": "mathlib/ADMath/GradedPieces.lean",
+      "sha256": "491d3c9fe2327b226d5e20e013ccc7690b2fdd54b16fac04d603a3b4fa0e140c",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GradedPieces.component_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineChart",
+      "file": "mathlib/ADMath/AffineChart.lean",
+      "sha256": "66752cf1c3db5a5e4cbc78c66959a49a97f3949ee42189c2c3f8635036a18329",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineChart.resolution_chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineChart.exact_chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineChart.injective_chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineHomogenization",
+      "file": "mathlib/ADMath/AffineHomogenization.lean",
+      "sha256": "67c57874fd1a5dc8b7ec5e5355e32ad1df56715ade1a114a055aa40d69374113",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineChart.existsUnique_homogeneous_lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineChart.restrict_injective_homogeneous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PolynomialGrowth",
+      "file": "mathlib/ADMath/PolynomialGrowth.lean",
+      "sha256": "fd644f988a94a7aa4311db1af2c3136d3d6df88443dbae768e14337d0f9de6d9",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PolynomialGrowth.high_coeff_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialGrowth.polynomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialGrowth.unique_homogeneous_section": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionFrames",
+      "file": "mathlib/ADMath/ResolutionFrames.lean",
+      "sha256": "236a0ae213ec1fb5ea3eca3d40579147fbc6b7263213212add11e3fc848fb747",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionFrames.resolves_of_frames": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionFrames.uniform_frame_criterion": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CompactFrames",
+      "file": "mathlib/ADMath/CompactFrames.lean",
+      "sha256": "1fa9df080c04925ee672ee796d0e61858f479a7cf4fe922aa79d905c83269c54",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CompactFrames.parameterCompactSpace": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompactFrames.isClosed_membership": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompactFrames.exists_frame_of_submodules": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionCompact",
+      "file": "mathlib/ADMath/ResolutionCompact.lean",
+      "sha256": "9e9e8f9e9b6f73e33ad25e4549a4a242380f0ce65e0e279bb9fe51a14234d8db",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionCompact.continuous_data_coeff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionCompact.compact_param": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionCompact.parameter_resolves": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionRealization",
+      "file": "mathlib/ADMath/ResolutionRealization.lean",
+      "sha256": "4701df06dc0fa0614e0f01a7f655658a45c460c4428ee91bf16da0cd06ec6412",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionRealization.choose_frame": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionRealization.realize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GradedFamily",
+      "file": "mathlib/ADMath/GradedFamily.lean",
+      "sha256": "4686a3f54aa6d1f8da9473097866c5a499b2e0bfee5071b7fa50f155859df3a5",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GradedFamily.reconstruct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GradedFamily.idealSlice_ideal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.HilbertFamily",
+      "file": "mathlib/ADMath/HilbertFamily.lean",
+      "sha256": "9cc258dac10d29ebce521c7fca920018d693da887c0638f14ede63decf04248c",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.HilbertFamily.closed_incidence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.HilbertFamily.hilbert_toIdeal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.HilbertFamily.realize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionParameter",
+      "file": "mathlib/ADMath/ResolutionParameter.lean",
+      "sha256": "dbda4050260997b32f695a5796fc84365bc9734fc1b2256a1ff692bb093cfa9f",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionParameter.continuous_coeff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionParameter.compact_resolution_family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Scaling",
+      "file": "mathlib/ADMath/Scaling.lean",
+      "sha256": "59ccb67da3abca6259147b243ed858c689660dc09f469c133a21b104f582d8ed",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.Scaling.scale_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Scaling.nearby_center": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.TensorMetric",
+      "file": "mathlib/ADMath/TensorMetric.lean",
+      "sha256": "ddb4a47e7aef4241c1b74c6121cf0b3f70a2aed5f036c2988c9d92edf230933d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.TensorMetric.power_intertwines": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TensorMetric.unit_contraction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TensorMetric.transverse_hilbert": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TensorMetric.contraction_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionScaling",
+      "file": "mathlib/ADMath/ResolutionScaling.lean",
+      "sha256": "18705688804b96b8725d7baaeb4a2743166bf7fd2995a0fd38cdce060ea7499f",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionScaling.transverseChange": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionScaling.image_hilbert": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionScaling.compact_scaled_resolution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GradientTail",
+      "file": "mathlib/ADMath/GradientTail.lean",
+      "sha256": "897fbc6663e74409d7fdf2c7caf6980cdcdd223e24efc39e0ec243103a5c3729",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GradientTail.fischer_gradient_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GradientTail.gradientEstimate_of_tail": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.TensorDerivative",
+      "file": "mathlib/ADMath/TensorDerivative.lean",
+      "sha256": "4b0ccc2ceca344a5950fc1dd7216891d5827e752e5f4eed998f50bf37af7f568",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.TensorDerivative.tensor_symmetric": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TensorDerivative.evaluate_tensor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TensorDerivative.eval_generatorDerivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TensorDerivative.tensor_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionTensors",
+      "file": "mathlib/ADMath/ResolutionTensors.lean",
+      "sha256": "8b7abfd3e65c27b3971d8093c310967f5e756e3b8055ebbdfb9dc5e83b18b296",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionTensors.tensor_substitute": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionTensors.affine_pullback": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ResolutionTensors.chart_matrices": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ConeSections",
+      "file": "mathlib/ADMath/ConeSections.lean",
+      "sha256": "1cf3550fb2c791eb55f6c5efdc344ea38e57e00890bb7f1c58b00b1956db6e62",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ConeSections.global_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ConeSections.represents": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ConeSections.holomorphic_of_closed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ComplexDilation",
+      "file": "mathlib/ADMath/ComplexDilation.lean",
+      "sha256": "1fc2650a6bcf2ef057dc6a0c543602069c6c57f7eb5a8be08cba20840dd1ce56",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ComplexDilation.integral_smul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineGaussian",
+      "file": "mathlib/ADMath/AffineGaussian.lean",
+      "sha256": "76209ebc3645cbf118dfe10b4660731983b30409980c05604c2d455bc1f695e8",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineGaussian.integral_ratio": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineGaussian.scalar_radial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.HopfCoordinates",
+      "file": "mathlib/ADMath/HopfCoordinates.lean",
+      "sha256": "7c23b502f84c6373722a05f474d7e302c3f09cd9b963d36a3143be33f923639d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.HopfCoordinates.integral_chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.HopfCoordinates.angular_gaussian": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChartMetricGreen",
+      "file": "mathlib/ADMath/ChartMetricGreen.lean",
+      "sha256": "beedb4044bc3d11bb1467170b22512f34bc3dfd54a0cf607307466fbe0598f1b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChartMetricGreen.physical_det": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartMetricGreen.twisted_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChartChernAdjoint",
+      "file": "mathlib/ADMath/ChartChernAdjoint.lean",
+      "sha256": "79b7762b81446c4c367051b544271bcdd0addf2630ed4914e3b4ea3c8b7d933e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChartChernAdjoint.adjoint_eq_chern": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartChernAdjoint.adjoint_twisted_center": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FormCurvature",
+      "file": "mathlib/ADMath/FormCurvature.lean",
+      "sha256": "4e03151bbfe280ece2da6213cbceb0b7fec840220d15ae7a030ad8f322bc52ba",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FormCurvature.incidence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FormCurvature.critical_form_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.KahlerForm",
+      "file": "mathlib/ADMath/KahlerForm.lean",
+      "sha256": "d76b3796358c0532d9c3a871cbcd75bd4aabbf56ff7ca5dd23888dc20e975663",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.KahlerForm.create_pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerForm.exteriorForm_twisted": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerForm.critical_exteriorForm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChartFormsGreen",
+      "file": "mathlib/ADMath/ChartFormsGreen.lean",
+      "sha256": "e2a1f8ff6b48f060331339bb410458c079108c3ace9119bf59092fe229f275a6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChartFormsGreen.form_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartFormsGreen.dbar_formula": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FubiniStudyChart",
+      "file": "mathlib/ADMath/FubiniStudyChart.lean",
+      "sha256": "a855751950b90a3d3a3f11e2d1cc2e2015b0359ce643e85d727a2a43646d8614",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FubiniStudyChart.volume_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FubiniStudyChart.potential_hessian": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FubiniStudyChart.det_hessian": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FubiniStudyChart.dual_eq_inverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveChartVolume",
+      "file": "mathlib/ADMath/ProjectiveChartVolume.lean",
+      "sha256": "47030567ce921f27fbb422f23032fb1c1a8a48b77e8249eae4e075f919154999",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveChartVolume.map_coords": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveChartVolume.weight_is_volume_factor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveChartVolume.normalized_fubiniStudy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.MovingTensorNorm",
+      "file": "mathlib/ADMath/MovingTensorNorm.lean",
+      "sha256": "5b49804cb2df5a63fc8ded2664f2ea96ec03486af28e2a75d2314bd48a7d8f8e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MovingTensorNorm.choose_unitary": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MovingTensorNorm.scaled_chart_comparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MovingTensorNorm.compare": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveAtlas",
+      "file": "mathlib/ADMath/ProjectiveAtlas.lean",
+      "sha256": "f87b5de82025a509968421e70e1428a40543be280e1b4c86d6c19ec88b47c428",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveAtlas.homeomorph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveAtlas.hyperplane_null": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveAtlas.holomorphic_transition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveChartTransport",
+      "file": "mathlib/ADMath/ProjectiveChartTransport.lean",
+      "sha256": "e998b8b9e5e65ffd1a8e8449fe4705c14159b2cd7d22ce31136f7d3dc31e1a88",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveChartTransport.affine_preserving": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveChartTransport.l2Chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveOneForms",
+      "file": "mathlib/ADMath/ProjectiveOneForms.lean",
+      "sha256": "6a4242bf73b58fc55bb719755b0dffcea7fe3d19f1501e87e5f905089ffc2295",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveOneForms.cotangent_inverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveOneForms.det_metric": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveOneForms.dbar_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveOneForms.projective_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AlternatingGram",
+      "file": "mathlib/ADMath/AlternatingGram.lean",
+      "sha256": "b6e676e397c7daf2aff09b9df214c0d60b37692e3456f69cfe0281a4bdc4b80b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AlternatingGram.minorGram_det": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AlternatingGram.ordered_binet": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveFormGreen",
+      "file": "mathlib/ADMath/ProjectiveFormGreen.lean",
+      "sha256": "b28c7b4d0a2456506919790a3010b98b13761673501ff7ab08a5e0229e2af304",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveFormGreen.formMetric_det": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveFormGreen.dbar_apply": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveFormGreen.projective_form_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveProbabilityGreen",
+      "file": "mathlib/ADMath/ProjectiveProbabilityGreen.lean",
+      "sha256": "e799fadd8d1bdd8d2c0d707c274bbe0748b5677f1ff084f6f0d3cf28bf9302b8",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveProbabilityGreen.projective_probability_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveHilbertGauge",
+      "file": "mathlib/ADMath/ProjectiveHilbertGauge.lean",
+      "sha256": "ddfcdd67cfa5e96543bbc157584a7e440a5d79cbadc266c0150331ffee352eb7",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveHilbertGauge.hilbert_pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveHilbertGauge.gram": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveHilbertGauge.left_inverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakDolbeault",
+      "file": "mathlib/ADMath/WeakDolbeault.lean",
+      "sha256": "4e96f03a1c210a0b944a592971e095dee99475ffc64639af8bf068d9686e06ba",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakDolbeault.regularize_holomorphic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Cech",
+      "file": "mathlib/ADMath/Cech.lean",
+      "sha256": "f23e266889bdd0f0cfee60ee80f66a5b6f035ed155fb998dea4c72fe8f18e7b2",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.Cech.faces_faces": [
+          "propext"
+        ],
+        "ADMath.Cech.augmentation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ADMath.Cech.partition_faces": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ADMath.Cech.differentiate_cutoffs": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ADMath.Cech.glued_overlap": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ShrinkingCochains",
+      "file": "mathlib/ADMath/ShrinkingCochains.lean",
+      "sha256": "84de9fc86c5044969b0f967e0403e2d9fc8699d878604418f66c57e2c7b5bc95",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ShrinkingCochains.lift_faces": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ShrinkingCochains.exists_tower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ShrinkingCochains.near_of_common_ball": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ShrinkingCochains.choose_radii": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PartitionedCochains",
+      "file": "mathlib/ADMath/PartitionedCochains.lean",
+      "sha256": "51ab5fec3505eac793fc32c4c948c08186af358d1e5e6e9bf5a282138c2a97af",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PartitionedCochains.partition_layer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PartitionedCochains.dbar_cutoff_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PartitionedCochains.first_overlap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PartitionedCochains.first_overlap_of_layers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ExteriorDolbeault",
+      "file": "mathlib/ADMath/ExteriorDolbeault.lean",
+      "sha256": "9b759a7d4c282a8fa9a6d9c4fdd5a90e3cb776fee2fd4e02f806bc6b40f1bc1f",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ExteriorDolbeault.dbar_wedge_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ExteriorDolbeault.dbar_square": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SeveralVariableAnalytic",
+      "file": "mathlib/ADMath/SeveralVariableAnalytic.lean",
+      "sha256": "843ce8d7717545362dbab08ae0c6f5d92c658100beb08476008483ad3ff8cbff",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SeveralVariableAnalytic.scalar": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SeveralVariableAnalytic.vector": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakExteriorDolbeault",
+      "file": "mathlib/ADMath/WeakExteriorDolbeault.lean",
+      "sha256": "89a35940de490417b995a8ea521ad74ca36ef0399fcf5af4da0d5f0be5fc9372",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakExteriorDolbeault.congr_ae": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakExteriorDolbeault.square": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakExteriorDolbeault.matrix_holomorphic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakExteriorDolbeault.scalar_component": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakExteriorDolbeault.of_smooth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakExteriorDolbeault.unique": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakGaugeGraph",
+      "file": "mathlib/ADMath/WeakGaugeGraph.lean",
+      "sha256": "4e1b46fdbd2ff10d14ca568e35edbc091db7c63433d0590d2754a28924f2be5d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakGaugeGraph.continuous_entry": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakGaugeGraph.closed_maximal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakGaugeGraph.complex": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveMaximal",
+      "file": "mathlib/ADMath/ProjectiveMaximal.lean",
+      "sha256": "ea8bb12fb7f9b5fb6adf8de683cb14fc722e710e73608faabf4ffa0efbffa9ec",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveMaximal.closed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveMaximal.closed_bottom": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineMaximalDensity",
+      "file": "mathlib/ADMath/AffineMaximalDensity.lean",
+      "sha256": "e4dfd7053017eaa2ed197d1a6220b8fbae0438d83f19f79e86ae9e441cc3037a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineMaximalDensity.projective_dense": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.MatrixBochner",
+      "file": "mathlib/ADMath/MatrixBochner.lean",
+      "sha256": "5088fe95bc3e8842a89e0b0528716cd6f7218a524cd796f21cbdae2a1f3ff5d1",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MatrixBochner.twisted_polarized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.MatrixOneBochner",
+      "file": "mathlib/ADMath/MatrixOneBochner.lean",
+      "sha256": "9f7dd3be691ccf0692ab6b1cf02e763f1cadb52527221ecad4c3b485ffc65a3b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MatrixOneBochner.twisted_bochner": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ExteriorIncidence",
+      "file": "mathlib/ADMath/ExteriorIncidence.lean",
+      "sha256": "20ab388a1a7afb6ed8e9f90c40365dadedeaa4a521859b6b3ca735fcb531bf69",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ExteriorIncidence.car": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.MatrixExteriorBochner",
+      "file": "mathlib/ADMath/MatrixExteriorBochner.lean",
+      "sha256": "18b115d6dddcb90065136c51fc19e42a957a2f9b770ce9bc6930213372b50c15",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MatrixExteriorBochner.twisted_euclidean_bkn": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveRaisedOne",
+      "file": "mathlib/ADMath/ProjectiveRaisedOne.lean",
+      "sha256": "79b2c1e3ac9b22a141747eaaad5fd1fcadc1d0a4f2eaac84e473b105eca95705",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveRaisedOne.twisted_adjoint_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveTorsion",
+      "file": "mathlib/ADMath/ProjectiveTorsion.lean",
+      "sha256": "a88a26568208eea17b5ed483fb70a9c81b30e8c2ffe7d406ebfd76a41e6c90e7",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveTorsion.torsion_free": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveOneEnergy",
+      "file": "mathlib/ADMath/ProjectiveOneEnergy.lean",
+      "sha256": "1bc8b467b7b4e7fe0b35313cf0c0703422fb08e4f42374485242411e1ebbb538",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveOneEnergy.twisted_bochner": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineCurvatureBarrier",
+      "file": "mathlib/ADMath/AffineCurvatureBarrier.lean",
+      "sha256": "4b9826cf10b7d5a9dbb52e7f1ca911113401ebbcc49291ec009d9dd1070f5fc1",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineCurvatureBarrier.uniform_levi_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineCurvatureBarrier.penalty_levi": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveLineBochner",
+      "file": "mathlib/ADMath/ProjectiveLineBochner.lean",
+      "sha256": "0b0d7c1a56e8b4bdb8185bdd7901f4cc6773834ec6ab301ab1f1aec2378c89e3",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveLineBochner.line_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLineBochner.polarized_bochner": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ScalarChernTwist",
+      "file": "mathlib/ADMath/ScalarChernTwist.lean",
+      "sha256": "889b1cdb421d5801d79c552b5d97106c85cf9142c9c55ad24ad741273244014a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ScalarChernTwist.projective_penalty_curvature": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineProjectiveComparison",
+      "file": "mathlib/ADMath/AffineProjectiveComparison.lean",
+      "sha256": "393be5b257d67a7eca4514beb1e168dd31f48a949c3c18eef50752479e59dac7",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineProjectiveComparison.global_integral": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineProjectiveComparison.local_integral": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineProjectiveComparison.global_comparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineProjectiveComparison.local_comparison": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakHodge",
+      "file": "mathlib/ADMath/WeakHodge.lean",
+      "sha256": "c1ec7452a7a16258727b3be0be3fdc64edf870972d1fc1c72506ce14ae54d629",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.ClosedComplex",
+      "file": "mathlib/ADMath/ClosedComplex.lean",
+      "sha256": "0b8879eb33c760e56d71852985b3cb7e0882cd7064022a90c6cc7b3e2862e228",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ClosedComplex.mem_graph_of_pairing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ClosedComplex.onto_of_adjoint_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ClosedComplex.lift_cycle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ApproximateCorrection",
+      "file": "mathlib/ADMath/ApproximateCorrection.lean",
+      "sha256": "edd8501b451a43ebd7f769c601235759389d4a37e02b9b7e58341759e19d0b12",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ApproximateCorrection.exact_of_approx": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakPolynomial",
+      "file": "mathlib/ADMath/WeakPolynomial.lean",
+      "sha256": "cc522bf253da809cd7c964c8d85091074054443b67c777606914402a47bb1c33",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakPolynomial.boundedDegree_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakPolynomial.represents": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineMollifierCore",
+      "file": "mathlib/ADMath/AffineMollifierCore.lean",
+      "sha256": "eb2f8e2bf354f29b79b097a1073d69cc020a75d259674130072be48b21206072",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.MollifierL2",
+      "file": "mathlib/ADMath/MollifierL2.lean",
+      "sha256": "e9619f4c3701fc0028f5264cf97010c903a5160e57f0dfe5a726c23a68d57ea9",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MollifierL2.strong": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineJointCore",
+      "file": "mathlib/ADMath/AffineJointCore.lean",
+      "sha256": "576376af9d771dcabf9f7369a469704dafa649930784ae8c8cb118bbd2cfe2bd",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineJointCore.joint_graph_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChernJointCore",
+      "file": "mathlib/ADMath/ChernJointCore.lean",
+      "sha256": "3c7955f2dce69d8cd7b0311041b5533669416cd4fc6582f97bdf44a048947106",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChernJointCore.compact_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChernAdjointDomain",
+      "file": "mathlib/ADMath/ChernAdjointDomain.lean",
+      "sha256": "4b5360319e45b9c096d5f545f41214c8556d0f61d507e2e89a0c37ff90f77c66",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChernAdjointDomain.weak_of_full": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChernAdjointDomain.weak_of_adjointTests": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakSymbolCutoff",
+      "file": "mathlib/ADMath/WeakSymbolCutoff.lean",
+      "sha256": "13a197f4c1776085a64be3d31e2861718d7df877faf8c7fef3282921f36b57f2",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.AffineExhaustion",
+      "file": "mathlib/ADMath/AffineExhaustion.lean",
+      "sha256": "be76d1b2849b2ec1ec635bcbe6d06f23e18aa72cacf94bc5a734e28e233a3c45",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.CompactGaugeCore",
+      "file": "mathlib/ADMath/CompactGaugeCore.lean",
+      "sha256": "1fbf69476c4709b23f153a0bc40227bfa75905ce63c12634c7d0be49278b2977",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.ChernWeightedExhaustion",
+      "file": "mathlib/ADMath/ChernWeightedExhaustion.lean",
+      "sha256": "d9e046e4eb3873d6db57c0b6ce05857a4bd2b4ee5092525abda65b3d44653c60",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.ChernStrongCore",
+      "file": "mathlib/ADMath/ChernStrongCore.lean",
+      "sha256": "5f510ee2064fd9deb9ca8f0865e8d06f76a94b964f142c88ae1c21dfbc34e16b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChernStrongCore.global_core": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.TranslatedSlotScale",
+      "file": "mathlib/ADMath/TranslatedSlotScale.lean",
+      "sha256": "240032021fbb94c01de873402a7898feb022178462edd30749d57560a4ec75e2",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.TranslatedSlotScale.scaled_translate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.TranslatedTensorBound",
+      "file": "mathlib/ADMath/TranslatedTensorBound.lean",
+      "sha256": "b52787289dfb4a2bfe408e5defbd4c7f62579baae40738c2c13987cbc24cc7ad",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.TranslatedTensorBound.model_hessian_uniform": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.TranslatedPhysicalHessian",
+      "file": "mathlib/ADMath/TranslatedPhysicalHessian.lean",
+      "sha256": "dd57d81d081bb9c6765d43d7bc7ad375f645333348ef57156747749454557465",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.TranslatedPhysicalHessian.physical_hessian_uniform": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffinePhysicalNakano",
+      "file": "mathlib/ADMath/AffinePhysicalNakano.lean",
+      "sha256": "83d6f8a659aa9c9b5808ccbd5829a42e729ae3063056baf1e350ecc1353698a5",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffinePhysicalNakano.physical_nakano_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffinePhysicalNakano.nakano_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PenalizedNakano",
+      "file": "mathlib/ADMath/PenalizedNakano.lean",
+      "sha256": "2c5be7a9030bb8f5819b93343b6bd1826d81c8fa6e143d266e957cfcd2c70c62",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PenalizedNakano.critical": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PenalizedExteriorGap",
+      "file": "mathlib/ADMath/PenalizedExteriorGap.lean",
+      "sha256": "09daabd66310bd67f54a124bf7aeee3f88ff463181b48cf778c453aef88e08fc",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PenalizedExteriorGap.test_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PenalizedExteriorGap.curvature_integral": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PenalizedExteriorGap.face_count": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FiberGaugeEnergy",
+      "file": "mathlib/ADMath/FiberGaugeEnergy.lean",
+      "sha256": "da64761257d4947eddc8d535bc46557662d1a54cc387e00423040ce727a199ee",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.AffineJets",
+      "file": "mathlib/ADMath/AffineJets.lean",
+      "sha256": "05b402a2bfc1bf37e2607220263f4a9a602e803b1de1c6876d513d3b7b5b1fe4",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineJets.mem_pow_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineFormalCompletion",
+      "file": "mathlib/ADMath/AffineFormalCompletion.lean",
+      "sha256": "063918f478cc889460c06d1cfc2de9c83ef68ed95a4ca6e6a841ebfab282229d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineJets.completionMap_bijective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineJets.flat_series": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineFormalExactness",
+      "file": "mathlib/ADMath/AffineFormalExactness.lean",
+      "sha256": "c1f10226817d5ca3c78a60377c2230b19257437c5ad1f923711704ccff544bbd",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineJets.resolution_formal_at": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineJets.resolution_formal_chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineJets.exact_series": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineJets.injective_series": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PolynomialSubmean",
+      "file": "mathlib/ADMath/PolynomialSubmean.lean",
+      "sha256": "975817dfe9bf02b962375d8859e6a6595a406fc79fd9e9fb82cd676cd16f5e2e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PolynomialSubmean.mean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialSubmean.submean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeightedAffineDegree",
+      "file": "mathlib/ADMath/WeightedAffineDegree.lean",
+      "sha256": "7e83886c2644e6641dad780cb315b9e8e9521ea313598f4dfc09baafbb23cc8d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeightedAffineDegree.degree_le": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.HyperplaneCutoff",
+      "file": "mathlib/ADMath/HyperplaneCutoff.lean",
+      "sha256": "06c17b3f62c00d13d49a9d83d65d50904eedc974fca363dbef6f0f578b7be9c6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.HyperplaneCutoff.derivative_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.HyperplaneCutoff.measure_cylinder": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.HyperplaneRemovability",
+      "file": "mathlib/ADMath/HyperplaneRemovability.lean",
+      "sha256": "4631be67fbe97edfe4410b8ae61ad12f4758e6660320044443f7829596565696",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.HyperplaneRemovability.removable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.HyperplaneRemovability.derivative_pair_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.MaximalDescent",
+      "file": "mathlib/ADMath/MaximalDescent.lean",
+      "sha256": "b4a0c925694eee38fbca561e72eae5c5dad64b31c40bc5a4c1c0417c5818a707",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MaximalDescent.correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PenalizedGauge",
+      "file": "mathlib/ADMath/PenalizedGauge.lean",
+      "sha256": "6c86694038ec999a11296822eedf2bee29c3f7784325f730c1cb00542b3a08ab",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PenalizedGauge.physical_gauge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveChartCapacity",
+      "file": "mathlib/ADMath/ProjectiveChartCapacity.lean",
+      "sha256": "ad5982fc014d3c0bc7a180849bc938deb8e24459e9ea0e782ef643e0215e43cc",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveChartCapacity.energy_tends_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveChartCapacity.shell_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveLineGraph",
+      "file": "mathlib/ADMath/ProjectiveLineGraph.lean",
+      "sha256": "4ac9695dfa08e15e862c24ee6770a8bdd074ea8d22a4ff627e2029782fb2d29a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveLineGraph.graph_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLineGraph.graph_approximation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLineGraph.commutator_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Descent",
+      "file": "mathlib/ADMath/Descent.lean",
+      "sha256": "7febd70eac5242f4267b650525e9444a64901689474334e1a97bb9db5dd8244b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.Descent.downward_correction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Descent.terminal_closed_of_injective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.TerminalClosure",
+      "file": "mathlib/ADMath/TerminalClosure.lean",
+      "sha256": "e0a67b3383672be66660a26caeaf3daa2aaee3fb0b8137a62bd2b972edd7bfca",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.TerminalClosure.exists_regular_polynomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TerminalClosure.dense_open_injective": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TerminalClosure.continuous_sections": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TerminalClosure.resolution_terminal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.TerminalClosure.terminal_closed_on_charts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GluedDolbeault",
+      "file": "mathlib/ADMath/GluedDolbeault.lean",
+      "sha256": "8d9e128a014b28af532c79facf5277caee062c9a2a5fbd09665b794d647afd5b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GluedDolbeault.terminal_matrix": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GluedDolbeault.terminal_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GluedDolbeault.smooth_glued": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GluedDolbeault.dbar_glued": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GluedDolbeault.overlap_of_layers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GluedDolbeault.augmentation_of_layer": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveNeighborhoodVolume",
+      "file": "mathlib/ADMath/ProjectiveNeighborhoodVolume.lean",
+      "sha256": "c5a96ea1469b7854d6db650f571c8e7f4f7478e9ba38f602da7de6826c237672",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveNeighborhoodVolume.volume_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WienerFormal",
+      "file": "mathlib/ADMath/WienerFormal.lean",
+      "sha256": "495d837432a165e03e31dba485eb5ebe89171885fcaed2537bb7bf4a1ddcceb7",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WienerFormal.disjoint_offCones": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerFormal.polynomialMap_formal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerFormal.simultaneous_split": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerFormal.complemented_kernel_range": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerFormal.split_exact_complex": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WienerContinuity",
+      "file": "mathlib/ADMath/WienerContinuity.lean",
+      "sha256": "90047ad7fccd3dadde146ee10be6c8720db66ec4de04f86eb0805b2cfe31531c",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WienerContinuity.polynomialMap_expand": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerContinuity.continuous_polynomialMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WienerPerturbation",
+      "file": "mathlib/ADMath/WienerPerturbation.lean",
+      "sha256": "ed605224d39d46dff6f177ba87b463b4a3f90c8580f009a24b058b10a97bf7c6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WienerPerturbation.local_pair_lifts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerPerturbation.continuous_matrixMap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerPerturbation.family_wiener_lifts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.LocalFamily",
+      "file": "mathlib/ADMath/LocalFamily.lean",
+      "sha256": "b7c526235c1c4e24e65e6bb1bdaf3d810baebceb7c329e6ae6458ccd9469f4b2",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.restrict_division": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.uniform_bottom_division": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WienerBallDivision",
+      "file": "mathlib/ADMath/WienerBallDivision.lean",
+      "sha256": "eedae42eddfd0e104ce9bc5b399ba3b073ff87b53e325e78938f7f80d6cde0e5",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WienerBallDivision.uniform_from_wiener": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerBallDivision.compact_family_division_of_restriction": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerBallDivision.action_eq_eval": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WienerBallDivision.compact_family_division": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.EuclideanDivision",
+      "file": "mathlib/ADMath/EuclideanDivision.lean",
+      "sha256": "339d2ec6fd7b9533a91e7eeb48fec95d28f2c890cb231c55f932a1481c7586d5",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.EuclideanDivision.compact_family_division": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineFamily",
+      "file": "mathlib/ADMath/AffineFamily.lean",
+      "sha256": "d080145d3392045700a1556df99cf397c936e02f714d9b01470a7368647a0666",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineFamily.coeff_continuous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineFamily.uniform_affine_division": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ScaledFamily",
+      "file": "mathlib/ADMath/ScaledFamily.lean",
+      "sha256": "c6068f8b41786113ecb64e3003c7710639e4763ed011470596fd1ac57dda7492",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ScaledFamily.chartMatrix_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ScaledFamily.uniform_scaled_resolution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.BallLocalisation",
+      "file": "mathlib/ADMath/BallLocalisation.lean",
+      "sha256": "b58a3103b48b8dba064bce40aa4b4fb4bf36e682df02b76f0581a2235490adf9",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.BallLocalisation.ball_integral": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.BallLocalisation.local_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.BallLocalisation.frame_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.MovingFrame",
+      "file": "mathlib/ADMath/MovingFrame.lean",
+      "sha256": "395aa92bbc713c2531fa6ca8325453788a825d0ff3ab6f030af5fe64346db021",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.MovingFrame.uniform_bottom": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MovingFrame.bottom_local_lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MovingFrame.center_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MovingFrame.normalized_chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.MovingFrame.critical_line": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ResolutionEmbedding",
+      "file": "mathlib/ADMath/ResolutionEmbedding.lean",
+      "sha256": "5a357e531cd00006f0b349ab4ab7047939829930db3ddbc2b8e5d5fdf42c3b73",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ResolutionEmbedding.compact_isometry": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SyzygyMetric",
+      "file": "mathlib/ADMath/SyzygyMetric.lean",
+      "sha256": "646941a64016d6a827d5b802418aaf96a1f1d4cf5fdcd330e71410f032dedf20",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SyzygyMetric.uniform_local": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SyzygyMetric.power_embed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SyzygyMetric.center": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.UnitaryResolution",
+      "file": "mathlib/ADMath/UnitaryResolution.lean",
+      "sha256": "604f74f25a2230f41aecd76c7804bc00afc60eac154a4a04f852def8b6d21404",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.UnitaryResolution.all_centers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.UnitaryResolution.rotate_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveSubmean",
+      "file": "mathlib/ADMath/ProjectiveSubmean.lean",
+      "sha256": "a40c515907bcd066243e9883cdd39ba49a8dd44b6a7bb8fa77532d732f1079b1",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveSubmean.chart_submean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.IntrinsicResolution",
+      "file": "mathlib/ADMath/IntrinsicResolution.lean",
+      "sha256": "20301a7d34300c80f410a8230fd0b08c06a213d02e49da8e801be576fbdfd586",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.IntrinsicResolution.exists_frame_change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IntrinsicResolution.pointwise_naturality": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IntrinsicResolution.tensor_image_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FixedResolutionLift",
+      "file": "mathlib/ADMath/FixedResolutionLift.lean",
+      "sha256": "fc4cf247d08485d1093404440756f303f6007bd38548b2c6676e1ed597b58e91",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FixedResolutionLift.uniform_fixed_resolution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FixedResolutionLift.coords_chain": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FixedResolutionLift.compatible_coords": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveChordal",
+      "file": "mathlib/ADMath/ProjectiveChordal.lean",
+      "sha256": "094639c7d047fdf4e3247174f555a46d364a5ec497d750f7603a3533150f50e0",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveChordal.chart_dist_sq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveChordal.ball_to_chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectivePacking",
+      "file": "mathlib/ADMath/ProjectivePacking.lean",
+      "sha256": "39ee05fe063b88baf121b3c8cebb475e6d059f9ba7e3bedf542de5fde2eab4cc",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectivePacking.projective_net": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveCutoffs",
+      "file": "mathlib/ADMath/ProjectiveCutoffs.lean",
+      "sha256": "af2fa2eb996e3c702708bfbf5e8b1571002f67f0cf8e577a9c395a8cceff40a9",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveCutoffs.uniform_partition": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCutoffs.partition_smooth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCutoffs.partition_center_derivative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveLineTransition",
+      "file": "mathlib/ADMath/ProjectiveLineTransition.lean",
+      "sha256": "8482355e664df20b9a38a37a27a7b08d52412f142f40e69a4b89b590682b9296",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveLineTransition.section_change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLineTransition.cocycle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLineTransition.metric_change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.DirectionalCochains",
+      "file": "mathlib/ADMath/DirectionalCochains.lean",
+      "sha256": "91a3f52b93037501b9bdb7c75fe31360b8636a55845373f6e1bd80703ebe02bb",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.DirectionalCochains.change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveCochainSections",
+      "file": "mathlib/ADMath/ProjectiveCochainSections.lean",
+      "sha256": "71f4abf2c4bb5226c9882d44d3f521f6dc1f213c6dae4bf859229409263c96e6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveCochainSections.inFrame_change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChordalDivision",
+      "file": "mathlib/ADMath/ChordalDivision.lean",
+      "sha256": "059aafb95357cd1b748086b4d58060efe756c1e61a46ed70e71486d2e839c96d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChordalDivision.fixed_on_balls": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChordalDivision.image_scaled_domain": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayLocalFrames",
+      "file": "mathlib/ADMath/RayLocalFrames.lean",
+      "sha256": "e4f0761d36b3bfe4e947b5543bc75eeb0bc5db1886383982c5d1c7ae8f07c18e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayLocalFrames.hol_fromScaled": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveLocalIntegral",
+      "file": "mathlib/ADMath/ProjectiveLocalIntegral.lean",
+      "sha256": "33dca96c96090ff361c9d78f7355a69d644e25d86079d719e6c2ee87b6c33917",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveLocalIntegral.integrated_local_sup": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLocalIntegral.fubini_average": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLocalIntegral.local_submean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLocalIntegral.ball_volume": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveGluingEstimate",
+      "file": "mathlib/ADMath/ProjectiveGluingEstimate.lean",
+      "sha256": "119fe74440fdff569c0fc3ecdd044d24d4303ceacb166f14edc9326c58ad5700",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveGluingEstimate.pointwise_glued_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveGluingEstimate.cutoff_glued_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Endpoint",
+      "file": "mathlib/ADMath/Endpoint.lean",
+      "sha256": "ca82c5406f0f6c1092d10bce4c7502c13e3751e5a841d86f0e800f07efc40763",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.endpointMajorant_summable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.endpointMajorant_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.summable_rpow_of_eventual_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.summable_rpow_of_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Implications",
+      "file": "mathlib/ADMath/Implications.lean",
+      "sha256": "1a5d7592192adc864de894a5869afa7631d4cf238ad1569a7d7e3b195efe33a4",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.compression_identity": [
+          "propext"
+        ],
+        "ADMath.strongSchatten_of_weakEndpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.conjecture_of_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.Truncation",
+      "file": "mathlib/ADMath/Truncation.lean",
+      "sha256": "9b344df6f4437a404c174c4a7c548eda2e65952370ab4367146158d7222560ae",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.PolynomialCutoffs",
+      "file": "mathlib/ADMath/PolynomialCutoffs.lean",
+      "sha256": "875f56b34d76d4fb235e99c68adefdbde7bda07f8aa19e83be0219aacfdb33e9",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PolynomialCutoffs.comm_preserves_degree": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialCutoffs.cutoffs_of_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialCutoffs.weakEndpoint_of_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.NormalizationDimension",
+      "file": "mathlib/ADMath/NormalizationDimension.lean",
+      "sha256": "a5430576f1c0e19e029342979a761780cf87094e26ffff8d82c4ac4d8605a54e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.NormalizationDimension.chain_lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.NormalizationDimension.dimension_le_of_integral_injection": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.NormalizationDimension.s_le_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineGrowth",
+      "file": "mathlib/ADMath/AffineGrowth.lean",
+      "sha256": "8b9a41ff712cfbe871419536c1554b263639f904086608ee4d57dd57669a63d1",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineGrowth.cumulative_hilbert_growth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineGrowth.weakEndpoint_of_ideal_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineGrowth.monomial_weak_and_strong": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineGrowth.endpoint_of_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.AffineGrowth.conjecture_of_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PaperStatement",
+      "file": "mathlib/ADMath/PaperStatement.lean",
+      "sha256": "f1a9b1ce13d673e35c7dcd7009e4c29185443f280e503deab33fe99123a19e17",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.paper_of_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.paper_of_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.paper_monomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeightedDivision",
+      "file": "mathlib/ADMath/WeightedDivision.lean",
+      "sha256": "a97e06b7c0879e929845ead15c5b6ee510e898d5d772b10b9945f1c6b1847e77",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeightedDivision.pointwise": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeightedDivision.gradient_of_lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeightedDivision.paper_of_weightedDivision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayResolution",
+      "file": "mathlib/ADMath/RayResolution.lean",
+      "sha256": "b11ed40f99c805e05bd354237ec1b933c19e8c0ada8aa8376f5086cae605fecb",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayResolution.Model.value_localize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayResolution.Model.framed_delta": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayLocalDivision",
+      "file": "mathlib/ADMath/RayLocalDivision.lean",
+      "sha256": "4f0c3734a0d925a08215c6cd6bdf3144bba4e779dc1ce59df50d34ffb9de9c7d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayResolution.Model.ray_lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayPolynomialData",
+      "file": "mathlib/ADMath/RayPolynomialData.lean",
+      "sha256": "1163ab8dfd3611e20cdcba1264ae51193109961665541fbe1d33f6e9303621a4",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayResolution.Model.datum_on_ball": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayUniformRadii",
+      "file": "mathlib/ADMath/RayUniformRadii.lean",
+      "sha256": "c5bdb72a77e684ceafe4beb4ff03aeb4414a7c292140b63c217fcf5f41ca4cbb",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayUniformRadii.uniform_radii": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveCochainTower",
+      "file": "mathlib/ADMath/ProjectiveCochainTower.lean",
+      "sha256": "9cc63787a8b52c7e5359167d30e3e02943976e871cabf3e215f4570753de4b97",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveCochainTower.forms_smooth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCochainTower.forms_augmentation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCochainTower.forms_overlap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCochainTower.forms_terminal_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveCochainTower.forms_terminal_matrix": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveDescentMass",
+      "file": "mathlib/ADMath/ProjectiveDescentMass.lean",
+      "sha256": "9b2c747ffb23e61c01af72f691a2fcaa413664ae3d699081abdac6cc162a0711",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveDescentMass.global_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayCochainTower",
+      "file": "mathlib/ADMath/RayCochainTower.lean",
+      "sha256": "a3cd3dc847a510b78938ef8fb53fc848dca31cea9fafae23a1b75bd60c82c494",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayCochainTower.uniform_tower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayCochainTower.construct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayCochainTower.geometric": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayCochainTower.presented": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CenteredFrames",
+      "file": "mathlib/ADMath/CenteredFrames.lean",
+      "sha256": "9c81262caa66cec705ca7563c1ae8bfcdbed1f2eb25854a096a8fa9ec6a3578f",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CenteredFrames.sends": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CenteredFrames.continuous_point_at": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CenteredFrames.centered_at": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CenteredCutoffs",
+      "file": "mathlib/ADMath/CenteredCutoffs.lean",
+      "sha256": "bbea90a33df182adcbc7db8a9c845a6001d6c8b248ad7513a7f87ed70745d1d6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CenteredCutoffs.measurable_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CenteredGluing",
+      "file": "mathlib/ADMath/CenteredGluing.lean",
+      "sha256": "c221b5a0a49df804917ed19532629248d172fc7f4fea236c09358c57cb067a89",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CenteredGluing.glued_congr": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CenteredGluing.read_frame": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CenteredGluing.clipped": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CenteredGluing.glued_measurable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayGluedIntegral",
+      "file": "mathlib/ADMath/RayGluedIntegral.lean",
+      "sha256": "844c9f20922da0f97ee6e2415946bc49a7dc7c3455bac99f1aa472aa962504dd",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayGluedIntegral.uniform_integral": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayGluedIntegral.measurable_mass": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayGluedIntegral.centered_forms_measurable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayPrecorrection",
+      "file": "mathlib/ADMath/RayPrecorrection.lean",
+      "sha256": "8791a16a150495ac846fe24a9bee5f0de6dc725720b0c16c524dda428aa4d5c7",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayPrecorrection.uniform_data": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayPrecorrection.actual_matrix": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayPrecorrection.chart_data": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChartPhysicalTensor",
+      "file": "mathlib/ADMath/ChartPhysicalTensor.lean",
+      "sha256": "2f6b6717d2203ccb0cf0bd2ce8df9883de46640478a4ccce921511e5d740c0b8",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChartPhysicalTensor.presentation": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartPhysicalTensor.columns": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartPhysicalTensor.physical_norm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveJacobianGram",
+      "file": "mathlib/ADMath/ProjectiveJacobianGram.lean",
+      "sha256": "cd3a2d52af456f0f91356d831394b7d959935fe8b38358059ebe7b07b36c16d2",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveJacobianGram.differential_gram": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveJacobianGram.deriv_entry": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveJacobianGram.row_orth": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CompoundJacobian",
+      "file": "mathlib/ADMath/CompoundJacobian.lean",
+      "sha256": "10c7f8065a4ab72381704c5c599286b75efe012681b864ea33603fab8b4a7f41",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CompoundJacobian.exterior_gram": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompoundJacobian.sorted_binet": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ExteriorCoordinates",
+      "file": "mathlib/ADMath/ExteriorCoordinates.lean",
+      "sha256": "9ac10d3b1129cf00c2b849d73faf458662b10791fdb89b18b8b58d2a1bd3bb94",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ExteriorCoordinates.transform_sum": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ExteriorCoordinates.coordinates": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ExteriorFrameChange",
+      "file": "mathlib/ADMath/ExteriorFrameChange.lean",
+      "sha256": "364bad08cfb7d76fc6e5230293d0927db86ef80badba146dfc75065e479a1198",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ExteriorFrameChange.centered_components": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ExteriorFrameChange.tested_components": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayChartPair",
+      "file": "mathlib/ADMath/RayChartPair.lean",
+      "sha256": "e1520d4d224bb13803651b77871c7af56c7e6dc2723940fab480fe4fd9b53f01",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayChartPair.fixed_pair": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayChartPair.pair_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayHilbertSection",
+      "file": "mathlib/ADMath/RayHilbertSection.lean",
+      "sha256": "77a06a3838c3dc038dbba801f9564b1adc379c78921868a92fa462fdac75f356",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayHilbertSection.uniform_hilbert": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayHilbertSection.realize": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakProjectiveSections",
+      "file": "mathlib/ADMath/WeakProjectiveSections.lean",
+      "sha256": "528db63e689d916b90a09653391cc4db3f9b7bda4f3b8b57343bf35c9806fab5",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakProjectiveSections.homogeneous_representative": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakWeightedDivision",
+      "file": "mathlib/ADMath/WeakWeightedDivision.lean",
+      "sha256": "4fadd7850b1b15d0db51543f7814fa33cd3f6baa7515832ff16ec690a1bbd5a6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakWeightedDivision.recover": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeakWeightedDivision.paper_of_weakLift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SmoothExteriorPullback",
+      "file": "mathlib/ADMath/SmoothExteriorPullback.lean",
+      "sha256": "59345475c324f87fca67c6c7c7f6de7f9e6298b60006afb16f8afe5b2dbd84a7",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SmoothExteriorPullback.natural_germ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SmoothExteriorPullback.values": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SmoothExteriorPullback.block_natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ProjectiveTransitionGerm",
+      "file": "mathlib/ADMath/ProjectiveTransitionGerm.lean",
+      "sha256": "1671924332762a3b8c050001d5accc5e605b5e2d2b7ea014019ac826a429b973",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ProjectiveTransitionGerm.natural": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveTransitionGerm.preserving": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChartTestLimits",
+      "file": "mathlib/ADMath/ChartTestLimits.lean",
+      "sha256": "09a827a673a140adb3b99e5dbcd9eac8b6fadec004ac47841967dd1a5dbfeb04",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.ChartTestLimits.pair_limit": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ChartTestLimits.pair_zero": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PenalizedWeakGap",
+      "file": "mathlib/ADMath/PenalizedWeakGap.lean",
+      "sha256": "964bbe5889534b82e3b87def6d76f20cc9ea6d555eb5b176026f7b2675fe8b4c",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PenalizedWeakGap.maximal_gap_tail": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PenalizedWeakGap.maximal_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FlatGaugeMaximal",
+      "file": "mathlib/ADMath/FlatGaugeMaximal.lean",
+      "sha256": "fd280e5d53f9e412f8f089d9c4895d9077e9d87b82b80038023ebe1950d678a1",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.FlatHilbertPair",
+      "file": "mathlib/ADMath/FlatHilbertPair.lean",
+      "sha256": "721c99d17da51aeaac4c52dccb294c1e3745bf64feb01dfd94aa5a8086ba9798",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.FlatAdjointTests",
+      "file": "mathlib/ADMath/FlatAdjointTests.lean",
+      "sha256": "cacc009d084b1c3deca07d439e18373d421fb0258d6ba682d6e8c02d3e653b6f",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FlatAdjointTests.hilbert_adjoint_tests": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PenalizedFlatSolve",
+      "file": "mathlib/ADMath/PenalizedFlatSolve.lean",
+      "sha256": "d63198cd906270e0df0d17114e2430fe576654aa2ef4135585737a1769f2c119",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PenalizedFlatSolve.solve_tail": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PenalizedFlatSolve.solve": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FixedAffinePartition",
+      "file": "mathlib/ADMath/FixedAffinePartition.lean",
+      "sha256": "2cde1e1c3a6790ea66fe7b8b898672271bef961fb0f7157272956c78254116e3",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FixedAffinePartition.fixed": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FixedAffinePartition.chart_support": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FixedCutoffResidual",
+      "file": "mathlib/ADMath/FixedCutoffResidual.lean",
+      "sha256": "a286d3c0dcf5740a7bc5e31197b7defcf8b5b03494d36b259d832f7c646dc5d0",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FixedCutoffResidual.partition_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FixedCutoffResidual.chart_error": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FixedCutoffResidual.chart_value": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.ChartGaugeTransfer",
+      "file": "mathlib/ADMath/ChartGaugeTransfer.lean",
+      "sha256": "eca87b8b74da37dd2389db59a6a3ae66627f76b4adcead9de7f5019e54b1fde6",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.FlatProjectiveInput",
+      "file": "mathlib/ADMath/FlatProjectiveInput.lean",
+      "sha256": "e08b2e7aa62f03a0daba8dfe46e583a598d57b52b3c9103d0213a52499c7119e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FlatProjectiveInput.flatten_cycle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FlatCutoffOutput",
+      "file": "mathlib/ADMath/FlatCutoffOutput.lean",
+      "sha256": "740287ff2b6ec5c752fa9dec158bd360f39b4fef7c8819fd4e5c1fda536e96a3",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.RayHorizontal",
+      "file": "mathlib/ADMath/RayHorizontal.lean",
+      "sha256": "fde39ac3e6e391e7149fb2dfcd0e3138ae64b8dbda535ae616087d9e5eb45e44",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayHorizontal.weighted_act": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayHorizontal.pointwise": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayHorizontal.head_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayHilbertHorizontal",
+      "file": "mathlib/ADMath/RayHilbertHorizontal.lean",
+      "sha256": "f0acacfb9a3f1ca23d387d8ed7984751fc61d8f0a5b58f2755ca4169fb66e67d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayHilbertHorizontal.horiz_exists": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayHilbertHorizontal.contract": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayMaximalGraph",
+      "file": "mathlib/ADMath/RayMaximalGraph.lean",
+      "sha256": "d2ff1c6142b799b50c6922373f97ce8be5d78e081083118b2eef39d07d6c6e0a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayMaximalGraph.polynomial_square": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayMaximalGraph.overlap_graph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayMaximalGraph.d_graph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayMaximalGraph.read_ext": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayBottomRecovery",
+      "file": "mathlib/ADMath/RayBottomRecovery.lean",
+      "sha256": "c92d66d98bb903c0499392dff609b8080c7fb8573b57831d008fab100b4c1eef",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayBottomRecovery.extract": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayCorrection",
+      "file": "mathlib/ADMath/RayCorrection.lean",
+      "sha256": "3a2a5b583bcd43c8bd989cbfb5cc97c485f39e90ee06bcc3db4c10ddbf8b3617",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayCorrection.correct": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayCorrection.descent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayGlobalReduction",
+      "file": "mathlib/ADMath/RayGlobalReduction.lean",
+      "sha256": "a1a98c5d888dbc7df5f2f60298c491df81a7fcec5b989a42aa288a6f1500ef99",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayGlobalReduction.paper_of_projectiveEstimate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayGlobalReduction.weak_lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RemovableGaugeGraph",
+      "file": "mathlib/ADMath/RemovableGaugeGraph.lean",
+      "sha256": "7fbed609e954617e2afcf15ad757fac274ffdbd1a68b417ac31e3d2dd6fdc234",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RemovableGaugeGraph.determines_graph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayChartTransition",
+      "file": "mathlib/ADMath/RayChartTransition.lean",
+      "sha256": "747b75816a78e5770816f39fdf903d3e73ed2ffee8d3f55bbd73e151150d9de6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayChartTransition.compose_jac": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayChartTransition.pull_mul": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayChartIsometry",
+      "file": "mathlib/ADMath/RayChartIsometry.lean",
+      "sha256": "37a9d48e77098264e10326a6cc1c680c231e2ff2f286cd560097e08f2703123a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayChartIsometry.energy_change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayHilbertTransport",
+      "file": "mathlib/ADMath/RayHilbertTransport.lean",
+      "sha256": "a0f67413db95642a82546b6d9a494295f5b8a9cd100fffeb8dda68f8ff6adb73",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayHilbertTransport.transport_exists": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayHilbertTransport.hilbert_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayTransportEquiv",
+      "file": "mathlib/ADMath/RayTransportEquiv.lean",
+      "sha256": "82425de4eeaa53b4e0bf703a4a4427e31ae3980bbb632a7767545ce513eb2c1b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayTransportEquiv.equiv": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayTransportEquiv.transport_comp": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CommonAffineScale",
+      "file": "mathlib/ADMath/CommonAffineScale.lean",
+      "sha256": "adda5adb940ee7f173fae3320b45fbfe14435be83fc80122a18c48c6ecb109bf",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CommonAffineScale.solve_family": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakCoordinateCutoff",
+      "file": "mathlib/ADMath/WeakCoordinateCutoff.lean",
+      "sha256": "a8ccd447cf55aa5b4d5864f7fd6c907cb4e92ac2f0aeba946c251d219a3c892a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakCoordinateCutoff.graph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SinglePatchParametrix",
+      "file": "mathlib/ADMath/SinglePatchParametrix.lean",
+      "sha256": "d5d6513d43897dca25bee080080eabb9ef83a6bc97aa0324b688af4d74fb229f",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SinglePatchParametrix.patch": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SinglePatchParametrix.common": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayPartitionUnit",
+      "file": "mathlib/ADMath/RayPartitionUnit.lean",
+      "sha256": "09fdd0c945ddcf945c31dc3fc02877ae81bd50de9999281128c59598c30305b3",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayPartitionUnit.sum_cutoff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FiniteAtlasCorrection",
+      "file": "mathlib/ADMath/FiniteAtlasCorrection.lean",
+      "sha256": "e99da0dbfe120103be80722beb794918f488b1c176fbb889251e68705df0d7c8",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FiniteAtlasCorrection.projective_of_charts": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FiniteAtlasCorrection.solve": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayPatchAssembly",
+      "file": "mathlib/ADMath/RayPatchAssembly.lean",
+      "sha256": "69f50aa1812503337c2f6d5a6cec4d665aecf7cda8477b31134e5ec31151a1ab",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayPatchAssembly.pieces": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayUniformPatches",
+      "file": "mathlib/ADMath/RayUniformPatches.lean",
+      "sha256": "c2c5db1a2f609939c4cc67d540ce9c2686ebf73b716431d78769c3412966d528",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayUniformPatches.uniform": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CompactDolbeaultApprox",
+      "file": "mathlib/ADMath/CompactDolbeaultApprox.lean",
+      "sha256": "bb49e0299fc291961116b65f773bb3a09d4c83edbd7f3f6bf9a8877d700bb633",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CompactDolbeaultApprox.localized": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.WeakProjectivePullback",
+      "file": "mathlib/ADMath/WeakProjectivePullback.lean",
+      "sha256": "b5cb7efdbef0139e6f78492f2e4b0330226d82884d1c68cff78941e9b86b84ce",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.WeakProjectivePullback.weak": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayWeakChange",
+      "file": "mathlib/ADMath/RayWeakChange.lean",
+      "sha256": "07b529259ea1f60312054918e4c892b3f96e18c4f796643e056475453ae059f1",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayWeakChange.with_frame": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineShear",
+      "file": "mathlib/ADMath/AffineShear.lean",
+      "sha256": "2d9e91d67fe74f2980a6e49020d20235d5917c44fc38130ae63ab1a3fc289a74",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineShear.preserve": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.AffineHyperplane",
+      "file": "mathlib/ADMath/AffineHyperplane.lean",
+      "sha256": "cc773f32e3f13b6d7d94e1548b2c3cc991e598b4d4724e671c723937a3fcc042",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.AffineHyperplane.removable": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayTransportGraph",
+      "file": "mathlib/ADMath/RayTransportGraph.lean",
+      "sha256": "4be7ff0517f6e7e3573bff23291a971e3b50a86c17c5c054948e5565852a0ec8",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayTransportGraph.global_graph": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayTransportGraph.affine_overlap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayTransportGraph.overlap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.RayAtlasBounds",
+      "file": "mathlib/ADMath/RayAtlasBounds.lean",
+      "sha256": "a3cc41874c33d414232d4ff4f5d1a2b5522aa8ec42901e09d146ca0bd25862ab",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.RayAtlasBounds.bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.RayAtlasBounds.of_preserves": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.CompactCommutators",
+      "file": "mathlib/ADMath/CompactCommutators.lean",
+      "sha256": "91aa347f93adeba4b2f3e7e02586e03d1870f717f7811f71b5d2968d338a0782",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.CompactCommutators.compact_of_weak_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompactCommutators.zero_dimensional": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompactCommutators.of_paper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.CompactCommutators.monomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.VerifiedHomogeneous",
+      "file": "mathlib/ADMath/VerifiedHomogeneous.lean",
+      "sha256": "d236efc28ac188eb9296675a291ae76d4a07f01b9cc48721a03574f4970eb22d",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.VerifiedHomogeneous.projective_estimate": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.VerifiedHomogeneous.weighted_division": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.VerifiedHomogeneous.gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.VerifiedHomogeneous.paper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PrincipalFock",
+      "file": "mathlib/ADMath/PrincipalFock.lean",
+      "sha256": "c53a115c77e7b505b2310f801776d1b3e829b3e4efee389ce6fd387daab50d75",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PrincipalFock.norm_identity": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PrincipalFock.creation_lower": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PrincipalSlice",
+      "file": "mathlib/ADMath/PrincipalSlice.lean",
+      "sha256": "b45dc1ee18aae5af8926bb46f8bb5157db13b48e9396bd0466319f6c1829161a",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PrincipalSlice.derivative_size_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PrincipalSlice.gaussian_sq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PrincipalSlice.derivative_gaussian_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SliceTransfer",
+      "file": "mathlib/ADMath/SliceTransfer.lean",
+      "sha256": "037c78bbe941a8bb3987a6f7c0e51eb73be6b5b25ba61629ded06808d4076142",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SliceTransfer.gaussian_slicing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SliceTransfer.coordinate_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.PrincipalIdeal",
+      "file": "mathlib/ADMath/PrincipalIdeal.lean",
+      "sha256": "4156d0c3e7bdb9eb2b584febe13c84bf7ac9df8395ef4e88a849bc44f152739e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.PrincipalIdeal.fischer_product_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PrincipalIdeal.gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PrincipalIdeal.paper_principal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FiniteJetExample",
+      "file": "mathlib/ADMath/FiniteJetExample.lean",
+      "sha256": "67f71b254de1213eea13ba1a9be6f680314dec72c0585f2f0a948fe8dfb4ed63",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FiniteJetExample.lift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FiniteJetExample.forced_constant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FreeEndpointSharpness",
+      "file": "mathlib/ADMath/FreeEndpointSharpness.lean",
+      "sha256": "de717a6e1e8a131368438c6d4bd9224245169fda63da4132e7a0ee2bf66fb07c",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FreeEndpointSharpness.eigenvalue_divergence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FreeEndpointSharpness.orthonormal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FreeEndpointSharpness.commutator_eigen": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FreeEndpointSharpness.divergence": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FreeEndpointSharpness.half": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FreeEndpointSharpness.count": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.FreeEndpointObstruction",
+      "file": "mathlib/ADMath/FreeEndpointObstruction.lean",
+      "sha256": "fe05dbcb7bfb5f74125097af299cc2127c17ae4037ed33a2ee73bddc98bdc27b",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.FreeEndpointObstruction.free_not_schatten": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FreeEndpointObstruction.minmax": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.KrullPolynomial",
+      "file": "mathlib/ADMath/KrullPolynomial.lean",
+      "sha256": "88abe55a4313a9ad8b1591f5fbe6120c3537d8e3a5c719efd14d59412bcadfa3",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.KrullPolynomial.exact_dimension": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.VerifiedAlgebraicQuotients",
+      "file": "mathlib/ADMath/VerifiedAlgebraicQuotients.lean",
+      "sha256": "42dd0a2fda82b165bc2ab8972990b9cc0e4e54edc2fd319f233d7b8cdcfbcf93",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.VerifiedAlgebraicQuotients.dimension_exists": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.VerifiedAlgebraicQuotients.homogeneous": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.VerifiedAlgebraicQuotients.compact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GeometricCone",
+      "file": "mathlib/ADMath/GeometricCone.lean",
+      "sha256": "9b5e3a54ce3bd186ea1fcfb25e63731eda90496673637410cdbf13c52460fa90",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GeometricCone.affine_cone": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GeometricCone.ball_vanishing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GeometricCone.graded": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GeometricCone.paper": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GeometricCone.compact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.SectionLift",
+      "file": "mathlib/ADMath/SectionLift.lean",
+      "sha256": "304c359ba78a6cfd4c71cdc47407dc2a60d104f67e98d2e6c86dade825ce9493",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.SectionLift.extract": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SectionLift.lift_of_analytic": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SectionLift.polynomial_of_descent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SectionLift.paper_of_analyticLift": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.GraphCoreEstimate",
+      "file": "mathlib/ADMath/GraphCoreEstimate.lean",
+      "sha256": "6dbe7822a70e99e94fa04ca1e767cf25a33b669b66f8137eee0cc3a19629075e",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.GraphCoreEstimate.core_of_smoothing": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GraphCoreEstimate.extend_test_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GraphCoreEstimate.lift_from_test_gap": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.GraphCoreEstimate.critical_solution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.KahlerIdentities",
+      "file": "mathlib/ADMath/KahlerIdentities.lean",
+      "sha256": "98951e4ba06eb614abf817ac3b78b300c121a5979ae093058510657a0b780157",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.KahlerIdentities.interior_wedge": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerIdentities.lambda_wedge_hol": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerIdentities.lambda_wedge_antihol": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerIdentities.curvature_basis": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerIdentities.laplacian_identity": [
+          "propext"
+        ],
+        "ADMath.KahlerIdentities.curvature_basis_top": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerIdentities.bkn_energy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerIdentities.bkn_inequality": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.KahlerConnection",
+      "file": "mathlib/ADMath/KahlerConnection.lean",
+      "sha256": "4a92e8f21abef8592c0b200c0ca01f11f6967c01352415428aec1ba2786550ce",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.KahlerConnection.wedge_anticommute": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerConnection.firstStar_kahler": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerConnection.secondStar_kahler": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerConnection.mixed_curvature": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerConnection.curvature_action": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerConnection.normal_frame_laplacian": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.KahlerConnection.curvature_top_tensor": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ADMath.BlockEstimate",
+      "file": "mathlib/ADMath/BlockEstimate.lean",
+      "sha256": "81e793ce438928f41a342fe20029b7c90c1013a845538d0cff1ecded20c64871",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.Hardy",
+      "file": "mathlib/ADMath/Hardy.lean",
+      "sha256": "4de25a2451ff7f8484c5651f8d61ddc386343b9b8a77b167e602ffd3b3b0ce49",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath.Hodge",
+      "file": "mathlib/ADMath/Hodge.lean",
+      "sha256": "4424abd39fec40590286991f4cb9171fed6685f7e586bbda4d60d5b3ce997125",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ADMath",
+      "file": "mathlib/ADMath.lean",
+      "sha256": "72e3de32b00cd6ea6356871eec66e79853326bdd24235c7c92e6f76e8799b513",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ADMath.paper_of_gradient": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.paper_monomial": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PrincipalIdeal.paper_principal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.WeightedDivision.paper_of_weightedDivision": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.UnitaryResolution.all_centers": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.IntrinsicResolution.tensor_image_eq": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.FixedResolutionLift.uniform_fixed_resolution": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveSubmean.chart_submean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveLineTransition.metric_change": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.PolynomialSubmean.submean": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveChartVolume.normalized_fubiniStudy": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveChartTransport.l2Chart": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveProbabilityGreen.projective_probability_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveNeighborhoodVolume.volume_bounds": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.ProjectiveFormGreen.projective_form_green": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.SectionLift.polynomial_of_descent": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.conjecture_of_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Perturbation.split_complex_lifting_of_norm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.BlockEstimate.compression_factorization": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.BlockEstimate.quotient_commutator_norm": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.BlockEstimate.block_rank": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Hodge.rightInverse_of_adjoint_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Hodge.cycle_right_inverse": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Hodge.lift_cycle": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.weakEndpoint_of_gradedCutoffs": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Hardy.commutator_is_negative_constant": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Hardy.rank_one_exact": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Hardy.weak_endpoint": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ADMath.Hardy.strong_schatten": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ArvesonDouglas.Counting",
+      "file": "lean/ArvesonDouglas/Counting.lean",
+      "sha256": "9c81b21195385fbef5866933125bd16ae2936f79bea5ef5dd9b56fc13df913d4",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ArvesonDouglas.Counting.cumulativeRank": [
+          "propext"
+        ],
+        "ArvesonDouglas.Counting.prefix_stabilizes": [
+          "propext"
+        ],
+        "ArvesonDouglas.Counting.zero_after_cutoff": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Counting.weakCount": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Counting.cutoff_of_block_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Counting.weakCount_of_block_values": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ArvesonDouglas.Division",
+      "file": "lean/ArvesonDouglas/Division.lean",
+      "sha256": "ac7dab3c6479ff714c5a0cbd85087a966c413567c8a8586bb99b702138e192eb",
+      "exit_code": 0,
+      "audited_declarations": {}
+    },
+    {
+      "module": "ArvesonDouglas.Monomial",
+      "file": "lean/ArvesonDouglas/Monomial.lean",
+      "sha256": "3e83fb8af278ef1250ddb90c2c4da7fa5b7ac66a86593decad3e3d7991e500e6",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ArvesonDouglas.Monomial.energy_le_generator_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Monomial.energy_eq_degree_of_minimal": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Monomial.polynomial_gradient_bound": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    {
+      "module": "ArvesonDouglas",
+      "file": "lean/ArvesonDouglas.lean",
+      "sha256": "0141b04729ae8b3c357822685e0abdf6e74a65f787188ae031359e81c6fc0971",
+      "exit_code": 0,
+      "audited_declarations": {
+        "ArvesonDouglas.Division.fixedPoint_near": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Division.formal_iff_range": [
+          "propext",
+          "Quot.sound"
+        ],
+        "ArvesonDouglas.Division.bounded_lifting": [
+          "propext",
+          "Quot.sound"
+        ]
+      }
+    }
+  ],
+  "module_count": 250,
+  "audited_declaration_count": 610,
+  "library_kernel_audit": {
+    "file": "checks/LibraryAxioms.lean",
+    "exit_code": 0,
+    "source_sha256": "9c2b9473b59d2912ff7144753f21f5a84bda233eee24f8710560ede756c5decc",
+    "theorem_declaration_count": 4004,
+    "axiom_union": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "paper_check": {
+    "target": "ADMath.PaperTheorem",
+    "file": "checks/PaperTheorem.lean",
+    "source_sha256": "ac266155ce8734ef2a93bc64b18fa7bf2cceabe0690a43cc9d1b19800954f05b",
+    "exit_code": 0,
+    "status": "verified",
+    "open_goals": [],
+    "verified": true
+  },
+  "general_conjecture_kernel_verified": true
+}

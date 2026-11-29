@@ -1,0 +1,1 @@
+'ADMath.WeakProjectiveSections.homogeneous_representative' depends on axioms: [propext, Classical.choice, Quot.sound]

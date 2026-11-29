@@ -1,0 +1,4 @@
+'ADMath.zero_dimension_quotient_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.coreToAlgebraicQuotient_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.coreToAlgebraicQuotient_surjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.zero_dimension_core_finite' depends on axioms: [propext, Classical.choice, Quot.sound]

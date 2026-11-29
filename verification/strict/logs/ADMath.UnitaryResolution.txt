@@ -1,0 +1,2 @@
+'ADMath.UnitaryResolution.all_centers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.UnitaryResolution.rotate_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

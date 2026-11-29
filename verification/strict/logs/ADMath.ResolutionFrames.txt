@@ -1,0 +1,2 @@
+'ADMath.ResolutionFrames.resolves_of_frames' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ResolutionFrames.uniform_frame_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]

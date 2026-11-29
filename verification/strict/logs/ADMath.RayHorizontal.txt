@@ -1,0 +1,3 @@
+'ADMath.RayHorizontal.weighted_act' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayHorizontal.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayHorizontal.head_energy' depends on axioms: [propext, Classical.choice, Quot.sound]

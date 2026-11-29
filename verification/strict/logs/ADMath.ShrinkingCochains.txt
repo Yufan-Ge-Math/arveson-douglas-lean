@@ -1,0 +1,4 @@
+'ADMath.ShrinkingCochains.lift_faces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ShrinkingCochains.exists_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ShrinkingCochains.near_of_common_ball' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ShrinkingCochains.choose_radii' depends on axioms: [propext, Classical.choice, Quot.sound]

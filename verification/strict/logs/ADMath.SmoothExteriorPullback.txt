@@ -1,0 +1,3 @@
+'ADMath.SmoothExteriorPullback.natural_germ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SmoothExteriorPullback.values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SmoothExteriorPullback.block_natural' depends on axioms: [propext, Classical.choice, Quot.sound]

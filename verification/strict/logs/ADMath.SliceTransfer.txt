@@ -1,0 +1,2 @@
+'ADMath.SliceTransfer.gaussian_slicing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.SliceTransfer.coordinate_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
