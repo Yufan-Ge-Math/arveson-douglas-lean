@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript and identify the release or commit used for verification."
+title: "The weak Schatten endpoint for homogeneous Drury–Arveson quotients"
+type: software
+authors:
+  - family-names: Ge
+    given-names: Yufan

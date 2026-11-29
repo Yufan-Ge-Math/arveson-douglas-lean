@@ -1,0 +1,1488 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amssymb,mathtools,microtype}
+\usepackage[a4paper,textwidth=151mm,textheight=230mm,centering]{geometry}
+\usepackage[unicode,hidelinks]{hyperref}
+\hypersetup{pdftitle={The weak Schatten endpoint for homogeneous Drury-Arveson quotients},
+  pdfauthor={Yufan Ge},pdfsubject={The homogeneous Arveson-Douglas conjecture}}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\C}{\mathbb C}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cS}{\mathcal S}
+\newcommand{\Sym}{\operatorname{Sym}}
+\newcommand{\reg}{\operatorname{reg}}
+\newcommand{\bd}{\bar\partial}
+\newcommand{\vol}{\operatorname{vol}}
+\newcommand{\supp}{\operatorname{supp}}
+\setlength{\emergencystretch}{1.4em}
+\numberwithin{equation}{section}
+\title[Weak Schatten estimates for homogeneous quotients]
+{The weak Schatten endpoint for homogeneous Drury--Arveson quotients}
+\author{Yufan Ge}
+\email{yufan.ge.math@qq.com}
+\subjclass[2020]{Primary 47A13; Secondary 32W05, 13D02, 47B10}
+\keywords{Arveson--Douglas conjecture, Drury--Arveson space, essential normality,
+weak Schatten class, linear free resolution, Veronese embedding}
+\date{}
+\begin{document}
+\begin{abstract}
+We prove the homogeneous Arveson--Douglas conjecture for scalar quotients of the
+Drury--Arveson space. For every proper homogeneous ideal whose quotient ring
+has positive Krull dimension \(m\), the commutators of the compressed coordinate
+multipliers belong to the weak Schatten class of order \(m\). This endpoint is
+sharp even for the zero ideal in two or more variables. The main estimate
+bounds the component of the Fischer gradient of an ideal element orthogonal
+to the ideal in the preceding degree. To prove it, we use all equations of
+one sufficiently large degree, as suggested by the Veronese embedding, and
+retain their linear syzygies. At homogeneous degree \(n\), transverse
+rescaling on balls of radius proportional to \(n^{-1/2}\) gives local
+division estimates uniform in the center and the degree. A moving Hermitian
+metric measures these lifts. Its curvature is absorbed by the positive
+line bundle, and a Dolbeault descent produces a global polynomial lift with
+the required norm. The argument includes nonradical ideals and singular
+projective varieties.
+\end{abstract}
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+Let \(S=\C[z_1,\ldots,z_d]\), with \(d\ge1\). The scalar Drury--Arveson
+space \(H_d^2\) is the Hilbert space on the unit ball of \(\C^d\) with
+reproducing kernel \((1-\langle z,w\rangle)^{-1}\).
+For a homogeneous ideal \(I\subset S\), multiplication by a coordinate
+preserves the closure of \(I\) in \(H_d^2\). Thus the coordinate multipliers
+induce operators on the Hilbert quotient. On its orthogonal realization put
+\[
+ Q_I=H_d^2\ominus\overline I,\qquad
+ R_i=P_{Q_I}M_{z_i}|_{Q_I},\qquad T_{ij}=[R_i,R_j^*],
+ \quad [A,B]=AB-BA.
+\]
+The \(R_i\) commute. Their commutators with the adjoints measure a different
+property. Compactness of all \(T_{ij}\) makes the image of the tuple normal
+modulo the compact operators. The rate of singular-value decay retains more
+information. Arveson's work on graded Hilbert modules and Douglas's
+dimension refinement lead to the question whether this rate is governed by
+the dimension of the quotient ring, even when the defining equations have
+singularities or multiplicities \cite{arv,douglas}.
+
+For a compact operator \(T\), write \(s_1(T)\ge s_2(T)\ge\cdots\) for its
+singular values, counted with multiplicity and continued by zeros in finite
+rank. For \(p>0\), membership in \(\cS_p\) means \(\sum_{N\ge1}s_N(T)^p<\infty\), and
+membership in \(\cS_{p,\infty}\) means \(\sup_{N\ge1}N^{1/p}s_N(T)<\infty\).
+
+\begin{theorem}\label{th:main}
+Let \(I\) be a proper homogeneous ideal of \(S\), and let
+\(m=\dim_{\mathrm{Krull}}(S/I)\). If \(m>0\), there is a constant \(C_I\)
+such that, for all \(1\le i,j\le d\) and \(N\ge1\),
+\[
+                 s_N(T_{ij})\le C_I N^{-1/m}.
+\]
+In particular the quotient is \(p\)-essentially normal for every \(p>m\).
+If \(m=0\), the Hilbert space \(Q_I\) is finite dimensional.
+\end{theorem}
+
+\begin{corollary}\label{cor:cone}
+Let \(Y\subset\mathbb P^{d-1}\) be a nonempty projective variety,
+\(\widehat Y\) its affine cone, and \(I(\widehat Y)\) its polynomial
+vanishing ideal. On \(Q_{I(\widehat Y)}\) the coordinate commutators belong to
+\(\cS_{m,\infty}\) for \(m=\dim_{\C}\widehat Y\).
+\end{corollary}
+\begin{proof}
+The cone is stable under complex scalar multiplication. If \(f\) vanishes
+on it and \(f=\sum f_j\) is the homogeneous expansion, the identity
+\(\sum t^j f_j(z)=0\) for every \(t\in\C\) gives \(f_j(z)=0\) on the
+cone for each \(j\). Its vanishing ideal is therefore homogeneous and is
+proper since the cone is nonempty. Its reduced affine coordinate ring has
+Krull dimension \(m\), which is positive since the cone contains a line.
+Apply Theorem~\ref{th:main}.
+\end{proof}
+
+This is the quotient in the geometric formulation of
+\cite[Conjecture~1.1]{agg}. The full theorem also treats ideals with the
+same zero set and different graded multiplicities. Earlier approaches
+illustrate two features of the problem. Guo and Wang obtained essential
+normality results for homogeneous principal ideals and in low ambient
+dimension \cite{gw}. Engli\v{s} and Eschmeier treated homogeneous
+varieties smooth away from the origin by generalized Toeplitz operators
+\cite{ee}. Shalit's stable-division approach relates operator estimates to
+norm control of polynomial decompositions \cite{shalit}. Our division
+estimate keeps the sum of the coefficient tensors inside the norm. In
+particular it retains the cancellations which survive upon differentiation
+modulo the ideal.
+
+\subsection{Why use a Veronese presentation?}
+For \(|\alpha|=D\), put
+\(\nu_D(z)_\alpha=(D!/\alpha!)^{1/2}z^\alpha\).
+The multinomial identity gives
+\(\langle\nu_D(z),\nu_D(w)\rangle=\langle z,w\rangle^D\).
+Consequently the pullback of the Drury--Arveson kernel along \(\nu_D\)
+is \(\sum_{k\ge0}\langle z,w\rangle^{kD}\), the kernel of the orthogonal
+sum of the degrees divisible by \(D\). Arici, Ge and Gerontogiannis proved
+that the geometric conjecture is invariant under Veronese embeddings
+\cite[Theorem~3.4]{agg}. We use the algebra behind this observation to
+choose equations for a different purpose.
+
+Write \(S_n\) for the homogeneous polynomials of degree \(n\) and
+\(I_n=I\cap S_n\). If the generator degrees of \(I\) are at most \(D\),
+then \(I_n=I_D S_{n-D}\) for \(n\ge D\). Indeed, in each generator
+multiple of total degree \(n\), split each coefficient monomial into
+two monomials so that the first one completes the generator to degree
+\(D\). Thus the space \(I_D\) appears as a space of linear equations in
+the Veronese coordinates. For division we also need the relations among
+these equations. Increasing \(D\) makes the entire resolution of the
+truncation linear, and allows its coefficient spaces to be realized
+inside fixed tensor powers. We work with this resolution in every
+sufficiently high original degree \(n\), including the degrees between
+successive multiples of \(D\).
+
+\subsection{Where the scale comes from}
+The section of \(\cO(n)\) represented by \(z_1^n\) has norm
+\((1+|w|^2)^{-n/2}\) on the affine chart \([1:w]\). It varies by a
+bounded factor on balls of radius \(R/\sqrt n\) about the chart center,
+for fixed \(R\). A coefficient norm for local division must reflect the
+same scale. For example, the equation \(z_2^D\), written at
+\([1:0:\cdots:0]\) in the coordinates \(w=r\zeta\), becomes
+\(r^D\zeta_1^D\). A lift of \(\zeta_1^D\) through this single equation
+has constant coefficient \(r^{-D}\). Giving a transverse tensor slot
+weight \(r\) gives the tensor \(z_2^{\otimes D}\) weight \(r^D\) at the
+center. This records the size of the actual equation on the ball.
+Applying the same rule to its linear relations is what permits the
+lifts at different centers to be compared.
+
+Section~\ref{sec:operators} reduces the theorem to a uniform estimate on
+the projected Fischer gradient. Sections~\ref{sec:algebra} and
+\ref{sec:division} construct and estimate the local lifts.
+Section~\ref{sec:global} glues them, and Section~\ref{sec:close} uses
+the resulting polynomial identity to bound the gradient. The free shift
+then exhibits the sharpness of the endpoint.
+
+\section{The operator estimate reduces to a projected gradient}\label{sec:operators}
+
+Give \(V=S_1\) the Hermitian metric in which \(z_1,\ldots,z_d\) are
+orthonormal. On \(S_n=\Sym^n V\) use the Fischer inner product, denoted
+by the subscript \(F\). Distinct monomials are orthogonal, with
+\(\|z^\alpha\|_F^2=\alpha!\), where \(\alpha!=\prod_i\alpha_i!\).
+Expansion of the reproducing kernel by the multinomial theorem gives
+\(\|z^\alpha\|_{H_d^2}^2=\alpha!/n!\) for \(|\alpha|=n\).
+Consequently the Fischer and Drury--Arveson orthogonal projections agree
+in each fixed degree. Write \(Q_n=S_n\ominus I_n\) and \(P_n:S_n\to Q_n\).
+Since \(I\) is homogeneous, its closure is the Hilbert sum of the \(I_n\),
+and \(Q_I\) is the Hilbert sum of the \(Q_n\) in the Drury--Arveson norm.
+Indeed, the finite degree truncations of each vector converge in norm,
+and each \(I_n\) is finite dimensional.
+
+\begin{proposition}[Operator reduction]\label{prop:reduction}
+Suppose that there is a constant \(A\) such that
+\begin{equation}
+ \sum_{i=1}^d\|P_{n-1}\partial_i h\|_F^2\le A\|h\|_F^2,
+ \qquad n\ge1,\quad h\in I_n.                         \label{eq:target}
+\end{equation}
+Then the conclusions of Theorem~\ref{th:main} hold for \(I\).
+\end{proposition}
+
+\begin{proof}
+Let \(P\) be the projection onto \(Q_I\) and set \(M_i=M_{z_i}\).
+Each \(M_i\) is contractive, since on a normalized monomial
+of multi-index \(\alpha\) its weight is
+\(\sqrt{(\alpha_i+1)/(|\alpha|+1)}\), and its images of distinct
+monomials are orthogonal. With respect to
+\(H_d^2=Q_I\oplus\overline I\) write
+\[
+ M_i=\begin{pmatrix}R_i&0\\ H_i&B_i\end{pmatrix},
+ \qquad H_i=(1-P)M_i|_{Q_I}.
+\]
+The zero block follows from invariance of \(\overline I\). Multiplying
+these block matrices gives the identity
+\begin{equation}
+      T_{ij}= P[M_i,M_j^*]|_{Q_I}+H_j^*H_i.            \label{eq:offdiag}
+\end{equation}
+Both terms preserve homogeneous degree. The second records how far
+multiplication by \(z_i\) sends a quotient vector into the ideal.
+
+On monomials, multiplication by \(z_i\) has Fischer adjoint \(\partial_i\).
+Changing the inner products in degrees \(n\) and \(n-1\) gives
+\(M_i^*h=n^{-1}\partial_i h\) on \(S_n\) for \(n\ge1\).
+Thus \(H_i^*h=n^{-1}P_{n-1}\partial_i h\) on \(I_n\).
+In the Drury--Arveson norm, \eqref{eq:target} gives
+\[
+ \sum_i\|H_i^*h\|_{H_d^2}^2
+ =\frac{\sum_i\|P_{n-1}\partial_i h\|_F^2}{n^2(n-1)!}
+ \le \frac{A}{n}\|h\|_{H_d^2}^2 .
+\]
+Taking the adjoint of each degree block now yields
+\(\|H_i|_{Q_k}\|\le\sqrt{A/(k+1)}\) for \(k\ge0\). On \(S_k\),
+\(k\ge1\), the product rule gives
+\[
+  [M_i,M_j^*]=\frac{1}{k+1}
+       \left(\frac{z_i\partial_j}{k}-\delta_{ij}\,{\rm Id}\right).
+\]
+The operator in the first term in parentheses is \(M_iM_j^*\), of norm
+at most one. On \(S_0\) the free commutator is \(-\delta_{ij}{\rm Id}\).
+Combining these bounds in \eqref{eq:offdiag} gives, for all \(k\ge0\),
+\begin{equation}
+                 \|T_{ij}|_{Q_k}\|\le (2+A)/(k+1).     \label{eq:block}
+\end{equation}
+
+It remains to count the sizes of the blocks. Write \(B=S/I\).
+By homogeneous Noether normalization over the infinite field \(\C\),
+\(B\) is a finite graded module over a polynomial algebra on \(m\)
+linear forms \cite{eisenbud}. If the degrees of a finite homogeneous
+system of module generators are \(b_1,\ldots,b_t\) and \(m\ge1\), then
+\[
+ \dim Q_k=\dim B_k
+ \le\sum_{a:b_a\le k}\binom{k-b_a+m-1}{m-1}
+ \le C(k+1)^{m-1}.
+\]
+If \(m=0\), the same normalization makes \(B\) finite dimensional over
+\(\C\). Only finitely many \(Q_k\) survive, proving that branch.
+
+For \(m>0\), truncate \(T_{ij}\) to degrees \(k<M\). This is finite rank,
+with tail norm bounded by \((2+A)/(M+1)\) by orthogonality and
+\eqref{eq:block}. Thus \(T_{ij}\) is compact. Its singular values are
+the union, counting multiplicities, of those of its finite-dimensional
+blocks. Indeed, \(T_{ij}^*T_{ij}\) is the orthogonal sum of the corresponding
+positive matrices and their eigenvectors span the Hilbert sum.
+For \(t>0\), a singular value greater than \(t\) can occur only in a
+block with \(k+1<(2+A)/t\). Consequently
+\[
+  \#\{N:s_N(T_{ij})>t\}
+     \le C\sum_{1\le k+1<(2+A)/t}(k+1)^{m-1}
+     \le C' t^{-m}
+\]
+when the sum is nonempty. For \(s_N>0\), let \(t\) increase to \(s_N\)
+from below. There are at least \(N\) values above each such \(t\).
+This proves \(s_N\le(C'/N)^{1/m}\), also trivially valid at zero.
+For \(p>m\) the sum of its \(p\)-th powers is bounded by a multiple
+of \(\sum_{N\ge1}N^{-p/m}\).
+\end{proof}
+
+We indicate the gain required by \eqref{eq:target}. Fischer adjointness
+and the Euler identity give
+\(\sum_i\|\partial_i h\|_F^2=n\|h\|_F^2\).
+The projection therefore has to save a factor \(n\) in squared norm.
+If \(h=\sum_\nu f_\nu a_\nu\) with \(f_\nu\in I_D\), every
+\(f_\nu\partial_i a_\nu\) belongs to \(I_{n-1}\). Modulo that space it
+suffices to estimate \(\sum_\nu(\partial_i f_\nu)a_\nu\). The following
+sections construct a division of \(h\) tailored to this expression.
+
+The ideal \(I=0\) satisfies \eqref{eq:target} identically. In one
+variable a nonzero proper homogeneous ideal is \((z_1^a)\) for some
+\(a\ge1\), and its quotient has basis \(1,\ldots,z_1^{a-1}\).
+Hence the division argument below may assume \(I\ne0\) and \(d\ge2\).
+
+\section{A compact family of resolutions in tensor coordinates}\label{sec:algebra}
+
+The changes of coordinates used to magnify a projective chart become
+singular as the degree tends to infinity. We shall need to take limits
+of all the matrices used in division, including the matrices of
+relations. We first choose a truncation for which their sizes remain
+constant under these limits.
+
+Write \(S=\operatorname{Sym}V\), with \(\dim V=d\ge1\), and
+\(J_k=J\cap S_k\) for a homogeneous ideal \(J\). Fix the Hilbert
+function \(H(k)=\dim S_k/I_k\) of the ideal in the theorem. Put
+\(a_k=\dim S_k-H(k)\). The space \(\mathfrak I_H\) of all homogeneous
+ideals with this Hilbert function is naturally identified with
+\[
+ \bigl\{(J_k)_{k\ge0}\in\textstyle\prod_{k\ge0}
+       \operatorname{Gr}(a_k,S_k)\ \big|\ VJ_k\subset J_{k+1}
+       \text{ for every }k\bigr\}.
+\]
+Indeed \(V\) generates \(S\), so the indicated inclusions make
+\(\bigoplus J_k\) an ideal. Each inclusion is closed since it requires that the composite of multiplication
+\(V\otimes J_k\to S_{k+1}\) with the projection onto
+\(J_{k+1}^{\perp}\) vanishes. The countable product is compact and
+metrizable, hence so is \(\mathfrak I_H\). Every invertible linear
+change of variables preserves this family.
+
+\begin{lemma}[A uniform linear truncation]\label{lem:trunc}
+There is an integer \(D\ge1\), depending only on \(H,d\), such that
+the minimal graded free resolution of
+\(J_{\ge D}=\bigoplus_{k\ge D}J_k\) has its \(i\)-th free module
+generated entirely in degree \(D+i\), for every \(J\in\mathfrak I_H\).
+The ranks of these free modules are independent of \(J\).
+\end{lemma}
+
+\begin{proof}
+Fix a monomial order and let \(M=\operatorname{in}(J)\). In each
+degree, row reduction of a basis of \(J_k\) in the ordered monomial
+basis shows that the set of leading monomials of \(J_k\) spans a
+monomial space of dimension \(a_k\). The union over all degrees
+is closed under multiplication by monomials, so this space is \(M_k\).
+Only finitely many monomial ideals \(M\) can occur. To see this,
+suppose that \((M_t)\) is a sequence of distinct monomial ideals with
+these same dimensions. After a diagonal subsequence, membership of
+each monomial stabilizes. The limiting membership rule gives a
+monomial ideal \(M_\infty\) with \(\dim(M_\infty)_k=a_k\) in every
+degree. Its finitely many monomial generators then all belong to
+\(M_t\) for sufficiently large \(t\). Containment and equality of
+dimensions in each degree imply \(M_t=M_\infty\), a contradiction.
+
+For a graded module \(N\), put
+\(\beta_{i,b}(N)=\dim_{\C}\operatorname{Tor}_i^S(N,\C)_b\).
+These numbers are the dimensions of the homology of the degree-\(b\)
+strand of the Koszul complex on \(z_1,\ldots,z_d\), whose \(i\)-th
+space is \(N_{b-i}\otimes\bigwedge^i V\). We claim
+\[
+                    \beta_{i,b}(J)\le\beta_{i,b}(M).
+\]
+In the summand with exterior basis vector \(e_A\), \(|A|=i\), assign
+to a coefficient monomial \(z^\alpha\) the index
+\(z^\alpha\prod_{a\in A}z_a\). Filter the strand by taking, in each
+summand, the coefficients in \(J_{b-i}\) all of whose indices are
+at most the specified monomial. The indices have degree \(b\), so the
+filtration is finite. A Koszul differential transfers \(z_a\) from
+the exterior index to the coefficient and therefore preserves the
+index of each monomial. In the associated graded space a coefficient
+survives precisely when it is a leading monomial of \(J_{b-i}\).
+Multiplication by \(z_a\) takes a leading monomial to its product
+with \(z_a\). Thus each associated graded strand is the corresponding
+multidegree strand for \(M\), with the same Koszul signs. In a short
+exact sequence of complexes the dimension of the middle homology is
+at most the sum of the two outer dimensions. Applying this successively
+to the filtration gives the claim.
+
+The Koszul homology of each \(M\) is finitely generated over the
+Noetherian ring \(S\). It is annihilated by every \(z_i\), since
+exterior multiplication by \(e_i\) gives a homotopy from
+multiplication by \(z_i\) to zero. It is consequently finite
+dimensional over \(\C\) and is supported in finitely many internal
+degrees. There are only \(d+1\) homological degrees and finitely many
+ideals \(M\) on the list. We can choose one \(D\ge1\) so that
+\(\beta_{i,b}(M)=0\) whenever \(b>D+i\). The same vanishing holds for
+every \(J\in\mathfrak I_H\).
+
+Let \(T=J/J_{\ge D}\). If \(b>D+i\), then \(T_{b-(i+1)}=0\), whence
+\(\operatorname{Tor}_{i+1}^S(T,\C)_b=0\). The long exact sequence
+for \(0\to J_{\ge D}\to J\to T\to0\) gives
+\(\beta_{i,b}(J_{\ge D})=0\) in this range. If \(b<D+i\), the
+\(i\)-th Koszul space for \(J_{\ge D}\) itself is zero. Thus only
+\(\beta_{i,D+i}(J_{\ge D})\) can survive. In constructing a minimal
+graded free resolution one takes homogeneous bases modulo
+\((z_1,\ldots,z_d)\) of successive kernels and lifts them to
+generators. All differentials between free terms then have entries
+in \((z_1,\ldots,z_d)\), so tensoring with \(\C\) makes them zero.
+The surviving Betti numbers therefore give exactly the shifts and
+ranks. This is the linear-truncation criterion of Eisenbud and
+Goto~\cite{eg}. In this case the \(d\)-th Koszul homology also
+vanishes because a cycle would be an element of \(J_{\ge D}\subset S\)
+annihilated by all the variables. Hence, for \(J\ne0\), the last
+nonzero free term has index \(\ell\le d-1\).
+
+Finally the alternating Hilbert series of the free resolution gives
+\[
+     (1-t)^d\sum_{k\ge D}a_k t^k
+       =\sum_{i\ge0}(-1)^i\beta_{i,D+i}(J_{\ge D})\,t^{D+i}.
+\]
+Comparison of coefficients determines each rank from \(H,d,D\).
+\end{proof}
+
+\subsection{Intrinsic coefficient spaces}
+Assume now that \(I\ne0\). The zero ideal will require no division.
+Realize \(S_D=\operatorname{Sym}^D V\) inside \(V^{\otimes D}\)
+by symmetrization, sending \(v_1\cdots v_D\) to the average of its
+ordered tensors over all \(D!\) permutations. Put \(U_0(J)=J_D\) in
+this realization and set
+\begin{align}
+ U_1(J)&=\ker\bigl(V\otimes U_0(J)\longrightarrow S_{D+1}\bigr),
+       \notag\\
+ U_j(J)&=\ker\bigl(V\otimes U_{j-1}(J)\longrightarrow
+                    \operatorname{Sym}^2 V\otimes U_{j-2}(J)\bigr),
+                    \qquad j\ge2.                       \label{eq:syzygies}
+\end{align}
+The first arrow multiplies polynomials. In the second arrow we
+include \(U_{j-1}\subset V\otimes U_{j-2}\) and multiply the first
+two copies of \(V\). This realizes \(U_j\) inside
+\(V^{\otimes(D+j)}\). For \(j\ge1\) extend the inclusion
+\(U_j\hookrightarrow V\otimes U_{j-1}\) by \(S\)-linearity,
+using the first factor as a linear coefficient. Denote the resulting
+map by \(d_j\). The augmentation \(d_0\) is multiplication
+\(S(-D)\otimes U_0\to S\), where \(S(-e)_n=S_{n-e}\).
+
+These maps give the resolution of Lemma~\ref{lem:trunc}. In
+degree \(D\) the generators of the truncation constitute its entire
+degree-\(D\) piece. At the next step its kernel is generated in
+degree \(D+1\), where the space of relations is exactly \(U_1\).
+Suppose inductively the previous maps have been identified. The next
+kernel is generated in its first possible degree \(D+j\) by linearity
+of the minimal resolution. Its part in this degree is exactly the
+second kernel in \eqref{eq:syzygies}. Every element of a basis in
+this degree is a minimal generator, since the product of the
+homogeneous maximal ideal with the kernel has larger degree.
+This proves the assertion, including injectivity at the last term.
+
+\begin{lemma}[Compactness of the framed resolutions]\label{lem:limits}
+Each \(U_j(J)\) varies continuously as a subspace of its fixed tensor
+power. For \(g\in\operatorname{GL}(V)\) one has
+\[
+              U_j(gJ)=g^{\otimes(D+j)}U_j(J).
+\]
+The polynomial matrices of the resolutions, in arbitrary orthonormal
+bases of the \(U_j(J)\), form a compact family. Every member of the
+family resolves the truncation of the ideal from which it arises.
+\end{lemma}
+
+\begin{proof}
+The action on \(J_D\) is the symmetric-power action. Symmetrization
+intertwines it with the tensor-power action. Equivariance now follows
+inductively from \eqref{eq:syzygies} because multiplication
+\(V\otimes V\to\operatorname{Sym}^2V\) is equivariant. For continuity,
+let \(J^{(t)}\to J\). Pass to a subsequence on which all coefficient
+spaces have Grassmann limits. At level zero the limit is \(J_D\).
+If the lower levels have their claimed limits, the defining inclusions
+and kernel equations put the next limiting space inside \(U_j(J)\).
+For example, a convergent sequence of tensors multiplying to zero in
+the first two slots again multiplies to zero in those slots.
+Equality follows from the common rank proved in Lemma~\ref{lem:trunc}.
+Since every subsequence has this same list of limits, the spaces
+converge.
+
+Equip the tensor powers with their product Hermitian metrics. In the
+product of \(\mathfrak I_H\) with the finitely many ambient Stiefel
+manifolds, require that the ordered orthonormal vectors at level \(j\)
+belong to \(U_j(J)\). This is a closed condition, and their prescribed
+number makes them a basis there. The resulting parameter space is
+compact. Entries of \(d_j\) are the coordinates of the inclusion
+of the \(j\)-th frame in \(V\otimes U_{j-1}\), obtained by pairing
+with the preceding frame. Entries of \(d_0\) are the polynomial
+coefficients of its columns. All entries are therefore continuous
+in the parameter. A limit of matrices has a limiting parameter after
+passage to a subsequence, so the preceding resolution construction
+gives its exactness.
+\end{proof}
+
+An arbitrary \(g\) can carry an orthonormal frame to a nonorthonormal
+one. The lemma permits a fresh orthonormal frame of the transformed
+subspace. Passage between the two frames is a constant invertible
+coefficient matrix. Since both frames express the same inclusions,
+these changes commute with every \(d_j\) and preserve any tensor norm
+when the vectors are expressed in their respective coordinates.
+
+\subsection{Passage to a chart}
+For \(J=I\) write \(U_j=U_j(I)\). On \(X=\mathbb P(V^*)\), let
+\(L=\mathcal O_X(1)\). Sheafifying the resolution and twisting by
+\(L^n\) gives
+\begin{equation}
+ 0\longrightarrow E_{\ell,n}\xrightarrow{d_\ell}\cdots
+ \longrightarrow E_{0,n}\xrightarrow{d_0}L^n,\qquad
+ E_{j,n}=U_j\otimes L^{n-D-j}.                         \label{eq:bundles}
+\end{equation}
+Here for \(\ell=0\) the single map out of \(E_{0,n}\) is \(d_0\).
+In a line frame the higher differentials evaluate their first tensor
+slot, and \(d_0\) evaluates all \(D\) slots.
+
+\begin{proposition}[Exactness on affine charts]\label{prop:affine-exact}
+For each framed parameter the dehomogenized polynomial complex on a
+standard affine chart is exact at each coefficient term, including
+injectivity at its left end. The same holds over the local ring of
+holomorphic germs at any point of the chart and over its ring of
+formal power series. For every \(n\ge D\), a polynomial \(h\in I_n\)
+has a global preimage under \(d_0\) in degree \(n\).
+\end{proposition}
+
+\begin{proof}
+On the chart defined by a linear coordinate \(z_a\ne0\), each term
+of the dehomogenized complex is the degree-zero part of its graded
+localization at \(z_a\), after the indicated twist. Localization is
+exact, and taking one degree of a graded exact sequence is exact.
+This gives the assertion over the chart polynomial ring. At a point
+with centered affine coordinates \(w_1,\ldots,w_{d-1}\), the algebraic
+local ring \(A\) and the ring \(B=\C\{w_1,\ldots,w_{d-1}\}\) of
+convergent power series have the common completion
+\(\widehat A=\widehat B=\C[[w_1,\ldots,w_{d-1}]]\).
+The completion of a Noetherian local ring is faithfully flat.
+Flatness over \(A\) gives exactness in formal series. Faithful
+flatness over \(B\) then detects exactness of the complex of
+holomorphic germs, since its homology tensors to the formal
+homology. The statement at the left end follows by the same argument.
+Finally the degree-\(n\) part of the polynomial augmentation has image
+\((I_{\ge D})_n=I_n\). Thus its preimage has coefficients in
+\(S_{n-D}\), which give the desired global section.
+\end{proof}
+
+These assertions concern sections and germs. The ranks of the
+matrices after evaluation at one point may jump. Local division below
+will use the entire holomorphic equation on a neighborhood of that
+point.
+
+\section{Local division at the scale of the degree}\label{sec:division}
+
+Let \(s=d-1\), let \(X=\mathbb P(V^*)\), and fix the tensor resolution of
+\(I_{\ge D}\) from Section~\ref{sec:algebra}. We write \(L=\mathcal O_X(1)\),
+\(E_{j,n}=U_j(I)\otimes L^{n-D-j}\), and \(E_{-1,n}=L^n\). The differential
+from \(E_{j,n}\) to \(E_{j-1,n}\) is \(d_j\). A local lift will be estimated
+in a norm which depends on its center of evaluation. This choice has two
+uses. It converts dilation of the independent variables into a change of
+frame in the resolution, and it measures a single free tensor slot after
+differentiation of a homogeneous polynomial.
+
+\subsection{A metric on the coefficient spaces}
+
+For \(x=[\lambda]\in X\) take \(\lambda\) of norm one and let \(P_x\) be
+orthogonal projection in \(V\) onto its Riesz line. For \(0<r\le1\) put
+\begin{equation}
+ T_{x,r}=P_x+r(1-P_x),\qquad
+ |u|_{j,x,r}=\|T_{x,r}^{\otimes(D+j)}u\|,\quad u\in U_j(I).
+ \label{eq:journal-metric}
+\end{equation}
+The ambient tensor product has its Hilbert norm. We equip \(E_{j,n}\)
+with the product of this coefficient metric and the Fubini--Study line
+metric. Write \(\delta(x,y)=\|P_x-P_y\|_{\mathrm{HS}}\), and denote its
+open balls by \(B(x,t)\). All of these choices are independent of the
+phase of the unit representative.
+
+\begin{lemma}[Metric estimates]\label{lem:metric}
+Each \(d_j\) has fiberwise operator norm at most one. If \(\delta(x,y)\le br\),
+the norms \(|\cdot|_{j,y,r}\) and \(|\cdot|_{j,x,r}\) compare in both
+directions with factor \((1+b)^{D+j}\). In the Fubini--Study base metric,
+the Chern curvature of the coefficient bundle with metric
+\eqref{eq:journal-metric} has Nakano form bounded in absolute value by
+\(C r^{-2}\) times the squared norm on \(T^{1,0}X\otimes U_j(I)\).
+One \(C\) works for all the finitely many \(j\). It depends only on
+\(d,D,\ell\), where \(\ell\) is the last nonzero resolution index.
+\end{lemma}
+
+\begin{proof}
+Evaluation by \(\lambda\) has norm one and satisfies \(\lambda T_{x,r}
+=\lambda\). In unit frames for the line factors, \(d_j\) contracts the
+first tensor slot for \(j\ge1\), and \(d_0\) contracts all \(D\) slots.
+These contractions have norm at most one after applying the tensor
+weights. Moreover
+\[
+ T_{y,r}T_{x,r}^{-1}
+ =1+(1-r)(P_y-P_x)T_{x,r}^{-1},\qquad \|T_{x,r}^{-1}\|\le r^{-1}.
+\]
+Taking the tensor power proves the comparison, first in
+one direction and then with \(x,y\) interchanged.
+
+For the curvature estimate choose a finite system of relatively compact
+coordinate neighborhoods on which the metric and its inverse are bounded.
+The first two derivatives of the smooth map \(x\mapsto P_x\) are bounded
+there. Set \(t=D+j\) and \(A=T_{x,r}^{\otimes t}\). For coordinate
+directions \(a,b\), differentiating one or two tensor slots gives
+\[
+ \|(\partial_a A)A^{-1}\|\le C_t r^{-1},\qquad
+ \|(\partial_b\partial_a A)A^{-1}\|\le C_t r^{-2}.
+\]
+Indeed a once-differentiated slot contributes
+\((\partial_a T)T^{-1}\). Two distinct differentiated slots contribute
+a product of two such factors. Twice differentiating one slot contributes
+\((\partial_b\partial_a T)T^{-1}\), of size \(O(r^{-1})\).
+The same bounds hold for the complex coordinate derivatives. In a
+constant holomorphic frame on \(U_j\) the Gram matrix \(H\) is the
+restriction of \(A^*A\). Apply the product rule to
+\(H(u,v)=\langle Au,Av\rangle\). Measured in \(H\) at the point in
+question, the first derivatives of this form have norm \(O(r^{-1})\),
+and the mixed derivatives have norm \(O(r^{-2})\). A constant change of
+basis makes \(H\) the identity at that point. Differentiating
+\(H^{-1}\partial H\) now bounds each curvature entry
+\(\Theta_{a\bar b}\) in operator norm by \(C_t r^{-2}\). In an orthonormal
+base frame the absolute value of the Nakano form on \((u_a)_{a=1}^s\)
+is at most \(C_t r^{-2}(\sum_a |u_a|_H)^2\le sC_t r^{-2}\sum_a|u_a|_H^2\).
+Taking the largest constant over the charts and the resolution gives
+the assertion.
+\end{proof}
+
+\subsection{Division in a family of polynomial complexes}
+
+We need a local division estimate whose constants survive a degenerating
+sequence of changes of coordinates. The following lemma uses exactness
+of the completed complex at every parameter, including the limits.
+Its proof gives the bounded splitting that permits perturbation.
+For the background on division by initial monomials and on privileged
+neighborhoods see \cite{galligo,douady}.
+
+\begin{lemma}[Uniform analytic division]\label{lem:uniformfamily}
+Let \(\mathcal T\) be compact, and let \(W_{-1},\ldots,W_\ell\) be fixed
+finite-dimensional complex Hermitian spaces. At each \(t\in\mathcal T\)
+let \(B_j^t(z):W_j\to W_{j-1}\) be polynomial matrices in \(s\) variables,
+of uniformly bounded degree, depending continuously on \(t\) in their
+coefficients. Suppose that consecutive maps compose to zero and that the
+complex over \(\C[[z_1,\ldots,z_s]]\) is exact at \(W_0,\ldots,W_\ell\)
+with formal coefficients, including injectivity at its left end.
+
+For each \(b>0\) there exist \(0<a<b\) and \(K<\infty\) as follows.
+Take a bounded holomorphic \(g:\{|z|<b\}\to W_{j-1}\). For \(j\ge1\)
+assume \(B_{j-1}^t g=0\). For \(j=0\) assume \(g=B_0^t v\) with \(v\)
+holomorphic throughout the input ball. Then \(B_j^t u=g\) on
+\(\{|z|<a\}\) for a holomorphic \(u\) satisfying
+\(\sup_{|z|<a}|u(z)|\le K\sup_{|z|<b}|g(z)|\). The numbers \(a,K\)
+work for every \(t,j\).
+\end{lemma}
+
+\begin{proof}
+We first construct a splitting for all matrices at one parameter \(t_0\).
+Choose positive numbers \(\lambda_1,\ldots,\lambda_s\) linearly independent
+over \(\mathbb Q\). Choose bases for the \(W_j\) and, in each such space,
+real offsets \(\theta_i\) for the basis vectors \(e_i\), so that
+\(\lambda\cdot\alpha+\theta_i\) distinguishes all pairs \((\alpha,i)\).
+Only countably many differences of offsets are excluded. There are finitely
+many indices below any fixed weight. A nonzero formal vector therefore
+has a unique monomial of least weight. Multiplication by \(z^\beta\)
+changes its exponent by \(\beta\) and preserves its component.
+
+Fix one matrix \(B=B_j^{t_0}\). In its formal image \(M\), the exponents
+of least-weight monomials in any given component form an upward-closed
+subset of \(\mathbb N^s\). By Dickson's lemma the union of these indices
+is a finite union of translates of \(\mathbb N^s\), each in a specified
+component. Write \(m_\nu=z^{\alpha_\nu} e_{i_\nu}\) for their minimal
+generators. There are polynomial vectors \(p_\nu\) for which
+\(g_\nu=Bp_\nu\) has leading monomial \(m_\nu\) with coefficient one.
+To see this, first choose and normalize a formal preimage. By positivity
+of the \(\lambda_i\), the weights of all monomials of total degree exceeding
+\(N\) tend uniformly to infinity with \(N\). Multiplication by the finitely
+many entries of \(B\) changes the offsets by bounded amounts and adds
+only nonnegative monomial weights. Truncating the preimage at a sufficiently
+large degree therefore preserves its image through the prescribed leading
+weight.
+
+For \(0<\tau<1\) equip a vector power series with norm
+\[
+ \|f\|_{\tau}=\sum_{\alpha,i}|f_{\alpha i}|\,
+                   \tau^{\lambda\cdot\alpha+\theta_i}.
+\]
+This is a weighted \(\ell^1\) space of coefficients. Its series converge
+absolutely on the closed polydisc \(K_\tau\) with radii
+\(\tau^{\lambda_h}\). With offset zero we obtain a scalar Banach algebra,
+and scalar multiplication on each vector space has the convolution
+norm bound. Choose \(\tau\) small enough that \(2K_\tau\) is compactly
+contained in \(\{|z|<b\}\), and that for every generator of every matrix
+\[
+ \|g_\nu-m_\nu\|_{\tau}\le\tfrac12\|m_\nu\|_{\tau}.
+\]
+This follows termwise from strict increase of the weights, since there
+are only finitely many polynomial tails.
+
+Order the cones for \(B\), assign each index in their union to the first
+cone containing it, and let \(P\) retain exactly the coefficients outside
+the union. Write \(m_\nu A_\nu f\) for the part of \(f\) assigned to
+\(\nu\), so \(A_\nu f\) is a scalar series. Splitting the coefficient sum
+over disjoint sets gives
+\[
+ \|Pf\|_\tau+\sum_\nu\|m_\nu\|_\tau\|A_\nu f\|_\tau=\|f\|_\tau.
+\]
+Consequently \(E f=\sum_\nu(g_\nu-m_\nu)A_\nu f\) has norm at most
+\(\tfrac12\|f\|_\tau\). Put \(F=(1+E)^{-1}f\). The identity
+\begin{equation}
+ f=B\left(\sum_\nu p_\nu A_\nu F\right)+PF
+ \label{eq:seriesdivision}
+\end{equation}
+holds in the weighted space and coefficientwise as a formal series.
+The map \(D_B:f\mapsto\sum_\nu p_\nu A_\nu F\) is bounded since all
+\(p_\nu\) are polynomial. If \(f\) belongs to \(M\) formally, then so
+does \(PF\). A nonzero \(PF\) would have a leading monomial outside the
+diagram of \(M\). Thus \(PF=0\). Conversely \(BD_B f\) is always in the
+Banach-space image. It follows that this image consists exactly of the
+Banach vectors formally in \(M\), that \(BD_B\) is a bounded projection
+onto it, and that \(D_B\) is a right inverse there. Also \(1-D_BB\) is
+a bounded projection onto \(\ker B\). This argument includes a zero image
+by taking an empty list of generators.
+
+Write \(X_j\) for the Banach space just constructed at \(W_j\). Formal
+exactness and the image characterization give exactness at each \(X_j\):
+a Banach vector in \(\ker B_j^{t_0}\) belongs formally to the next image
+and hence to its Banach image. At \(j=\ell\) formal injectivity gives
+Banach injectivity. Write \(B_j=B_j^{t_0}\),
+\(Z_j=\ker B_j\), choose the closed complement \(Y_j\) of \(Z_j\)
+given by the kernel projection, and write \(\pi_j\) for projection
+onto \(Z_j\) along \(Y_j\). The restriction of \(B_j\) to \(Y_j\)
+is an isomorphism onto its closed range. It remains bounded below
+uniformly under sufficiently small perturbations. For \(j<\ell\),
+\(\pi_j B_{j+1}^t|_{Y_{j+1}}:Y_{j+1}\to Z_j\) is then also invertible
+with uniformly bounded inverse, by perturbation of the corresponding
+isomorphism at \(t_0\). Indeed the finite list of monomials in each
+matrix acts boundedly on the chosen spaces, so coefficient continuity
+gives operator-norm continuity in \(t\).
+
+For clarity, for such \(t\) we have
+\(X_j=B_{j+1}^tY_{j+1}\oplus Y_j\). For any \(x\), solve
+\(\pi_j B_{j+1}^t y=\pi_j x\). Then \(x-B_{j+1}^t y\in Y_j\),
+and uniqueness follows from the same projected isomorphism. Because
+\(B_j^t B_{j+1}^t=0\) and \(B_j^t\) is bounded below on \(Y_j\),
+the first summand is precisely \(\ker B_j^t\). At \(j=\ell\) we have
+\(Y_\ell=X_\ell\) and injectivity persists. It follows that each
+\(B_j^t|_{Y_j}\) maps onto the entire range of \(B_j^t\), with inverse
+bounded uniformly over this neighborhood of \(t_0\). In particular we
+can lift the compatible data at every level, including the bottom image.
+
+Finally a holomorphic input on \(\{|z|<b\}\) restricts to an element of
+the weighted space on \(K_\tau\). Cauchy's inequalities on \(2K_\tau\)
+give this norm bound by a fixed multiple of its supremum there, since
+\(\sum_{\alpha\in\mathbb N^s}2^{-|\alpha|}=2^s\). At \(j=0\) apply the
+same restriction to the given \(v\), which is bounded on \(2K_\tau\)
+by compactness. This ensures image membership. The bound for the new
+preimage uses only the norm of \(g\). At positive levels the kernel
+condition is preserved by restriction. The weighted norm of the resulting
+lift bounds its supremum on \(K_\tau\) up to the fixed component weights.
+A ball of positive radius contained in the interior of \(K_\tau\) is thus
+an output ball for this neighborhood of \(t_0\). Take a finite subcover
+of \(\mathcal T\), the smallest of its output radii, and the largest of its
+bounds.
+\end{proof}
+
+The bottom-image assumption in this lemma matters even in one variable.
+If \(\epsilon\ne0\), then \(z-\epsilon\) is invertible modulo \(z^{k+1}\)
+for each \(k\), and the constant term of every inverse is
+\(-1/\epsilon\). On a disk containing \(\epsilon\), every holomorphic
+multiple of \(z-\epsilon\) vanishes at \(\epsilon\). The condition on \(v\)
+retains this information as the parameters move.
+
+\subsection{Transport to a fixed resolution}
+
+Local division must give solutions for the original generators at
+every center. We change frames on their fixed coefficient spaces to
+identify each magnified matrix with a member of the compact family.
+
+\begin{proposition}[Local lifting]\label{prop:local}
+Fix \(R,b>0\). There are \(0<a<b\), \(C_b<\infty\) and \(N\) such that
+for \(n\ge N\), \(r=R/\sqrt n\), every \(x\in X\), and every \(j\) the
+following holds on the prescribed resolution. Suppose \(g\) is a bounded
+holomorphic section of \(E_{j-1,n}\) on \(B(x,br)\). At \(j\ge1\)
+suppose \(d_{j-1}g=0\), and at \(j=0\) suppose \(g=d_0v\) for some
+holomorphic section \(v\) on the input ball. There is a holomorphic
+section \(u\) of \(E_{j,n}\) over \(B(x,ar)\) with
+\begin{equation}
+ d_ju=g,\qquad \sup_{B(x,ar)}|u|\le C_b\sup_{B(x,br)}|g|.
+ \label{eq:local}
+\end{equation}
+The constants may be chosen uniformly over ideals with the prescribed
+Hilbert function. Every \(h\in I_n\), \(n\ge D\), has the required
+bottom-image property.
+\end{proposition}
+
+\begin{proof}
+Use unitary coordinates with \(x=[1:0:\cdots:0]\), and write the
+magnified affine coordinate as \(y=[1:r\zeta]\), \(\zeta\in\C^s\).
+Directly from the two rank-one projections,
+\[
+ \delta(x,y)^2=2\left(1-\frac{1}{1+r^2|\zeta|^2}\right)
+              =\frac{2r^2|\zeta|^2}{1+r^2|\zeta|^2}.
+\]
+In particular a fixed Euclidean ball about \(0\) in the \(\zeta\)-chart
+maps inside \(B(x,br)\), and each smaller fixed Euclidean output ball
+contains \(B(x,ar)\) in these coordinates for suitable \(a>0\) and all
+sufficiently small \(r\). For example use an input radius \(b/(2\sqrt2)\).
+For \(ar\le1\) the inverse formula gives \(|\zeta|<a/\sqrt{2-a^2r^2}\le a\)
+over \(B(x,ar)\).
+
+Let \(\xi_0\) be the first linear coordinate in this unitary basis.
+The frame \(\xi_0^k\) of \(L^k\) has norm
+\((1+r^2|\zeta|^2)^{-k/2}\). For \(0\le k\le n\) it is bounded
+between \(e^{-R^2|\zeta|^2/2}\) and \(1\), by \(\log(1+t)\le t\).
+For \(n\ge D+\ell\) this applies to every line twist in the complex.
+For the coefficient frame at level \(j\) take the inverse images under
+\(T_{x,r}^{\otimes(D+j)}\) of an orthonormal basis of the transformed
+tensor subspace. These are constant vectors of the original \(U_j(I)\).
+Their coordinate norm is the physical norm at \(x\). By
+Lemma~\ref{lem:metric} and the line-frame bounds it is uniformly
+equivalent to the section norm throughout each fixed magnified ball.
+
+It remains to check the matrices in precisely these frames. Write
+\(T=T_{x,r}\) in the chosen unitary basis, so it is diagonal with
+entries \(1,r,\ldots,r\). On \(V\otimes U_{j-1}\), with \(t=D+j\),
+\[
+ T^{\otimes(t-1)}(\operatorname{ev}_{(1,r\zeta)}\otimes 1)u
+   =(\operatorname{ev}_{(1,\zeta)}\otimes1)T^{\otimes t}u .
+\]
+At \(j=0\) evaluate all \(D\) slots in the same way. Under tensor
+equivariance the new column spaces are \(U_j(TI)\), after the initial
+unitary change of coordinates. Consequently the polynomial matrices
+in the magnified variable are the dehomogenized matrices of a member of
+the compact framed family of Lemma~\ref{lem:limits}. Every member is
+formally exact at its coefficient modules by Proposition~\ref{prop:affine-exact}.
+
+
+Apply Lemma~\ref{lem:uniformfamily} on the fixed Euclidean input ball
+to this full family. The coordinate comparison gives \eqref{eq:local}
+upon return to the original frame. The ideal has not changed in the
+conclusion. The transformed ideal identifies the matrices used
+in uniform division. Finally, generation of \(I_{\ge D}\) in degree \(D\)
+writes \(h=\sum_\nu f_\nu a_\nu\) with \(f_\nu\in I_D\) and
+\(a_\nu\in S_{n-D}\). This is a global holomorphic preimage for the
+bottom map and hence supplies the required datum on the input ball.
+\end{proof}
+
+\section{A global division estimate}\label{sec:global}
+
+Fix the ideal \(I\), its truncation degree \(D\), and the tensor
+resolution \eqref{eq:bundles}. Write \(s=d-1\), \(k=\min(\ell,s)\),
+and let \(\mu\) denote the Fubini--Study probability measure on
+\(X=\mathbb P(V^*)\). The local preimages furnished by
+Proposition~\ref{prop:local} have no reason to agree on overlaps.
+Their differences are relations among the generators. Lifting each
+difference through the next relation module produces a second
+difference, and this process stops at the length of the resolution or
+at the dimension of \(X\). The following theorem makes this argument
+quantitative. Throughout the section the metric of \(E_{j,n}\) is the
+product of the moving tensor metric and the metric of \(L^{n-D-j}\).
+
+\begin{theorem}[Global weighted division]\label{th:lift}
+There are \(R>0\), \(C<\infty\) and \(N\) such that, for \(n\ge N\) and
+\(r=R/\sqrt n\), each \(h\in I_n\) has a lift
+\(u\in H^0(X,E_{0,n})\) satisfying
+\begin{equation}
+ d_0u=h,\qquad
+ \int_X |u(x)|_{E_{0,n}}^2\,d\mu(x)
+ \ \le\ C\int_X |h(x)|_{L^n}^2\,d\mu(x).
+ \label{eq:lift}
+\end{equation}
+\end{theorem}
+
+\subsection{A right inverse on closed forms}
+For a smooth Hermitian bundle the maximal domain of \(\bd\) consists
+of the \(L^2\) forms whose distributional \(\bd\) belongs to \(L^2\).
+The distribution is defined by testing in holomorphic frames against
+all compactly supported smooth forms. For fixed \(n\) and \(r>0\)
+our metrics are smooth and positive, so local integrability in this
+definition is independent of the frame. The estimate must also be
+uniform as \(n\) increases.
+
+\begin{lemma}\label{lem:dbar}
+One can choose \(R>0\), \(K<\infty\) and \(N_1\) with the following
+property. Whenever \(n\ge N_1\), \(r=R/\sqrt n\) and
+\(1\le j\le k\), each distributionally closed
+\(v\in L^2_{0,j}(X,E_{j,n})\) has a primitive \(w\) in the maximal
+domain with
+\begin{equation}
+                  \bd w=v,\qquad
+                  \|w\|_2\le K n^{-1/2}\|v\|_2.
+ \label{eq:crit-solve}
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Let \(K_X\) denote the canonical bundle and put
+\(F_{j,n}=E_{j,n}\otimes K_X^{-1}\). If \(\eta\) is a nonvanishing local
+holomorphic top form, send an \(E_{j,n}\)-valued \((0,q)\)-form \(v\)
+to \((v\wedge\eta)\otimes\eta^\vee\).
+A change \(\eta\mapsto f\eta\) cancels between the factors, so this is
+a global isometry to \(F_{j,n}\)-valued \((s,q)\)-forms. Wedging on the
+right commutes with \(\bd\), also in the distributional sense.
+
+Use the normalization \(\omega=i\Theta(L)\). The curvature of \(K_X^{-1}\)
+is bounded below by \(-C_0\omega\), independently of \(n\). The
+curvature bound for \(U_j\) in Lemma~\ref{lem:metric} and additivity of
+curvature under a line twist give the Nakano lower bound
+\[
+ i\Theta(F_{j,n})
+ \ \ge_{\rm Nak}\
+     (n-D-j-C_0-C_1r^{-2})\,\omega\otimes{\rm Id}.
+\]
+Use a single \(C_1\) for the finitely many \(j\). Choose
+\(C_1/R^2\le 1/4\) and then \(n\ge 4(D+\ell+C_0)\), increasing \(n\)
+also to ensure \(r\le1\). Thus the lower bound is \(n/2\).
+In bidegree \((s,q)\) the resulting curvature operator
+\(A_q=[i\Theta(F_{j,n}),\Lambda_\omega]\) satisfies
+\(A_q\ge nq/2\). Indeed in an orthonormal coordinate frame the
+quadratic form is the sum, over increasing \((q-1)\)-indices \(J\),
+of the Nakano form on the arrays of coefficients \(v_{iJ}\). The
+sum of their squared norms counts each increasing \(q\)-component
+\(q\) times.
+
+Apply the bundle-valued \(L^2\) existence theorem of
+Demailly~\cite[Ch.~VIII, Th.~6.1]{demailly} using the complete
+Fubini--Study metric for both metrics in that theorem. Its bundle
+semipositivity hypothesis follows from Nakano positivity, and
+\(\int_X\langle A_q^{-1}v,v\rangle\,d\mu\le
+2\|v\|_2^2/(nq)\). It gives a distributional primitive whose squared
+norm is at most this integral. Multiplying the volume by the
+normalizing constant scales both sides equally. Apply the inverse
+isometry and take \(q=j\). Since \(\bd w=v\in L^2\), this primitive
+belongs to the asserted domain. Subtracting its orthogonal projection onto
+the closed kernel of \(\bd\) gives the unique primitive of least norm.
+This choice is linear in the datum and satisfies the same estimate.
+\end{proof}
+
+\subsection{Local choices on nested balls}
+Keep this choice of \(R\). All balls in this subsection use the
+Fubini--Study distance. At sufficiently small radii these balls and
+those in a centered unitary chart contain one another after a fixed
+change of radius. For example, in the chart \([1:z]\) the distance to
+the origin is a fixed multiple of \(\arctan |z|\), and the Euclidean and
+polydisc norms in \(\C^s\) are uniformly comparable. Thus the
+loss-of-radius assertion in Proposition~\ref{prop:local} applies to
+these balls. At level zero take input radius \(r\) and choose output
+radius \(\sigma_0r\) with \(0<\sigma_0<1/2\). At levels
+\(1\le j\le k\) apply the proposition with input radius
+\(\sigma_{j-1}r/2\) and choose output radius
+\(\sigma_jr\) with \(0<\sigma_j<\sigma_{j-1}/4\). These choices precede
+\(n\), the centers and \(h\). Use the largest of the finitely many
+degree thresholds.
+
+Choose \(0<\eta<\min_j\sigma_j/16\). For each \(n\) take a maximal
+\(\eta r\)-separated set \(\{x_a\}\) and order its elements. It is finite
+by compactness, and balls of radius \(\eta r\) about the centers cover
+\(X\) if closed balls are used. Let \(O_a=B(x_a,2\eta r)\).
+For any fixed \(b\), the number of centers in \(B(y,br)\) is bounded
+independently of \(n\) and \(y\). The balls \(B(x_a,\eta r/3)\) are
+disjoint there and lie in \(B(y,(b+\eta/3)r)\).
+On the compact \(2s\)-dimensional Riemannian manifold \(X\), normal
+coordinates give \(c\,t^{2s}\le\mu B(y,t)\le C\,t^{2s}\) uniformly
+for small \(t\), by bounding the volume density on a fixed normal ball.
+Dividing the volume bounds proves the assertion.
+
+Take a smooth cutoff \([0,\infty)\to[0,1]\) which equals one on
+\([0,1]\) and has support in \([0,3]\). Apply it to
+\(\operatorname{dist}(y,x_a)^2/(\eta r)^2\), and divide the result
+by the sum over \(a\), to get functions \(\rho_a\) with
+\begin{equation}
+  \sum_a\rho_a=1,\qquad
+  \supp\rho_a\Subset O_a,\qquad
+  |\bd\rho_a|\le C_\eta r^{-1}.
+ \label{eq:cut-control}
+\end{equation}
+The squared distance is smooth on the relevant normal ball and the
+cutoff vanishes near its boundary. Its first derivative on the
+transition annulus is \(O((\eta r)^{-1})\) after rescaling. The
+denominator is at least one and only boundedly many summands are
+active, which gives the derivative bound for the quotient.
+
+For an increasing tuple \(A=(a_0,\ldots,a_j)\) with
+\(\bigcap_{a\in A}O_a\ne\varnothing\), we shall choose a holomorphic
+section \(u_A^j\) of \(E_{j,n}\) on \(B(x_{a_0},\sigma_jr)\).
+Write \(A\setminus a_\nu\) for the ordered face and \(\check\delta\) for
+the alternating sum of the restrictions to the faces. At level zero,
+the fact that \(I_{\ge D}\) is generated by \(I_D\) supplies a
+polynomial preimage of \(h\in I_n\). This gives the hypothesis on the
+whole input ball at the augmentation. Proposition~\ref{prop:local}
+then supplies \(d_0u_a^0=h\) with the asserted smaller-ball estimate.
+At higher levels choose
+\begin{equation}
+ d_j u_A^j=(\check\delta u^{j-1})_A
+   =\sum_{\nu=0}^{j}(-1)^\nu u_{A\setminus a_\nu}^{j-1}.
+ \label{eq:lift-faces}
+\end{equation}
+Here is the domain check for this choice. The distance between two
+centers in \(A\) is less than \(4\eta r\). The entire input ball
+\(B(x_{a_0},\sigma_{j-1}r/2)\) therefore lies inside every
+face's output ball of radius \(\sigma_{j-1}r\). The previously
+established identities for those faces hold on this input ball.
+All values lie in the same fixed resolution, regardless of the
+center used to construct them. At \(j=1\) the image of the difference
+is \(h-h=0\). For \(j\ge2\) its image is
+\((\check\delta^2u^{j-2})_A=0\), since each double omission occurs twice
+with opposite signs. The input is thus a holomorphic cycle.
+The proposition gives \eqref{eq:lift-faces} on the required output
+ball, and induction gives
+\begin{equation}
+ \sup_{B(x_{a_0},\sigma_j r)}|u_A^j|
+ \le C_j\max_{a\in A}\sup_{B(x_a,r)}|h|.
+ \label{eq:cochain-sup}
+\end{equation}
+Only \(j+1\) face estimates enter each step. Extend the sections to
+other orders by alternation, on the ball attached to their least
+index, and set a section with repeated indices equal to zero. Equation
+\eqref{eq:lift-faces} remains valid on the common domains, since the
+two nonzero deletions of a single repeated pair cancel after the
+corresponding permutation.
+
+\subsection{Descent and its cost}
+Define an \(E_{j,n}\)-valued smooth \((0,j)\)-form by
+\[
+ v_j=\sum_{a_0,\ldots,a_j}
+       \rho_{a_0}\,\bd\rho_{a_1}\wedge\cdots\wedge\bd\rho_{a_j}\,
+                 u_{a_0\ldots a_j}^j,\qquad 0\le j\le k .
+\]
+Each nonzero summand has support compactly inside its common
+intersection, hence inside the ball on which its holomorphic section
+was chosen. Extending the product by zero gives a smooth global
+form. In particular the formula is valid for \(j=0\) with no
+differentiated cutoff. Its three identities are
+\begin{equation}
+   d_0v_0=h,\qquad d_jv_j=\bd v_{j-1}\quad(1\le j\le k),
+   \qquad\bd v_k=0 .
+   \label{eq:global-descent}
+\end{equation}
+For the first, sum the local lifts with \(\sum_a\rho_a=1\). For the
+second, substitute \eqref{eq:lift-faces}. The face omitting \(a_0\)
+sums to \(\bd v_{j-1}\) by this same partition equation and the
+holomorphicity of the coefficient sections. For every other face the
+omitted index occurs only in a differentiated cutoff, and summing
+in that slot gives \(\sum_a\bd\rho_a=0\). These cancellations hold at
+each point, where one may sum over all active indices, including
+repetitions. Finally if \(k=s\), the next exterior power vanishes.
+If \(k=\ell<s\), then \(d_\ell\bd v_\ell=0\) by the second identity
+and \(\bd^2=0\), or by the first and \(\bd h=0\) when \(\ell=0\).
+The terminal differential is injective over the fraction field by
+exactness of the polynomial resolution. Its rank is consequently
+full on the dense open set where some maximal minor is nonzero.
+It follows that the smooth form \(\bd v_\ell\) vanishes on this
+set, and hence on all of \(X\).
+
+We claim that there are constants \(L_j\), uniform in \(n,h\), with
+\begin{equation}
+                   \|v_j\|_2\le L_j r^{-j}\|h\|_2 .
+ \label{eq:global-forms-estimate}
+\end{equation}
+At \(y\), every active center is within \(2\eta r\), and their number
+is bounded. By \eqref{eq:cut-control} and \eqref{eq:cochain-sup},
+\[
+ |v_j(y)|\le C_j' r^{-j}\sup_{B(y,(1+2\eta)r)}|h|.
+\]
+To replace the supremum by an integral, center a unitary chart at
+any \(z\) in that last ball. On an affine coordinate ball of radius
+\(r\) there, the metric norm of the standard frame of \(L^n\) is
+\((1+|\zeta|^2)^{-n/2}\), between \(\exp(-R^2/2)\) and one. The
+coordinate volume density is bounded above and below. The submean
+inequality for the squared modulus of the holomorphic representative
+of \(h\) gives
+\[
+ |h(z)|^2\le C_R r^{-2s}\int_{B(y,br)} |h(t)|^2\,d\mu(t)
+\]
+with fixed \(b\), by the chart-to-ball comparison. Square the estimate
+for \(v_j(y)\) and integrate. Tonelli's theorem and symmetry of
+distance give the factor
+\(\int_X {\bf1}_{B(y,br)}(t)\,d\mu(y)=\mu B(t,br)\le C_b r^{2s}\).
+This proves \eqref{eq:global-forms-estimate}.
+
+\begin{proof}[Proof of Theorem~\ref{th:lift}]
+Start with \(x_k=v_k\). Suppose \(x_j\) is closed and
+\(d_j x_j=d_j v_j\), with \(j\ge1\). Solve \(\bd w_j=x_j\) by
+Lemma~\ref{lem:dbar} and put \(x_{j-1}=v_{j-1}-d_jw_j\). In holomorphic
+frames the distributional Leibniz rule gives
+\(\bd(d_jw_j)=d_j\bd w_j\). The map \(d_j\) has pointwise norm at most
+one in the moving metrics, so the identity holds in the corresponding
+maximal \(L^2\) domains. Equations \eqref{eq:global-descent} now give
+\(\bd x_{j-1}=0\), and \(d_{j-1}d_j=0\) gives
+\(d_{j-1}x_{j-1}=d_{j-1}v_{j-1}\). This also proves the augmentation
+identity \(d_0x_0=h\).
+
+For \(h\ne0\) set \(b_j=r^j\|x_j\|_2/\|h\|_2\). Combining
+\eqref{eq:crit-solve} and \eqref{eq:global-forms-estimate} gives
+\(b_k\le L_k\) and \(b_{j-1}\le L_{j-1}+(K/R)b_j\).
+In particular \(b_0\le\sum_{j=0}^k L_j(K/R)^j\), independent of \(n\).
+For \(k=0\) the initial form \(v_0\) already has all three required
+properties, and the zero datum always has the zero lift.
+
+In a holomorphic frame each coefficient of \(x_0\) is locally
+integrable and annihilated distributionally by all
+\(\partial/\partial\bar z_i\). Convolution with a smooth approximate
+identity on nested balls yields holomorphic functions converging in
+local \(L^1\). The mean-value bound on a smaller ball makes them
+locally uniformly Cauchy as well, giving a holomorphic representative.
+Representatives agree on overlaps because two continuous functions
+which agree almost everywhere agree everywhere. This also upgrades
+\(d_0x_0=h\) to an equality of sections. Passing to the holomorphic
+representative preserves the physical \(L^2\) norm. Its coefficients
+in a basis of \(U_0\) belong to \(H^0(X,L^{n-D})=S_{n-D}\).
+Indeed, on the standard affine chart compactness bounds each
+coefficient by a constant times \((1+|z|^2)^{(n-D)/2}\) after
+trivialization. Cauchy's coefficient inequalities then kill every
+Taylor term of total degree greater than \(n-D\), and homogenization
+recovers the section. The bounds in this final identification need
+only hold at each fixed \(n\). The division constant in \eqref{eq:lift}
+is the square of the uniform bound for \(b_0\).
+\end{proof}
+
+\section{From weighted division to the endpoint}\label{sec:close}
+
+We return to \(I\ne0\), \(d\ge2\). The augmentation of the tensor
+resolution evaluates all \(D\) tensor slots at the same covector.
+A derivative of a degree-\(D\) generator leaves exactly one of these
+slots free. This is why the moving metric in \eqref{eq:journal-metric}
+costs just one power of \(r^{-1}\) in the estimate that follows.
+
+\subsection{Fischer and projective integral norms}
+View a homogeneous polynomial \(g\in S_k\) as a section of \(L^k\).
+For \(x=[\lambda]\) and a unit covector \(\lambda\) over \(x\), its
+pointwise norm is \(|g(\lambda)|\). Write
+\(\|g\|_X^2=\int_X |g(x)|^2\,d\mu(x)\).
+The pushforward of uniform probability on the unit sphere of \(V^*\)
+is the invariant probability \(\mu\) on \(X\). We have
+\begin{equation}
+          \|g\|_F^2=\frac{(k+d-1)!}{(d-1)!}\|g\|_X^2 .
+          \label{eq:fischer}
+\end{equation}
+Indeed let \(Z\) have density \(\pi^{-d}e^{-|z|^2}\) on \(\C^d\).
+Independence of its coordinates and the one-variable Gaussian moment
+give \(\mathbb E|Z^\alpha|^2=\alpha!\). In polar coordinates
+\(Z=\rho\lambda\), the radius and direction are independent and
+\(\mathbb E\rho^{2k}=\Gamma(k+d)/\Gamma(d)\). Thus the spherical
+moment of \(|\lambda^\alpha|^2\) equals
+\(\alpha!(d-1)!/(k+d-1)!\). Coordinatewise phase invariance makes
+distinct monomials orthogonal. This proves \eqref{eq:fischer} by linearity.
+
+\begin{proposition}[Projected differentiation]\label{prop:derivative}
+The global division estimate \eqref{eq:lift} implies the projected
+gradient estimate \eqref{eq:target}.
+\end{proposition}
+\begin{proof}
+Take \(n\) in the range of Theorem~\ref{th:lift}, and choose a basis
+\((f_\nu)\) of \(U_0=I_D\) in its symmetric tensor realization.
+The holomorphic lift has the form \(u=\sum_\nu f_\nu\otimes a_\nu\)
+with \(a_\nu\in S_{n-D}\). Augmentation gives the polynomial identity
+\(h=\sum_\nu f_\nu a_\nu\). Write
+\[
+       v_i=\sum_\nu (\partial_i f_\nu)a_\nu\ \in S_{n-1}.
+\]
+The remaining term of \(\partial_i h\) is
+\(\sum_\nu f_\nu\partial_i a_\nu\in I_{n-1}\), so
+\(P_{n-1}\partial_i h=P_{n-1}v_i\).
+
+At \(x=[\lambda]\), take \(\|\lambda\|=1\) and set
+\(c_\lambda=\sum_\nu a_\nu(\lambda) f_\nu\in\Sym^D V\).
+Tensoring with the unit line frame identifies its weighted norm with
+the pointwise norm of \(u(x)\). Contract \(D-1\) slots of \(c_\lambda\)
+with \(\lambda\), obtaining \(b_\lambda\in V\). For \(D=1\) this is
+the identity map. If \(b_{\lambda,i}\) denotes its coordinate along \(z_i\),
+then \(D b_{\lambda,i}=v_i(\lambda)\). To see the factor \(D\),
+differentiate the symmetric multilinear expression for \(f_\nu\) on
+the diagonal while holding \(a_\nu(\lambda)\) fixed. The derivative
+is the sum of \(D\) equal slot contractions.
+
+Since \(\lambda T_{x,r}=\lambda\), contracting \(D-1\) slots of
+\(T_{x,r}^{\otimes D}c_\lambda\) gives \(T_{x,r}b_\lambda\).
+This contraction has norm at most one. The least singular value of
+\(T_{x,r}\) is \(r\) for \(0<r\le1\). It follows that
+\[
+  \sum_i |v_i(\lambda)|^2=D^2\|b_\lambda\|^2
+    \le D^2 r^{-2}\|T_{x,r}^{\otimes D}c_\lambda\|^2.
+\]
+The norms are independent of the phase of \(\lambda\). Integrating and
+using \eqref{eq:lift} bounds \(\sum_i\|v_i\|_X^2\) by
+\(C D^2 r^{-2}\|h\|_X^2\). Now use contractivity of \(P_{n-1}\)
+and \eqref{eq:fischer} in adjoining degrees. This gives
+\[
+ \sum_i\|P_{n-1}\partial_i h\|_F^2
+ \le\frac{C D^2 r^{-2}}{n+d-1}\|h\|_F^2
+ =\frac{C D^2}{R^2}\frac{n}{n+d-1}\|h\|_F^2 .
+\]
+The scale loss \(r^{-2}\) has disappeared in the ratio of the two
+Fischer moments. In the remaining finitely many positive degrees the
+Euler estimate following Proposition~\ref{prop:reduction} provides a
+single finite bound. This proves \eqref{eq:target}.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+The zero ideal and the one-variable case were dealt with in
+Section~\ref{sec:operators}. For all other proper homogeneous ideals
+Theorem~\ref{th:lift} and Proposition~\ref{prop:derivative} give
+\eqref{eq:target}. Proposition~\ref{prop:reduction} gives the stated
+singular-value estimate and its zero-dimensional alternative.
+\end{proof}
+
+\subsection{Sharpness for the free shift}
+If \(I=0\) and \(d\ge2\), the diagonal commutator \([M_1,M_1^*]\)
+does not belong to \(\cS_d\). Indeed on a normalized monomial of degree
+\(k\ge1\) it has eigenvalue
+\[
+        \frac{\alpha_1/k-1}{k+1},
+\]
+as follows from the free commutator formula in
+Section~\ref{sec:operators}. At least half of the degree-\(k\) monomials
+have \(\alpha_1\le k/2\), since interchanging coordinates \(1\) and \(2\)
+injects the complementary set into this one. On these eigenvectors
+the modulus is at least \(1/(2(k+1))\). Their contribution to the sum
+of the \(d\)-th powers of the singular values, over all \(k\ge1\),
+is bounded below by
+\[
+       2^{-d-1}\sum_{k\ge1}\binom{k+d-1}{d-1}(k+1)^{-d}.
+\]
+The binomial coefficient grows as \(k^{d-1}/(d-1)!\), so the series
+diverges. Here the quotient dimension is exactly \(d\), exhibiting the
+distinction between the weak and strong endpoints in the theorem.
+
+\appendix
+\section{An affine construction of the Dolbeault inverse}\label{app:affine}
+
+We give a second proof of the estimate used in Lemma~\ref{lem:dbar}.
+It identifies the maximal graph explicitly in affine coordinates and
+is the route used in the formal verification. The atlas used here is
+fixed as \(n\) varies. The finer cover at scale \(R/\sqrt n\) in
+Section~\ref{sec:global} remains necessary for division through the
+resolution.
+
+\subsection{A coercive metric on an entire chart}
+Choose finitely many centered unitary charts with a smooth partition
+\(\{\chi_a\}\) such that in chart \(a\) the support of \(\chi_a\) is
+compactly contained in \(\{|z|<1\}\). These smaller balls cover \(X\)
+when all centers are allowed, so compactness gives such a finite
+choice. For a fixed resolution term, write \(t=n-D-j\), and let
+\(H_r(z)\) be the coefficient Gram matrix of its moving tensor metric
+in a constant frame. On all of \(\C^s\) use Euclidean exterior forms
+with the coefficient metric
+\begin{equation}
+ W_{a,n}(z)=(1+|z|^2)^{-t-s-1}e^{-n\psi(z)} H_r(z).
+ \label{eq:penalty}
+\end{equation}
+Here \(\psi(z)=0\) for \(|z|\le1\), and
+\(\psi(z)=b^2e^{-1/b}\) for \(b=|z|^2-1>0\).
+The two definitions agree to all orders at \(|z|=1\), since every
+derivative of \(e^{-1/b}\) tends to zero as \(b\downarrow0\).
+The exponent \(s+1\) incorporates the projective volume density.
+In projective coordinates the inverse Fubini--Study metric on
+covectors has eigenvalues \(1+|z|^2\) tangentially and
+\((1+|z|^2)^2\) radially, relative to the Euclidean metric. Thus in
+every fixed exterior degree the weighted Euclidean integral is bounded
+by the projective integral, up to the constant normalizing the
+volume. On \(\{|z|\le1\}\) the two norms are equivalent with constants
+independent of \(n\), since \(\psi=0\) and both eigenvalues lie in
+\([1,4]\).
+
+Let \(\phi=\log(1+|z|^2)\). The Euclidean complex Hessian of
+\(\phi+\psi\) is bounded below by \(c\,{\rm Id}\) everywhere for
+\(c=\min(1/9,e^{-1})\). Indeed the smallest eigenvalue of the Hessian
+of \(\phi\) is \((1+|z|^2)^{-2}\), which suffices on \(|z|^2\le2\).
+For \(b=|z|^2-1>0\) the first two derivatives of \(b^2e^{-1/b}\)
+are \((2b+1)e^{-1/b}\) and
+\((2+2/b+1/b^2)e^{-1/b}\). The radial Hessian is the first derivative
+times the identity plus a nonnegative rank-one term. For \(b\ge1\)
+the first derivative is at least \(e^{-1}\). For the metric in
+\eqref{eq:penalty}, the scalar contribution to the curvature is
+\((t+s+1)i\partial\bd\phi+ni\partial\bd\psi\). For large \(n\) the
+first coefficient is at least \(n/2\). The negative contribution
+from \(H_r\) is bounded by \(C_1 r^{-2}\) in Euclidean tangent norm. Indeed, Lemma~\ref{lem:metric} applies on \(X\), and the Fubini--Study tangent
+metric is bounded above by its Euclidean counterpart on the whole
+chart. Choose \(C_1/R^2\le c/4\), for all the finitely many terms at
+once. We obtain a Nakano lower bound \(cn/4\) for \(W_{a,n}\).
+
+Denote by \(\mathcal D\) the affine maximal operator \(\bd\), and by
+\(\mathcal D_W^*\) its Hilbert adjoint for the norm in \eqref{eq:penalty}.
+For \((0,q)\)-forms \(f\) in \(C_c^\infty(\C^s)\), the Euclidean
+Bochner--Kodaira identity gives
+\begin{equation}
+   \frac{cnq}{4}\|f\|_W^2
+       \le \|\mathcal Df\|_W^2+\|\mathcal D_W^*f\|_W^2,\qquad q\ge1.
+ \label{eq:flat-gap}
+\end{equation}
+One may apply the identity in bidegree \((s,q)\) by wedging with the
+constant holomorphic volume form \(dz_1\wedge\cdots\wedge dz_s\). Its curvature term is the sum over
+\((q-1)\)-indices \(J\) of the Nakano forms on \((f_{iJ})_i\),
+as in Lemma~\ref{lem:dbar}. The other squared norm is nonnegative.
+
+Here the same inequality holds on the intersection of the maximal
+domain of \(\mathcal D\) and the domain of \(\mathcal D_W^*\). For fixed \(n\), on
+compact sets the smooth metric \(W\) is uniformly equivalent to a
+constant metric. Testing against compactly supported smooth forms
+identifies the adjoint on its Hilbert domain with the distributional
+formal adjoint. First truncate by cutoffs which equal one on
+\(|z|\le T\), vanish on \(|z|\ge 2T\), and have gradient \(O(1/T)\).
+The commutators with \(\mathcal D\) and with the adjoint are exterior
+multiplication and contraction by derivatives of the cutoff. Their
+symbols act only on exterior components, so both errors tend to zero
+in the weighted norm. The truncated form belongs to both domains because
+integration by parts with a compactly supported cutoff against
+elements of the maximal domain follows by local convolution.
+Next mollify on an enlarged compact set. The principal parts of \(\mathcal D\)
+and the formal adjoint have constant symbols. The adjoint additionally
+has smooth order-zero coefficients from \(W^{-1}\partial W\).
+The mollification error in these terms tends to zero in \(L^2\),
+by uniform continuity and boundedness on the compact set. This gives
+simultaneous approximation of the form and both graph components, and
+proves \eqref{eq:flat-gap} on their joint domain.
+
+For a closed \(g\in L^2_{0,q}(W)\) set \(A=\mathcal D_{q-1}\), \(B=\mathcal D_q\) and
+let \(\Pi\) be the orthogonal projection onto \(\ker B\). Since
+\({\rm ran}\,A\subset\ker B\), every \(f\in{\rm Dom}\,A^*\) satisfies
+\(\Pi f\in{\rm Dom}\,A^*\) and \(A^*\Pi f=A^*f\), as is seen by
+pairing against \({\rm Dom}\,A\). Apply \eqref{eq:flat-gap} to
+\(\Pi f\). It gives
+\[
+ |\langle g,f\rangle|=|\langle g,\Pi f\rangle|
+        \le 2(cnq)^{-1/2}\|g\|_W\,\|A^* f\|_W.
+\]
+This defines a bounded functional on \({\rm ran}\,A^*\) and hence,
+by continuity and orthogonal extension, on its ambient Hilbert
+space. Its Riesz representative \(u\) satisfies
+\(A^{**}u=g\), with \(\|u\|_W\le2(cnq)^{-1/2}\|g\|_W\). The
+maximal distributional operator is closed by passage to distributions
+and densely defined since its domain contains all smooth compactly supported forms. Hence
+\(A^{**}=A\).
+
+\subsection{Transport of the graph and summation of the errors}
+In a unitary chart the omitted projective hyperplane has zero
+measure. For a first-order equation one must also verify removability.
+We record the argument since it permits computation in a single
+reference chart. On the overlap the transition of a bundle-valued
+\((0,q)\)-form uses the conjugated \(q\)-minors of the holomorphic
+Jacobian, the line transition factor to the power \(t\), and the
+constant change of coefficient frame. This is the tensor pullback
+rule, so it preserves the intrinsic pointwise pairing. Change of
+variables preserves the integral. For a smooth form it commutes
+with \(\bd\) by the chain rule. For a weak graph pair \(\bd f=g\),
+approximate on compact subsets by convolution on a slightly larger
+subset of the overlap. There \(\bd\) has constant exterior symbol in
+holomorphic frames. Both components converge locally in \(L^2\).
+On compact subsets all smooth transition factors, Jacobians and
+their inverses are bounded. The weak identity consequently passes
+to the transported pair.
+
+The exceptional set in the receiving chart is empty or an affine
+complex hyperplane. A nonsingular affine change of variables puts
+a nonempty hyperplane in the form \(\zeta_1=0\). Suppose
+\(\bd f=g\) off it, with \(f\in L^2_{\rm loc}\) and
+\(g\in L^1_{\rm loc}\) across it. Multiply a smooth compactly
+supported test \(\varphi\) by a cutoff which vanishes for
+\(|\zeta_1|\le\epsilon\), equals one for
+\(|\zeta_1|\ge2\epsilon\), and has gradient \(O(1/\epsilon)\).
+Inside a fixed compact set the tube has volume \(O(\epsilon^2)\).
+The cutoff-derivative term has absolute value at most
+\[
+ C_\varphi\biggl(\int_{\supp\varphi\,\cap\,\{|\zeta_1|\le2\epsilon\}}
+               |f|^2\,d\lambda\biggr)^{1/2}.
+\]
+It tends to zero by absolute continuity of the integral.
+Dominated convergence on the two remaining terms gives \(\bd f=g\)
+on the whole chart. This proves transport of the maximal graph
+across the hyperplane for the weighted projective spaces, since
+their metrics are smooth and nonsingular on every compact
+coordinate set.
+
+Take a projective closed datum \(v\) on the diagonal \(q=j\ge1\).
+Transport it to chart \(a\). The first comparison after
+\eqref{eq:penalty} gives an entire-chart closed datum in \(L^2(W_{a,n})\).
+Apply the affine estimate to this datum to obtain \(u_a\). The
+section \(\chi_a u_a\) extends by zero to a projective \(L^2\) form.
+The distributional product rule, the graph transport, and
+\(\sum_a\chi_a=1\) give
+\[
+  U=\sum_a\chi_a u_a,\qquad
+  \bd U=v+e,\qquad e=\sum_a\bd\chi_a\wedge u_a .
+\]
+Both \(\chi_a\) and its derivative are supported where the two
+metrics are uniformly comparable. The number of charts and the
+derivatives of their cutoffs are fixed. Consequently
+\(\|U\|_2,\|e\|_2\le M n^{-1/2}\|v\|_2\) for a single \(M\).
+The error is closed by \(\bd^2=0\). Increase \(n\) so that
+\(\theta=M/\sqrt n\le1/2\). Starting at \(v_0=v\), repeat the
+construction on \(v_{b+1}=v_b-\bd U_b\). Every datum is closed and
+\(\|v_b\|_2\le\theta^b\|v\|_2\). The series of \(U_b\) converges
+in \(L^2\) with norm at most \(2M n^{-1/2}\|v\|_2\), and the
+partial sums of their differentials equal \(v-v_{b+1}\).
+Closedness of the maximal graph gives an exact primitive for \(v\).
+This proves the uniform estimate \eqref{eq:crit-solve} used in the
+descent.
+
+\iffalse
+\section{The formal statement}\label{app:formal}
+
+The accompanying Lean~4 development realizes \(H_d^2\) as the completion
+of the polynomial ring with the monomial norms of
+Section~\ref{sec:operators}. It forms the orthogonal complement of the
+ideal, compresses the continuous coordinate multipliers to this subspace,
+and uses their Hilbert adjoints. The degree parameter in the endpoint
+is the Krull dimension of the polynomial quotient. In particular, a
+separate argument in the development produces this finite dimension
+for each proper homogeneous ideal.
+
+The main declaration \path{ADMath.VerifiedHomogeneous.paper} proves
+the assertion for the zero-indexed approximation numbers
+\[
+       a_k(T)=\inf\{\|T-A\|:\ A\text{ bounded and }\operatorname{rank}A\le k\}.
+\]
+The implementation of the global correction follows
+Appendix~\ref{app:affine}. It proves the uniform estimate on the
+closed forms used in the descent, and then recovers the polynomial
+coefficients with their original weighted norm.
+
+For every \(k\ge0\), the spectral form of the theorem identifies
+\(a_k(T_{ij})\) with \(s_{k+1}(T_{ij})\). Its declaration is
+\path{ADMath.CompletedSpectralTheorem.homogeneous}.
+For this identification the finite-dimensional eigenspaces
+of \(T_{ij}^*T_{ij}\) on each homogeneous block supply a complete
+orthonormal family of right singular vectors. If \(k+1\) orthonormal
+vectors have singular values at least \(c>0\), any operator \(A\) of
+rank at most \(k\) kills a nonzero vector in their span. On this span
+\(\|T_{ij}x\|\ge c\|x\|\), yielding \(a_k(T_{ij})\ge c\). Conversely,
+for \(\lambda>s_{k+1}(T_{ij})\), projection onto all right singular
+directions with singular value greater than \(\lambda\) has rank at most
+\(k\). Composing with \(T_{ij}\) gives an approximation with error at most
+\(\lambda\), by orthogonality of the singular images. Letting
+\(\lambda\) decrease to \(s_{k+1}(T_{ij})\) proves equality, including
+finite-rank zero padding.
+
+The supplemental archive contains the project sources, the pinned dependency
+manifest, and the verification commands. With Lean~4.19.0, the strict
+acceptance test in \path{checks/PaperTheorem.lean} has target
+\path{ADMath.PaperTheorem}. Its transitive axiom audit lists
+\path{propext}, \path{Classical.choice}, and \path{Quot.sound}. The
+supplemental spectral test is in \path{checks/CompletedSpectralTheorem.lean}.
+\fi
+
+\section*{AI use declaration}
+OpenAI Codex contributed to the development of the proof, and assisted
+in drafting and revising the manuscript.
+
+\iffalse
+including the
+choice of a compact family of tensor resolutions in Section~\ref{sec:algebra},
+the uniform division argument under rescaling in Section~\ref{sec:division},
+the quantitative descent in Section~\ref{sec:global}, and the affine
+construction of the Dolbeault estimate in Appendix~\ref{app:affine}.
+Codex also contributed to the operator estimates in
+Sections~\ref{sec:operators} and~\ref{sec:close}, produced and tested the
+Lean formalization described in Appendix~\ref{app:formal}, 
+\fi
+
+
+
+\begin{thebibliography}{99}
+
+\bibitem{agg}
+F.~Arici, Y.~Ge and D.~M. Gerontogiannis,
+The geometric Arveson--Douglas conjecture through Veronese embeddings,
+preprint (2026), \href{https://arxiv.org/abs/2610.09836}{arXiv:2610.09836}.
+
+\bibitem{arv}
+W.~Arveson, Quotients of standard Hilbert modules,
+\href{https://doi.org/10.1090/S0002-9947-07-04209-2}{\emph{Trans. Amer. Math. Soc.}}
+\textbf{359} (2007), 6027--6055.
+
+\bibitem{demailly}
+J.-P.~Demailly, \emph{Complex Analytic and Differential Geometry},
+online monograph, version of June 21, 2012,
+\href{https://www-fourier.univ-grenoble-alpes.fr/~demailly/manuscripts/agbook.pdf}
+{Institut Fourier, Grenoble}.
+
+\bibitem{douady}
+A.~Douady, Platitude et privil\`ege,
+\href{https://www.numdam.org/item/SB_1964-1966__9__385_0/}{\emph{S\'eminaire Bourbaki}}
+\textbf{9} (1966), exp.~303, 385--390.
+
+\bibitem{douglas}
+R.~G. Douglas, Essentially reductive Hilbert modules,
+\href{https://jot.theta.ro/jot/archive/2006-055-001/2006-055-001-005.pdf}
+{\emph{J. Operator Theory}} \textbf{55} (2006), 117--133.
+
+\bibitem{eisenbud}
+D.~Eisenbud, \emph{Commutative Algebra with a View Toward Algebraic Geometry},
+Graduate Texts in Mathematics \textbf{150},
+\href{https://doi.org/10.1007/978-1-4612-5350-1}{Springer-Verlag, New York}, 1995.
+
+\bibitem{eg}
+D.~Eisenbud and S.~Goto, Linear free resolutions and minimal multiplicity,
+\href{https://doi.org/10.1016/0021-8693(84)90092-9}{\emph{J. Algebra}}
+\textbf{88} (1984), 89--133.
+
+\bibitem{ee}
+M.~Engli\v{s} and J.~Eschmeier, Geometric Arveson--Douglas conjecture,
+\href{https://doi.org/10.1016/j.aim.2014.11.026}{\emph{Adv. Math.}}
+\textbf{274} (2015), 606--630.
+\href{https://doi.org/10.1016/j.aim.2015.04.004}{Corrigendum},
+\emph{Adv. Math.} \textbf{278} (2015), 254.
+
+\bibitem{galligo}
+A.~Galligo, Th\'eor\`eme de division et stabilit\'e en g\'eom\'etrie analytique locale,
+\href{https://doi.org/10.5802/aif.745}{\emph{Ann. Inst. Fourier (Grenoble)}}
+\textbf{29} (1979), no.~2, 107--184.
+
+\bibitem{gw}
+K.~Guo and K.~Wang, Essentially normal Hilbert modules and \(K\)-homology,
+\href{https://doi.org/10.1007/s00208-007-0175-2}{\emph{Math. Ann.}}
+\textbf{340} (2008), 907--934.
+
+\bibitem{shalit}
+O.~M. Shalit, Stable polynomial division and essential normality of graded
+Hilbert modules,
+\href{https://doi.org/10.1112/jlms/jdq054}{\emph{J. Lond. Math. Soc.} (2)}
+\textbf{83} (2011), 273--289.
+
+\end{thebibliography}
+\end{document}
