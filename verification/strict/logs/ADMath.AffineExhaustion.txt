@@ -1,0 +1,2 @@
+ADMath\AffineExhaustion.lean:80:13: warning: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`

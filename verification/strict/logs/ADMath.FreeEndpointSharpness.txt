@@ -1,0 +1,8 @@
+ADMath\FreeEndpointSharpness.lean:92:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ADMath.FreeEndpointSharpness.eigenvalue_divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FreeEndpointSharpness.orthonormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FreeEndpointSharpness.commutator_eigen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FreeEndpointSharpness.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FreeEndpointSharpness.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FreeEndpointSharpness.count' depends on axioms: [propext, Classical.choice, Quot.sound]

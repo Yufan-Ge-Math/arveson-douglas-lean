@@ -1,0 +1,1 @@
+'ADMath.CenteredCutoffs.measurable_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]

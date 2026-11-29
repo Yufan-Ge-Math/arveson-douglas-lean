@@ -1,0 +1,3 @@
+Try this: abel_nf
+'ADMath.FiniteAtlasCorrection.projective_of_charts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FiniteAtlasCorrection.solve' depends on axioms: [propext, Classical.choice, Quot.sound]

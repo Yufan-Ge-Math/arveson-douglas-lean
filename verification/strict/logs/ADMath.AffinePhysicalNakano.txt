@@ -1,0 +1,6 @@
+ADMath\AffinePhysicalNakano.lean:139:47: warning: unused variable `i`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ADMath\AffinePhysicalNakano.lean:139:76: warning: unused variable `a`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ADMath.AffinePhysicalNakano.physical_nakano_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffinePhysicalNakano.nakano_identity' depends on axioms: [propext, Classical.choice, Quot.sound]

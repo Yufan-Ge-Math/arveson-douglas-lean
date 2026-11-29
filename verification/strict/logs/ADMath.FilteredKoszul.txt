@@ -1,0 +1,4 @@
+'ADMath.FilteredKoszul.filtered_koszul_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FilteredKoszul.uniform_koszul_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FilteredKoszul.lift_slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FilteredKoszul.twist_differential' depends on axioms: [propext, Classical.choice, Quot.sound]

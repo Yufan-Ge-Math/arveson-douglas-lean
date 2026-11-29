@@ -1,0 +1,5 @@
+'ADMath.GeometricCone.affine_cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GeometricCone.ball_vanishing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GeometricCone.graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GeometricCone.paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GeometricCone.compact' depends on axioms: [propext, Classical.choice, Quot.sound]

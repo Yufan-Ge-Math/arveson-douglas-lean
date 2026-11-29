@@ -1,0 +1,5 @@
+'ADMath.AffineGrowth.cumulative_hilbert_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineGrowth.weakEndpoint_of_ideal_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineGrowth.monomial_weak_and_strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineGrowth.endpoint_of_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineGrowth.conjecture_of_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]

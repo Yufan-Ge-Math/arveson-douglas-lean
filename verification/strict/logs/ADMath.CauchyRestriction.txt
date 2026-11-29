@@ -1,0 +1,5 @@
+ADMath\CauchyRestriction.lean:59:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ADMath.CauchyRestriction.coefficient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CauchyRestriction.geometric_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CauchyRestriction.exists_wiener_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]

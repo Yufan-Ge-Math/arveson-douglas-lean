@@ -1,0 +1,4 @@
+'ADMath.AffineJets.resolution_formal_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineJets.resolution_formal_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineJets.exact_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineJets.injective_series' depends on axioms: [propext, Classical.choice, Quot.sound]

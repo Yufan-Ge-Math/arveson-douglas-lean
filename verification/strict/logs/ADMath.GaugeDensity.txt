@@ -1,0 +1,11 @@
+ADMath\GaugeDensity.lean:19:0: warning: automatically included section variable(s) unused in theorem 'ADMath.GaugeDensity.mem_encode':
+  [FiniteDimensional ℂ E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] [CompleteSpace F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+ADMath\GaugeDensity.lean:25:38: warning: unused variable `hg`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+ADMath\GaugeDensity.lean:25:60: warning: unused variable `hc`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ADMath.GaugeDensity.dense_of_scalar_tests' depends on axioms: [propext, Classical.choice, Quot.sound]

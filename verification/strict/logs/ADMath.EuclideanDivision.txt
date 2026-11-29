@@ -1,0 +1,1 @@
+'ADMath.EuclideanDivision.compact_family_division' depends on axioms: [propext, Classical.choice, Quot.sound]

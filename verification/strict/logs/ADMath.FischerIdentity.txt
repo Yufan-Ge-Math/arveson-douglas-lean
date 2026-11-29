@@ -1,0 +1,2 @@
+'ADMath.FischerIdentity.gaussian_fischer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FischerIdentity.homogeneous_sphere_average' depends on axioms: [propext, Classical.choice, Quot.sound]

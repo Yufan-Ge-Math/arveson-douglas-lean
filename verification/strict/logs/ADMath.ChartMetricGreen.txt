@@ -1,0 +1,2 @@
+'ADMath.ChartMetricGreen.physical_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ChartMetricGreen.twisted_green' depends on axioms: [propext, Classical.choice, Quot.sound]

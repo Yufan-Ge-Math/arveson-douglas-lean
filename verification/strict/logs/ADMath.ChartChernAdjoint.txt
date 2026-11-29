@@ -1,0 +1,2 @@
+'ADMath.ChartChernAdjoint.adjoint_eq_chern' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ChartChernAdjoint.adjoint_twisted_center' depends on axioms: [propext, Classical.choice, Quot.sound]

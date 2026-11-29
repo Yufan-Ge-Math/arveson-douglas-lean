@@ -1,0 +1,4 @@
+ADMath\AffineHomogenization.lean:88:8: warning: unused variable `F`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ADMath.AffineChart.existsUnique_homogeneous_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineChart.restrict_injective_homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]

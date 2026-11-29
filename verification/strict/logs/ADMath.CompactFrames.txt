@@ -1,0 +1,3 @@
+'ADMath.CompactFrames.parameterCompactSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompactFrames.isClosed_membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompactFrames.exists_frame_of_submodules' depends on axioms: [propext, Classical.choice, Quot.sound]

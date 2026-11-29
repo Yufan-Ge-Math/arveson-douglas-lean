@@ -1,0 +1,75 @@
+{
+  "packages": [
+    {
+      "name": "mathlib",
+      "manifest_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+      "actual_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "plausible",
+      "manifest_revision": "77e08eddc486491d7b9e470926b3dbe50319451a",
+      "actual_revision": "77e08eddc486491d7b9e470926b3dbe50319451a",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "LeanSearchClient",
+      "manifest_revision": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+      "actual_revision": "25078369972d295301f5a1e53c3e5850cf6d9d4c",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "importGraph",
+      "manifest_revision": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+      "actual_revision": "e6a9f0f5ee3ccf7443a0070f92b62f8db12ae82b",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "proofwidgets",
+      "manifest_revision": "c4919189477c3221e6a204008998b0d724f49904",
+      "actual_revision": "c4919189477c3221e6a204008998b0d724f49904",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "aesop",
+      "manifest_revision": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+      "actual_revision": "5d50b08dedd7d69b3d9b3176e0d58a23af228884",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "Qq",
+      "manifest_revision": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+      "actual_revision": "fa4f7f15d97591a9cf3aa7724ba371c7fc6dda02",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "batteries",
+      "manifest_revision": "f5d04a9c4973d401c8c92500711518f7c656f034",
+      "actual_revision": "f5d04a9c4973d401c8c92500711518f7c656f034",
+      "tracked_clean": true,
+      "olean_directory_present": true
+    },
+    {
+      "name": "Cli",
+      "manifest_revision": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+      "actual_revision": "02dbd02bc00ec4916e99b04b2245b30200e200d0",
+      "tracked_clean": true,
+      "olean_directory_present": false
+    }
+  ],
+  "external_search_paths": 10,
+  "existing_external_search_paths": 9,
+  "project_module_names_checked": 261,
+  "project_module_name_collisions": [],
+  "mathlib_untracked_paths": [
+    "ADGet.lean"
+  ],
+  "dependency_binary_provenance": "Used the existing external compiler and dependency oleans. Source revisions and tracked status checked. External binaries were not rebuilt or independently authenticated in this run."
+}

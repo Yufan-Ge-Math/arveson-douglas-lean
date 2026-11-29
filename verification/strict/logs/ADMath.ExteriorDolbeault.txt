@@ -1,0 +1,4 @@
+ADMath\ExteriorDolbeault.lean:115:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ADMath.ExteriorDolbeault.dbar_wedge_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ExteriorDolbeault.dbar_square' depends on axioms: [propext, Classical.choice, Quot.sound]

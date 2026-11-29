@@ -1,0 +1,4 @@
+'ADMath.CauchyReconstruction.coefficient₁_hasSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CauchyReconstruction.coefficient_param_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CauchyReconstruction.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CauchyReconstruction.exists_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]

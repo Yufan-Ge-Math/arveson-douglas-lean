@@ -1,0 +1,2 @@
+'ADMath.FixedAffinePartition.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FixedAffinePartition.chart_support' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+'ADMath.GaussianFischer.scalar_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GaussianFischer.mixed_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GaussianFischer.product_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]

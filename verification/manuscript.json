@@ -1,0 +1,11 @@
+{
+  "manuscript_tex": "manuscript/Weak_Schatten_Endpoint_Homogeneous_Drury_Arveson_Quotients.tex",
+  "manuscript_pdf": "manuscript/Weak_Schatten_Endpoint_Homogeneous_Drury_Arveson_Quotients.pdf",
+  "tex_sha256": "4e97528834003c31ad0bc43b8453a85a4c465796a1f3bcffd1344e32fd1e2ed7",
+  "pdf_sha256": "8ffed184c0f430f8fe7601c8aee9d14b7aca3eb8eb6608a95f646067ac6e510c",
+  "pdf_pages": 17,
+  "theorem_1_1_tex_block_sha256": "8c3ee14340121afc63970ec9ce18dfc53608bc6b39b0694dd442c9332bf94750",
+  "common_prefix_with_clean_build_manuscript_bytes": 69557,
+  "common_prefix_sha256": "b4d59c8201e60638cbaafabe358573d446c7c36f37ea08669f76d7bfe32e3725",
+  "comparison": "The current source agrees byte for byte with the 2026-11-28 manuscript through the end of Appendix A. The current PDF omits a formalization appendix and uses the revised AI acknowledgment printed in the source."
+}

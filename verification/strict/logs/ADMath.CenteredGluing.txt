@@ -1,0 +1,4 @@
+'ADMath.CenteredGluing.glued_congr' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CenteredGluing.read_frame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CenteredGluing.clipped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CenteredGluing.glued_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]

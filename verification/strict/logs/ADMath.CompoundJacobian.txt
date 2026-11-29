@@ -1,0 +1,2 @@
+'ADMath.CompoundJacobian.exterior_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompoundJacobian.sorted_binet' depends on axioms: [propext, Classical.choice, Quot.sound]

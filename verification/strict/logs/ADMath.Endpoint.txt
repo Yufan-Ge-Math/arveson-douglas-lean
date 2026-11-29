@@ -1,0 +1,4 @@
+'ADMath.endpointMajorant_summable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.endpointMajorant_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.summable_rpow_of_eventual_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.summable_rpow_of_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

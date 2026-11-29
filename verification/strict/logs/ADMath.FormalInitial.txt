@@ -1,0 +1,7 @@
+'ADMath.FormalInitial.finite_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FormalInitial.polynomial_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FormalInitial.remainder_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FormalInitial.finite_weight_sublevel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FormalInitial.finite_initial_cones' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FormalInitial.polynomial_standard_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.FormalInitial.admissible_weights' depends on axioms: [propext, Classical.choice, Quot.sound]

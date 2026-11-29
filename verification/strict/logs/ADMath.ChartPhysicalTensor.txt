@@ -1,0 +1,3 @@
+'ADMath.ChartPhysicalTensor.presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ChartPhysicalTensor.columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ChartPhysicalTensor.physical_norm' depends on axioms: [propext, Classical.choice, Quot.sound]

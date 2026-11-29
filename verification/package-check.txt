@@ -1,0 +1,15 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+UTC 2026-11-29T14:18:01.583750+00:00
+Packaging check. Compiled the two entries below from the public source files. Imported objects came from the recorded clean build.
+
+checks/PaperTheorem.lean
+Source SHA-256 ac266155ce8734ef2a93bc64b18fa7bf2cceabe0690a43cc9d1b19800954f05b
+Lean exit code 0
+'verifiedPaperTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+review/ManuscriptTheorem.lean
+Source SHA-256 f51fab264ddcf926f4d80f74319e38512d676e5a6b95f646ea2757d10d134ab4
+Lean exit code 0
+'ADMath.ManuscriptReview.theorem_one_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedSpectralTheorem.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]

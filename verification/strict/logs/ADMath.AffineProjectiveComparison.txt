@@ -1,0 +1,4 @@
+'ADMath.AffineProjectiveComparison.global_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineProjectiveComparison.local_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineProjectiveComparison.global_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineProjectiveComparison.local_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]

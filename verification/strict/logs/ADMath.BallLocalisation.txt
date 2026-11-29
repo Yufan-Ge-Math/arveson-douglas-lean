@@ -1,0 +1,3 @@
+'ADMath.BallLocalisation.ball_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.BallLocalisation.local_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.BallLocalisation.frame_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]

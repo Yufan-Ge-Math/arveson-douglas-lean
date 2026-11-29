@@ -1,0 +1,1 @@
+'ADMath.CommonAffineScale.solve_family' depends on axioms: [propext, Classical.choice, Quot.sound]

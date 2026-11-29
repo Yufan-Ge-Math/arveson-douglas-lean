@@ -1,0 +1,4 @@
+'ADMath.CompactCommutators.compact_of_weak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompactCommutators.zero_dimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompactCommutators.of_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompactCommutators.monomial' depends on axioms: [propext, Classical.choice, Quot.sound]

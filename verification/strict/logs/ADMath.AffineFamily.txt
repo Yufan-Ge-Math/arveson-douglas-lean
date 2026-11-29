@@ -1,0 +1,2 @@
+'ADMath.AffineFamily.coeff_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineFamily.uniform_affine_division' depends on axioms: [propext, Classical.choice, Quot.sound]

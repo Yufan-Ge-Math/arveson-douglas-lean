@@ -1,0 +1,3 @@
+'ADMath.AffineChart.resolution_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineChart.exact_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineChart.injective_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

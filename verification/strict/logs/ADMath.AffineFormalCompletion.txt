@@ -1,0 +1,2 @@
+'ADMath.AffineJets.completionMap_bijective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.AffineJets.flat_series' depends on axioms: [propext, Classical.choice, Quot.sound]

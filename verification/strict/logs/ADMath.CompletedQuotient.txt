@@ -1,0 +1,8 @@
+'ADMath.CompletedQuotient.core_dense' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedQuotient.finite_quotient_of_dim_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedQuotient.compressed_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedQuotient.adjoint_embed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedQuotient.commutator_pair_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedQuotient.completed_approximation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedQuotient.weak_completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.CompletedQuotient.strong_completed' depends on axioms: [propext, Classical.choice, Quot.sound]

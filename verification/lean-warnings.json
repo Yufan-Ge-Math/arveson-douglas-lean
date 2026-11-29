@@ -1,0 +1,114 @@
+[
+  {
+    "file": "strict/logs/ADMath.AffineExhaustion.txt",
+    "message": "ADMath\\AffineExhaustion.lean:80:13: warning: unused variable `hC`"
+  },
+  {
+    "file": "strict/logs/ADMath.AffineHomogenization.txt",
+    "message": "ADMath\\AffineHomogenization.lean:88:8: warning: unused variable `F`"
+  },
+  {
+    "file": "strict/logs/ADMath.AffinePhysicalNakano.txt",
+    "message": "ADMath\\AffinePhysicalNakano.lean:139:47: warning: unused variable `i`"
+  },
+  {
+    "file": "strict/logs/ADMath.AffinePhysicalNakano.txt",
+    "message": "ADMath\\AffinePhysicalNakano.lean:139:76: warning: unused variable `a`"
+  },
+  {
+    "file": "strict/logs/ADMath.AlternatingGram.txt",
+    "message": "ADMath\\AlternatingGram.lean:31:0: warning: automatically included section variable(s) unused in theorem 'ADMath.AlternatingGram.ordered_binet':"
+  },
+  {
+    "file": "strict/logs/ADMath.AlternatingGram.txt",
+    "message": "ADMath\\AlternatingGram.lean:115:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  },
+  {
+    "file": "strict/logs/ADMath.ApproximateCorrection.txt",
+    "message": "ADMath\\ApproximateCorrection.lean:42:14: warning: try 'simp' instead of 'simpa'"
+  },
+  {
+    "file": "strict/logs/ADMath.CauchyRestriction.txt",
+    "message": "ADMath\\CauchyRestriction.lean:59:88: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  },
+  {
+    "file": "strict/logs/ADMath.ChartGaugeTransfer.txt",
+    "message": "ADMath\\ChartGaugeTransfer.lean:53:0: warning: automatically included section variable(s) unused in theorem 'ADMath.ChartGaugeTransfer.decoded_measurable':"
+  },
+  {
+    "file": "strict/logs/ADMath.ChartGaugeTransfer.txt",
+    "message": "ADMath\\ChartGaugeTransfer.lean:58:0: warning: automatically included section variable(s) unused in theorem 'ADMath.ChartGaugeTransfer.space_norm':"
+  },
+  {
+    "file": "strict/logs/ADMath.ChartGaugeTransfer.txt",
+    "message": "ADMath\\ChartGaugeTransfer.lean:72:0: warning: automatically included section variable(s) unused in theorem 'ADMath.ChartGaugeTransfer.space_integrable':"
+  },
+  {
+    "file": "strict/logs/ADMath.ChartGreen.txt",
+    "message": "ADMath\\ChartGreen.lean:133:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  },
+  {
+    "file": "strict/logs/ADMath.ExteriorDolbeault.txt",
+    "message": "ADMath\\ExteriorDolbeault.lean:115:4: warning: try 'simp' instead of 'simpa'"
+  },
+  {
+    "file": "strict/logs/ADMath.FlatAdjointTests.txt",
+    "message": "ADMath\\FlatAdjointTests.lean:55:11: warning: unused variable `z`"
+  },
+  {
+    "file": "strict/logs/ADMath.FreeEndpointSharpness.txt",
+    "message": "ADMath\\FreeEndpointSharpness.lean:92:6: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  },
+  {
+    "file": "strict/logs/ADMath.GaugeDensity.txt",
+    "message": "ADMath\\GaugeDensity.lean:19:0: warning: automatically included section variable(s) unused in theorem 'ADMath.GaugeDensity.mem_encode':"
+  },
+  {
+    "file": "strict/logs/ADMath.GaugeDensity.txt",
+    "message": "ADMath\\GaugeDensity.lean:25:38: warning: unused variable `hg`"
+  },
+  {
+    "file": "strict/logs/ADMath.GaugeDensity.txt",
+    "message": "ADMath\\GaugeDensity.lean:25:60: warning: unused variable `hc`"
+  },
+  {
+    "file": "strict/logs/ADMath.HilbertGauge.txt",
+    "message": "ADMath\\HilbertGauge.lean:92:0: warning: automatically included section variable(s) unused in theorem 'ADMath.HilbertGauge.continuous_pairing':"
+  },
+  {
+    "file": "strict/logs/ADMath.HilbertGauge.txt",
+    "message": "ADMath\\HilbertGauge.lean:108:0: warning: automatically included section variable(s) unused in theorem 'ADMath.HilbertGauge.decode_locallySquare':"
+  },
+  {
+    "file": "strict/logs/ADMath.HilbertGauge.txt",
+    "message": "ADMath\\HilbertGauge.lean:119:0: warning: automatically included section variable(s) unused in theorem 'ADMath.HilbertGauge.decode_locallyIntegrable':"
+  },
+  {
+    "file": "strict/logs/ADMath.PenalizedExteriorGap.txt",
+    "message": "ADMath\\PenalizedExteriorGap.lean:133:4: warning: try 'simp' instead of 'simpa'"
+  },
+  {
+    "file": "strict/logs/ADMath.ProjectiveJacobianGram.txt",
+    "message": "ADMath\\ProjectiveJacobianGram.lean:75:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  },
+  {
+    "file": "strict/logs/ADMath.ProjectiveJacobianGram.txt",
+    "message": "ADMath\\ProjectiveJacobianGram.lean:75:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  },
+  {
+    "file": "strict/logs/ADMath.ResolutionScaling.txt",
+    "message": "ADMath\\ResolutionScaling.lean:141:2: warning: 'change (_ \u2227 _) \u2194 (e.symm p \u2208 I \u2227 _)' tactic does nothing"
+  },
+  {
+    "file": "strict/logs/ADMath.SinglePatchParametrix.txt",
+    "message": "ADMath\\SinglePatchParametrix.lean:41:56: warning: unused variable `hn`"
+  },
+  {
+    "file": "strict/logs/ADMath.WeakGaugeGraph.txt",
+    "message": "ADMath\\WeakGaugeGraph.lean:136:0: warning: automatically included section variable(s) unused in theorem 'ADMath.WeakGaugeGraph.single_valued':"
+  },
+  {
+    "file": "strict/logs/ADMath.WeightedDivision.txt",
+    "message": "ADMath\\WeightedDivision.lean:122:70: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice"
+  }
+]

@@ -1,0 +1,2 @@
+'ADMath.ChartFormsGreen.form_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ChartFormsGreen.dbar_formula' depends on axioms: [propext, Classical.choice, Quot.sound]

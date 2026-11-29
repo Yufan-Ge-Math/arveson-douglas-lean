@@ -1,0 +1,3 @@
+'ADMath.ConeSections.global_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ConeSections.represents' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ConeSections.holomorphic_of_closed' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ADMath.daPair_coordinate_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.backward_mem_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.compressed_coordinate_adjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.commutatorForm_is_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]

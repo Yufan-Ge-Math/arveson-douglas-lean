@@ -1,0 +1,2 @@
+'ADMath.GradedFamily.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GradedFamily.idealSlice_ideal' depends on axioms: [propext, Classical.choice, Quot.sound]

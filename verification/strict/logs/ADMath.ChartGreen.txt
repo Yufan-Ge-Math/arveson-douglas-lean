@@ -1,0 +1,5 @@
+ADMath\ChartGreen.lean:133:13: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ADMath.ChartGreen.adjoint_green' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ChartGreen.integral_wirtinger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ChartGreen.scalar_green' depends on axioms: [propext, Classical.choice, Quot.sound]

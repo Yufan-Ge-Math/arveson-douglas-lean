@@ -1,0 +1,5 @@
+'ADMath.Cech.faces_faces' depends on axioms: [propext]
+'ADMath.Cech.augmentation' depends on axioms: [propext, Quot.sound]
+'ADMath.Cech.partition_faces' depends on axioms: [propext, Quot.sound]
+'ADMath.Cech.differentiate_cutoffs' depends on axioms: [propext, Quot.sound]
+'ADMath.Cech.glued_overlap' depends on axioms: [propext, Quot.sound]

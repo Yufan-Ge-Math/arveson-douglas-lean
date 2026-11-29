@@ -1,0 +1,1 @@
+'ADMath.AffineHyperplane.removable' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,3 @@
+ADMath\FlatAdjointTests.lean:55:11: warning: unused variable `z`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'ADMath.FlatAdjointTests.hilbert_adjoint_tests' depends on axioms: [propext, Classical.choice, Quot.sound]
