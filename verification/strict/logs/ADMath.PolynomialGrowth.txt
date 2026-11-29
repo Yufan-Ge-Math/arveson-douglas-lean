@@ -1,0 +1,3 @@
+'ADMath.PolynomialGrowth.high_coeff_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialGrowth.polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialGrowth.unique_homogeneous_section' depends on axioms: [propext, Classical.choice, Quot.sound]

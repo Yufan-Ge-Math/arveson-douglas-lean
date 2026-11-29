@@ -1,0 +1,4 @@
+'ADMath.ProjectiveInvariance.rotate_preserves_surface' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveInvariance.rotate_preserves_projectiveVolume' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

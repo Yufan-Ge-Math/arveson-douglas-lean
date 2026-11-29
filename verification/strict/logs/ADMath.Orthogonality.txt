@@ -1,0 +1,6 @@
+'ADMath.daPair_self_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.compression_unique_on_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.quotientCore_degree_decomposition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.homogeneous_core_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.polynomial_core_representative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.exists_compression' depends on axioms: [propext, Classical.choice, Quot.sound]

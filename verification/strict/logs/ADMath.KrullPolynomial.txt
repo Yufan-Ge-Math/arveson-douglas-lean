@@ -1,0 +1,1 @@
+'ADMath.KrullPolynomial.exact_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]

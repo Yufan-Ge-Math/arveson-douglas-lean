@@ -1,0 +1,3 @@
+'ADMath.ProjectiveFormGreen.formMetric_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveFormGreen.dbar_apply' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveFormGreen.projective_form_green' depends on axioms: [propext, Classical.choice, Quot.sound]

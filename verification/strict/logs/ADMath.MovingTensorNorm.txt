@@ -1,0 +1,3 @@
+'ADMath.MovingTensorNorm.choose_unitary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MovingTensorNorm.scaled_chart_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MovingTensorNorm.compare' depends on axioms: [propext, Classical.choice, Quot.sound]

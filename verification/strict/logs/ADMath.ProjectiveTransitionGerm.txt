@@ -1,0 +1,2 @@
+'ADMath.ProjectiveTransitionGerm.natural' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveTransitionGerm.preserving' depends on axioms: [propext, Classical.choice, Quot.sound]

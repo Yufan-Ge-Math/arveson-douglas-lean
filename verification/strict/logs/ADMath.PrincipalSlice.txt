@@ -1,0 +1,3 @@
+'ADMath.PrincipalSlice.derivative_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PrincipalSlice.gaussian_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PrincipalSlice.derivative_gaussian_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

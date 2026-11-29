@@ -1,0 +1,23 @@
+ADMath\HilbertGauge.lean:92:0: warning: automatically included section variable(s) unused in theorem 'ADMath.HilbertGauge.continuous_pairing':
+  [SecondCountableTopology X]
+  [LocallyCompactSpace X]
+  [T2Space X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [SecondCountableTopology X] [LocallyCompactSpace X] [T2Space X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+ADMath\HilbertGauge.lean:108:0: warning: automatically included section variable(s) unused in theorem 'ADMath.HilbertGauge.decode_locallySquare':
+  [FiniteDimensional ℂ E]
+  [CompleteSpace F]
+  [IsLocallyFiniteMeasure μ]
+  [LocallyCompactSpace X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] [CompleteSpace F] [IsLocallyFiniteMeasure μ] [LocallyCompactSpace X] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+ADMath\HilbertGauge.lean:119:0: warning: automatically included section variable(s) unused in theorem 'ADMath.HilbertGauge.decode_locallyIntegrable':
+  [FiniteDimensional ℂ E]
+  [CompleteSpace F]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [FiniteDimensional ℂ E] [CompleteSpace F] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+'ADMath.HilbertGauge.closed_sections' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.HilbertGauge.continuous_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]

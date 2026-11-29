@@ -1,0 +1,3 @@
+'ADMath.ProjectiveAtlas.homeomorph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveAtlas.hyperplane_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveAtlas.holomorphic_transition' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+'ADMath.KahlerConnection.wedge_anticommute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerConnection.firstStar_kahler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerConnection.secondStar_kahler' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerConnection.mixed_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerConnection.curvature_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerConnection.normal_frame_laplacian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerConnection.curvature_top_tensor' depends on axioms: [propext, Classical.choice, Quot.sound]

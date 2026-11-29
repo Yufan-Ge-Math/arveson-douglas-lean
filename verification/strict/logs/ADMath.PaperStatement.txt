@@ -1,0 +1,3 @@
+'ADMath.paper_of_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.paper_of_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.paper_monomial' depends on axioms: [propext, Classical.choice, Quot.sound]

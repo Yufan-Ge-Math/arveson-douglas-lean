@@ -1,0 +1,3 @@
+'ADMath.HilbertFamily.closed_incidence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.HilbertFamily.hilbert_toIdeal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.HilbertFamily.realize' depends on axioms: [propext, Classical.choice, Quot.sound]

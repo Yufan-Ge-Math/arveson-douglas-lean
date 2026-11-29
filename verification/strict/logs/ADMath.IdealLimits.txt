@@ -1,0 +1,8 @@
+'ADMath.IdealLimits.eventually_contains_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IdealLimits.eventually_equal_of_fixed_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IdealLimits.exists_stabilizing_subsequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IdealLimits.finite_monomial_ideals_of_fixed_counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IdealLimits.hilbertValue_eq_standard_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IdealLimits.finite_monomial_ideals_of_hilbert_function' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]

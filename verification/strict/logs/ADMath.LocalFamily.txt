@@ -1,0 +1,2 @@
+'ADMath.restrict_division' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.uniform_bottom_division' depends on axioms: [propext, Classical.choice, Quot.sound]

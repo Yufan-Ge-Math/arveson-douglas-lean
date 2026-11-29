@@ -1,0 +1,5 @@
+ADMath\PenalizedExteriorGap.lean:133:4: warning: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+'ADMath.PenalizedExteriorGap.test_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PenalizedExteriorGap.curvature_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PenalizedExteriorGap.face_count' depends on axioms: [propext, Classical.choice, Quot.sound]

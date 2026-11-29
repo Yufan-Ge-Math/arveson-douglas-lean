@@ -1,0 +1,3 @@
+'ADMath.IntrinsicResolution.exists_frame_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IntrinsicResolution.pointwise_naturality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IntrinsicResolution.tensor_image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]

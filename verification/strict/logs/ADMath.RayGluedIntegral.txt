@@ -1,0 +1,3 @@
+'ADMath.RayGluedIntegral.uniform_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayGluedIntegral.measurable_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayGluedIntegral.centered_forms_measurable' depends on axioms: [propext, Classical.choice, Quot.sound]

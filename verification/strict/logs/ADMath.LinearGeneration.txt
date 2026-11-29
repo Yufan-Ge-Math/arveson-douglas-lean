@@ -1,0 +1,1 @@
+'ADMath.LinearGeneration.uniform_generation' depends on axioms: [propext, Classical.choice, Quot.sound]

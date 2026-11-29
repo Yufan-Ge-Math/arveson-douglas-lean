@@ -1,0 +1,2 @@
+'ADMath.GradientTail.fischer_gradient_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.GradientTail.gradientEstimate_of_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

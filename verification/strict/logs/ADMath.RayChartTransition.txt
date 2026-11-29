@@ -1,0 +1,2 @@
+'ADMath.RayChartTransition.compose_jac' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayChartTransition.pull_mul' depends on axioms: [propext, Classical.choice, Quot.sound]

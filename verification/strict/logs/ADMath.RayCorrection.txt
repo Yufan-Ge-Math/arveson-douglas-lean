@@ -1,0 +1,2 @@
+'ADMath.RayCorrection.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayCorrection.descent' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+ADMath\ProjectiveJacobianGram.lean:75:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ADMath\ProjectiveJacobianGram.lean:75:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'ADMath.ProjectiveJacobianGram.differential_gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveJacobianGram.deriv_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveJacobianGram.row_orth' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,4 @@
+'ADMath.RayCochainTower.uniform_tower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayCochainTower.construct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayCochainTower.geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayCochainTower.presented' depends on axioms: [propext, Classical.choice, Quot.sound]

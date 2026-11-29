@@ -1,0 +1,3 @@
+'ADMath.ProjectiveLineTransition.section_change' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveLineTransition.cocycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveLineTransition.metric_change' depends on axioms: [propext, Classical.choice, Quot.sound]

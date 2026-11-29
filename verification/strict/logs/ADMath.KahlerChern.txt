@@ -1,0 +1,7 @@
+'ADMath.KahlerChern.inverse_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerChern.christoffel_curvature' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerChern.wirtinger_commute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerChern.chern_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerChern.twisted_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerChern.commutatorForm_twisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerChern.critical_commutatorForm' depends on axioms: [propext, Classical.choice, Quot.sound]

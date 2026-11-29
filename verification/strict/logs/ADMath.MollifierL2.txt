@@ -1,0 +1,1 @@
+'ADMath.MollifierL2.strong' depends on axioms: [propext, Classical.choice, Quot.sound]

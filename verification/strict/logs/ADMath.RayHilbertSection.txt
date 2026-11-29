@@ -1,0 +1,2 @@
+'ADMath.RayHilbertSection.uniform_hilbert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayHilbertSection.realize' depends on axioms: [propext, Classical.choice, Quot.sound]

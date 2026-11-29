@@ -1,0 +1,3 @@
+'ADMath.PolynomialCutoffs.comm_preserves_degree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialCutoffs.cutoffs_of_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialCutoffs.weakEndpoint_of_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ADMath.HopfCoordinates.integral_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.HopfCoordinates.angular_gaussian' depends on axioms: [propext, Classical.choice, Quot.sound]

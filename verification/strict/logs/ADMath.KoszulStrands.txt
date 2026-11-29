@@ -1,0 +1,4 @@
+'ADMath.KoszulStrands.differential_twist' depends on axioms: [propext, Quot.sound]
+'ADMath.KoszulStrands.monomial_strand_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KoszulStrands.differential_sq' depends on axioms: [propext, Quot.sound]
+'ADMath.KoszulStrands.contraction_identity' depends on axioms: [propext, Quot.sound]

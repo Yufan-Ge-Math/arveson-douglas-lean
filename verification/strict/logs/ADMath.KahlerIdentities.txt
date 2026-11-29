@@ -1,0 +1,8 @@
+'ADMath.KahlerIdentities.interior_wedge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerIdentities.lambda_wedge_hol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerIdentities.lambda_wedge_antihol' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerIdentities.curvature_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerIdentities.laplacian_identity' depends on axioms: [propext]
+'ADMath.KahlerIdentities.curvature_basis_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerIdentities.bkn_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerIdentities.bkn_inequality' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ADMath.NormalizationDimension.chain_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.NormalizationDimension.dimension_le_of_integral_injection' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ADMath.NormalizationDimension.s_le_dimension' depends on axioms: [propext, Classical.choice, Quot.sound]

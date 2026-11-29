@@ -1,0 +1,2 @@
+'ADMath.ProjectiveMaximal.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveMaximal.closed_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]

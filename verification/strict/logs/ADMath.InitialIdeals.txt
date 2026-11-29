@@ -1,0 +1,3 @@
+'ADMath.InitialIdeals.uniform_head_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.InitialIdeals.finite_heads' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.InitialIdeals.hilbertValue_initial' depends on axioms: [propext, Classical.choice, Quot.sound]

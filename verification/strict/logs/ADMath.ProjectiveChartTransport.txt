@@ -1,0 +1,2 @@
+'ADMath.ProjectiveChartTransport.affine_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveChartTransport.l2Chart' depends on axioms: [propext, Classical.choice, Quot.sound]

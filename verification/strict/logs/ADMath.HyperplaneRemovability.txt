@@ -1,0 +1,2 @@
+'ADMath.HyperplaneRemovability.removable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.HyperplaneRemovability.derivative_pair_zero' depends on axioms: [propext, Classical.choice, Quot.sound]

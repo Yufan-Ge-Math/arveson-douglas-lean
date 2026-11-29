@@ -1,0 +1,2 @@
+'ADMath.RayHilbertHorizontal.horiz_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.RayHilbertHorizontal.contract' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+'ADMath.ProjectiveChordal.chart_dist_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveChordal.ball_to_chart' depends on axioms: [propext, Classical.choice, Quot.sound]

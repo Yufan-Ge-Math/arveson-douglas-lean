@@ -1,0 +1,2 @@
+'ADMath.PolynomialSubmean.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialSubmean.submean' depends on axioms: [propext, Classical.choice, Quot.sound]

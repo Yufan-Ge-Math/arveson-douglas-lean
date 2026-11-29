@@ -1,0 +1,2 @@
+'ADMath.IntegratedLift.sphereFactor_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.IntegratedLift.integrated_generator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

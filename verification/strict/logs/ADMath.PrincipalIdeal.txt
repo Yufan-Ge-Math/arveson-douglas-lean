@@ -1,0 +1,3 @@
+'ADMath.PrincipalIdeal.fischer_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PrincipalIdeal.gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PrincipalIdeal.paper_principal' depends on axioms: [propext, Classical.choice, Quot.sound]

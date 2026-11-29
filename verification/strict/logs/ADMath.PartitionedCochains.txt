@@ -1,0 +1,4 @@
+'ADMath.PartitionedCochains.partition_layer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PartitionedCochains.dbar_cutoff_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PartitionedCochains.first_overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PartitionedCochains.first_overlap_of_layers' depends on axioms: [propext, Classical.choice, Quot.sound]

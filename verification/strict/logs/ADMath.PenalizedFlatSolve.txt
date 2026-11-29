@@ -1,0 +1,2 @@
+'ADMath.PenalizedFlatSolve.solve_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PenalizedFlatSolve.solve' depends on axioms: [propext, Classical.choice, Quot.sound]

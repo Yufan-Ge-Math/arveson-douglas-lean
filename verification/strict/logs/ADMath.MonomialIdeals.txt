@@ -1,0 +1,4 @@
+'ADMath.MonomialIdeals.graded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MonomialIdeals.represents_compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MonomialIdeals.projected_gradient_sq_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MonomialIdeals.gradientEstimate' depends on axioms: [propext, Classical.choice, Quot.sound]

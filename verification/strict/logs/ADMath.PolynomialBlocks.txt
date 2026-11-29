@@ -1,0 +1,5 @@
+'ADMath.PolynomialBlocks.coordinate_contract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialBlocks.derivative_eq_scaled_backward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialBlocks.free_recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialBlocks.defect_bound_of_gradient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.PolynomialBlocks.homogeneous_commutator_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

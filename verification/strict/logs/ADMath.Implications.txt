@@ -1,0 +1,3 @@
+'ADMath.compression_identity' depends on axioms: [propext]
+'ADMath.strongSchatten_of_weakEndpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.conjecture_of_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,5 @@
+'ADMath.MovingFrame.uniform_bottom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MovingFrame.bottom_local_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MovingFrame.center_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MovingFrame.normalized_chart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.MovingFrame.critical_line' depends on axioms: [propext, Classical.choice, Quot.sound]

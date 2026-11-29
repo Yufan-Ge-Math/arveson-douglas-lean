@@ -1,0 +1,4 @@
+'ADMath.ProjectiveLocalIntegral.integrated_local_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveLocalIntegral.fubini_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveLocalIntegral.local_submean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.ProjectiveLocalIntegral.ball_volume' depends on axioms: [propext, Classical.choice, Quot.sound]

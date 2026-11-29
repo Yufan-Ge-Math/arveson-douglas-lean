@@ -1,0 +1,3 @@
+'ADMath.KahlerForm.create_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerForm.exteriorForm_twisted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ADMath.KahlerForm.critical_exteriorForm' depends on axioms: [propext, Classical.choice, Quot.sound]
